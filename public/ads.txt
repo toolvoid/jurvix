@@ -1,0 +1,1 @@
+# This file will be filled with authorized seller records when advertising is enabled.

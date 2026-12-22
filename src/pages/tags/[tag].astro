@@ -1,0 +1,28 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { getPublishedNews, groupByTag } from '../../lib/news';
+
+export const getStaticPaths = (async () => {
+  const groups = groupByTag(await getPublishedNews());
+  return [...groups].map(([url, group]) => ({
+    params: { tag: decodeURIComponent(url.split('/')[2]) },
+    props: { group },
+  }));
+}) satisfies GetStaticPaths;
+
+const { group } = Astro.props;
+const description = `Read the latest Jurvix articles tagged ${group.name}.`;
+---
+
+<SiteLayout title={`${group.name} – Tag`} description={description} noindex={group.articles.length < 3}>
+  <div class="page-intro">
+    <p class="eyebrow">Tag</p>
+    <h1>{group.name}</h1>
+    <p>{description}</p>
+  </div>
+  <div class="listing">
+    {group.articles.map((article) => <ArticleCard article={article} variant="row" />)}
+  </div>
+</SiteLayout>

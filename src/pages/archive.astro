@@ -1,0 +1,52 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { articleUrl, formatDate, formatMonth, getPublishedNews, type Article } from '../lib/news';
+import { categoryNames } from '../lib/topics';
+
+const description = 'Browse every published Jurvix article by year and month.';
+const articles = await getPublishedNews();
+const archive = new Map<number, Map<string, Article[]>>();
+
+for (const article of articles) {
+  const year = article.data.date.getUTCFullYear();
+  const month = formatMonth(article.data.date);
+  if (!archive.has(year)) archive.set(year, new Map());
+  const months = archive.get(year)!;
+  if (!months.has(month)) months.set(month, []);
+  months.get(month)!.push(article);
+}
+---
+
+<SiteLayout title="Archive" description={description}>
+  <div class="page-intro">
+    <h1>Archive</h1>
+    <p>{description}</p>
+  </div>
+  <div class="archive">
+    {[...archive].map(([year, months]) => (
+      <section class="archive-year" aria-labelledby={`year-${year}`}>
+        <h2 id={`year-${year}`}>{year}</h2>
+        <div>
+          {[...months].map(([month, entries]) => (
+            <div class="archive-month">
+              <h3>{month}</h3>
+              <ul>
+                {entries.map((article) => (
+                  <li>
+                    <div class="story-meta">
+                      <time datetime={article.data.date.toISOString()}>{formatDate(article.data.date)}</time>
+                      <span class:list={['topic', `topic-${article.data.category}`]}>{categoryNames[article.data.category]}</span>
+                      {article.data.sponsored && <span class="sponsored-label">Sponsored</span>}
+                    </div>
+                    <a href={articleUrl(article)}>{article.data.title}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+    ))}
+    {!articles.length && <p class="empty-state">No articles have been published yet.</p>}
+  </div>
+</SiteLayout>

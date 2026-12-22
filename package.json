@@ -1,0 +1,23 @@
+{
+  "name": "jurvix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/finalize-build.mjs",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.8",
+    "astro": "^7.5.2",
+    "pagefind": "^1.6.0",
+    "rehype-raw": "^7.0.0",
+    "unist-util-visit": "^5.0.0"
+  }
+}

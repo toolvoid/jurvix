@@ -1,0 +1,32 @@
+---
+import { articleUrl, formatDate, type Article } from '../lib/news';
+import { categoryNames } from '../lib/topics';
+
+interface Props {
+  article: Article;
+  variant?: 'lead' | 'grid' | 'row';
+}
+
+const { article, variant = 'grid' } = Astro.props;
+const { title, date, summary, category, image, imageAlt, sponsored } = article.data;
+const href = articleUrl(article);
+const Heading = variant === 'row' ? 'h2' : 'h3';
+---
+
+<article class:list={['story-card', `story-${variant}`, image && 'has-image']}>
+  {image && (
+    <a class="story-media" href={href} aria-hidden={imageAlt ? undefined : 'true'} tabindex="-1">
+      <img src={image} alt={imageAlt ?? ''} loading={variant === 'lead' ? 'eager' : 'lazy'} decoding="async" fetchpriority={variant === 'lead' ? 'high' : undefined} />
+    </a>
+  )}
+  <div class="story-copy">
+    <div class="story-meta">
+      <span class:list={['topic', `topic-${category}`]}>{categoryNames[category]}</span>
+      {sponsored && <span class="sponsored-label">Sponsored</span>}
+      <time datetime={date.toISOString()}>{formatDate(date)}</time>
+    </div>
+    <Heading><a href={href}>{title}</a></Heading>
+    <p>{summary}</p>
+    {variant === 'lead' && <a class="story-action" href={href}>Read article <span aria-hidden="true">↗</span></a>}
+  </div>
+</article>

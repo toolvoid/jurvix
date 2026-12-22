@@ -1,0 +1,47 @@
+---
+import ArticleCard from '../components/ArticleCard.astro';
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { site } from '../config';
+import { getPublishedNews } from '../lib/news';
+
+const [lead, ...articles] = (await getPublishedNews()).slice(0, 10);
+const heroMotion = !site.adsensePublisherId?.trim();
+---
+
+<SiteLayout home title="AI News" description={site.description}>
+  <section class="home-intro" aria-labelledby="home-title">
+    {heroMotion && (
+      <div class="hero-effects" aria-hidden="true">
+        <canvas class="hero-grid" aria-hidden="true" hidden></canvas>
+      </div>
+    )}
+    <h1 id="home-title">Daily AI news, <em>simplified.</em></h1>
+    <p>{site.description}</p>
+  </section>
+  {lead ? (
+    <>
+      <section class="lead-section" aria-labelledby="lead-title">
+        <div class="section-bar">
+          <h2 id="lead-title">Latest story</h2>
+          <a href="/today/">Today’s news <span aria-hidden="true">→</span></a>
+        </div>
+        <ArticleCard article={lead} variant="lead" />
+      </section>
+      {articles.length > 0 && (
+        <section class="more-section" aria-labelledby="more-title">
+          <div class="section-bar">
+            <h2 id="more-title">More AI news</h2>
+            <a href="/archive/">View archive <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="card-grid">
+            {articles.map((article) => <ArticleCard article={article} />)}
+          </div>
+        </section>
+      )}
+    </>
+  ) : <p class="empty-state">No articles have been published yet.</p>}
+</SiteLayout>
+
+<script>
+  import '../scripts/hero-grid.js';
+</script>

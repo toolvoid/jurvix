@@ -1,0 +1,44 @@
+---
+import type { GetStaticPaths, Page } from 'astro';
+import ArticleCard from '../../components/ArticleCard.astro';
+import Pagination from '../../components/Pagination.astro';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { getPublishedNews, type Article } from '../../lib/news';
+import { sections } from '../../lib/topics';
+
+export const getStaticPaths = (async ({ paginate }) => {
+  const articles = await getPublishedNews();
+
+  return sections.flatMap((section) => {
+    const entries = section.id === 'today'
+      ? articles
+      : articles.filter(({ data }) => data.category === section.id);
+
+    return paginate(entries, {
+      pageSize: 10,
+      params: { section: section.id },
+      props: { section },
+    });
+  });
+}) satisfies GetStaticPaths;
+
+interface Props {
+  page: Page<Article>;
+  section: typeof sections[number];
+}
+
+const { page, section } = Astro.props;
+const suffix = page.currentPage > 1 ? ` – Page ${page.currentPage}` : '';
+---
+
+<SiteLayout title={`${section.title}${suffix}`} description={`${section.description}${page.currentPage > 1 ? ` Page ${page.currentPage}.` : ''}`}>
+  <div class="page-intro">
+    <h1>{section.title}{suffix}</h1>
+    <p>{section.description}</p>
+  </div>
+  <div class="listing">
+    {page.data.map((article) => <ArticleCard article={article} variant="row" />)}
+    {!page.data.length && <p class="empty-state">No articles have been published in this section yet.</p>}
+  </div>
+  <Pagination page={page} />
+</SiteLayout>

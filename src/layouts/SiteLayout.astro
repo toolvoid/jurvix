@@ -1,0 +1,99 @@
+---
+import Brand from '../components/Brand.astro';
+import { site } from '../config';
+import { sections } from '../lib/topics';
+import '../styles/site.css';
+
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  canonicalPath?: string;
+  home?: boolean;
+  article?: boolean;
+  noindex?: boolean;
+}
+
+const { title, description, image, canonicalPath, home, article, noindex } = Astro.props;
+const pageTitle = home ? 'Jurvix | AI News' : `${title} | Jurvix`;
+const canonical = new URL(canonicalPath ?? Astro.url.pathname, site.url).href;
+const socialImage = new URL(image ?? site.socialImage, site.url).href;
+const adsenseId = site.adsensePublisherId?.trim();
+const pathname = Astro.url.pathname;
+const nav = [
+  { title: 'Home', href: '/' },
+  ...sections.map(({ id, title }) => ({ title, href: `/${id}/` })),
+  { title: 'Archive', href: '/archive/' },
+  { title: 'Search', href: '/search/' },
+];
+const footer = [
+  { title: 'About', href: '/about/' },
+  { title: 'Contact', href: '/contact/' },
+  { title: 'Privacy', href: '/privacy/' },
+  { title: 'Terms', href: '/terms/' },
+  { title: 'Advertise', href: '/advertise/' },
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:site_name" content={site.name} />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={socialImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={socialImage} />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="alternate" type="application/rss+xml" title="Jurvix RSS" href="/rss.xml" />
+    <slot name="head" />
+    {adsenseId && (
+      <script is:inline async crossorigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(adsenseId)}`}></script>
+    )}
+  </head>
+  <body class:list={[adsenseId && 'has-auto-ads']}>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    {article && !adsenseId && <div class="reading-progress" aria-hidden="true"></div>}
+    <header class="site-header">
+      <div class="container header-inner">
+        <Brand />
+        <nav class="primary-nav" aria-label="Main navigation">
+          {nav.map(({ title, href }) => (
+            <a href={href} aria-current={pathname === href ? 'page' : undefined} class:list={[href !== '/' && pathname.startsWith(href) && 'active']}>{title}</a>
+          ))}
+        </nav>
+        <form class="header-search" action="/search/" method="get" role="search" aria-label="Header search">
+          <input type="search" name="q" aria-label="Search AI news" placeholder="Search news" required />
+          <button type="submit" aria-label="Search"><span class="search-icon" aria-hidden="true"></span></button>
+        </form>
+      </div>
+    </header>
+    <main id="main-content" class:list={['container', home && 'home-content']}>
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <Brand />
+          <nav aria-label="Footer navigation">
+            {footer.map(({ title, href }) => <a href={href} aria-current={pathname === href ? 'page' : undefined}>{title}</a>)}
+            <a href="/rss.xml">RSS</a>
+          </nav>
+        </div>
+        <p class="footer-note">Jurvix: Just Useful Reports on Vital Intelligence eXplained</p>
+      </div>
+    </footer>
+  </body>
+</html>

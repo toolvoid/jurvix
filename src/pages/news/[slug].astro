@@ -1,0 +1,120 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import { site } from '../../config';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import { externalLinkAttributes } from '../../lib/article-links';
+import { articleUrl, compareArticles, formatDate, getPublishedNews, groupByTag } from '../../lib/news';
+import { categories, categoryNames, tagUrl } from '../../lib/topics';
+
+export const getStaticPaths = (async () => {
+  const articles = await getPublishedNews();
+  const byTag = groupByTag(articles);
+  const byCategory = new Map(categories.map((category) => [
+    category,
+    articles.filter(({ data }) => data.category === category).slice(0, 4),
+  ]));
+
+  return articles.map((article, index) => {
+    const candidates = new Set([
+      ...byCategory.get(article.data.category)!,
+      ...(article.data.tags ?? []).flatMap((tag) => byTag.get(tagUrl(tag))!.articles.slice(0, 4)),
+    ]);
+    const related = [...candidates]
+      .filter((candidate) => candidate !== article)
+      .sort(compareArticles)
+      .slice(0, 3);
+
+    return {
+      params: { slug: article.id },
+      props: { article, related, previous: articles[index + 1], next: articles[index - 1] },
+    };
+  });
+}) satisfies GetStaticPaths;
+
+const { article, related, previous, next } = Astro.props;
+const { Content } = await render(article);
+const { title, date, summary, category, tags, image, imageAlt, source, sourceName, updated, sponsored, sponsor } = article.data;
+const url = new URL(articleUrl(article), site.url).href;
+const sourceLabel = source && (sourceName ?? new URL(source).hostname);
+const categoryHref = category === 'news' ? undefined : `/${category}/`;
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@type': 'NewsArticle',
+  mainEntityOfPage: url,
+  url,
+  headline: title,
+  description: summary,
+  datePublished: date.toISOString(),
+  dateModified: (updated ?? date).toISOString(),
+  image: new URL(image ?? site.socialImage, site.url).href,
+  articleSection: categoryNames[category],
+  keywords: tags,
+  inLanguage: 'en',
+  author: { '@type': 'Organization', name: site.name, url: new URL('/about/', site.url).href },
+  publisher: { '@type': 'Organization', name: site.name, url: site.url },
+};
+---
+
+<SiteLayout title={title} description={summary} image={image} canonicalPath={articleUrl(article)} article>
+  <meta slot="head" property="article:published_time" content={date.toISOString()} />
+  {updated && <meta slot="head" property="article:modified_time" content={updated.toISOString()} />}
+  <meta slot="head" property="article:section" content={categoryNames[category]} />
+  <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')}></script>
+
+  <article class="article" data-pagefind-body>
+    <header class="article-header">
+      <div class="story-meta">
+        {categoryHref ? (
+          <a href={categoryHref} class:list={['topic', `topic-${category}`]} data-pagefind-meta="category">{categoryNames[category]}</a>
+        ) : <span class="topic topic-news" data-pagefind-meta="category">{categoryNames[category]}</span>}
+        {sponsored && <span class="sponsored-label" data-pagefind-meta="sponsored">Sponsored</span>}
+      </div>
+      <h1 data-pagefind-meta="title">{title}</h1>
+      <p class="article-deck">{summary}</p>
+      <div class="article-dates" data-pagefind-ignore>
+        <time datetime={date.toISOString()}>{formatDate(date)}</time>
+        {updated && <span>Updated on <time datetime={updated.toISOString()}>{formatDate(updated)}</time></span>}
+      </div>
+      {sponsored && sponsor && <p class="sponsor-credit">Sponsored by {sponsor}</p>}
+    </header>
+
+    {image && <img class="article-image" src={image} alt={imageAlt ?? ''} decoding="async" fetchpriority="high" />}
+
+    <div class="prose article-prose">
+      <Content />
+      {source && (
+        <p class="article-source" data-pagefind-ignore>Source: <a href={source} {...externalLinkAttributes(source, sponsored)}>{sourceLabel}</a></p>
+      )}
+    </div>
+
+    {!!tags?.length && (
+      <ul class="tag-list" aria-label="Article tags">
+        {tags.map((tag) => <li><a href={tagUrl(tag)}>{tag}</a></li>)}
+      </ul>
+    )}
+  </article>
+
+  <div class="article-after">
+    <aside class="related" aria-labelledby="related-heading">
+      <h2 id="related-heading">Related articles</h2>
+      {related.length ? (
+        <ul>
+          {related.map((entry) => (
+            <li>
+              <a href={articleUrl(entry)}>{entry.data.title}</a>
+              {entry.data.sponsored && <span class="sponsored-label">Sponsored</span>}
+            </li>
+          ))}
+        </ul>
+      ) : <p>No related articles yet.</p>}
+    </aside>
+
+    {(previous || next) && (
+      <nav class="article-neighbors" aria-label="Previous and next articles">
+        {previous && <a href={articleUrl(previous)} rel="prev"><span>← Previous article</span>{previous.data.title}</a>}
+        {next && <a href={articleUrl(next)} rel="next"><span>Next article →</span>{next.data.title}</a>}
+      </nav>
+    )}
+  </div>
+</SiteLayout>

@@ -1,0 +1,119 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { getPublishedNews } from '../lib/news';
+
+const description = 'Search the full text of published Jurvix articles.';
+const hasArticles = (await getPublishedNews()).length > 0;
+---
+
+<SiteLayout title="Search" description={description} noindex>
+  <div class="page-intro">
+    <h1>Search</h1>
+    <p>{description}</p>
+  </div>
+  <div class="search-page">
+    <form class="search-form" action="/search/" method="get" role="search" aria-label="Article search">
+      <label for="search-query" class="visually-hidden">Search AI news</label>
+      <input id="search-query" type="search" name="q" placeholder="Search articles…" required />
+      <button class="button" type="submit">Search</button>
+    </form>
+    <p id="search-status" role="status" data-has-articles={String(hasArticles)}>{!hasArticles && 'No articles have been published yet.'}</p>
+    <ol id="search-results" class="search-results" aria-label="Search results"></ol>
+    <button id="search-more" class="button" type="button" hidden>Load more results</button>
+    <noscript><p>Enable JavaScript to search, or <a href="/archive/">browse the archive</a>.</p></noscript>
+  </div>
+</SiteLayout>
+
+<script>
+  type SearchMatch = {
+    data: () => Promise<{
+      url: string;
+      excerpt: string;
+      meta: { title: string; category?: string; sponsored?: string };
+    }>;
+  };
+
+  const query = new URLSearchParams(window.location.search).get('q')?.trim();
+  const input = document.querySelector<HTMLInputElement>('#search-query')!;
+  const status = document.querySelector<HTMLParagraphElement>('#search-status')!;
+  const resultsList = document.querySelector<HTMLOListElement>('#search-results')!;
+  const more = document.querySelector<HTMLButtonElement>('#search-more')!;
+  const pageSize = 10;
+  const bundleUrl = '/pagefind/pagefind.js';
+
+  if (query) {
+    input.value = query;
+    if (status.dataset.hasArticles === 'true') {
+      status.textContent = 'Searching…';
+      void runSearch(query);
+    }
+  }
+
+  async function runSearch(query: string) {
+    try {
+      const pagefind = await import(/* @vite-ignore */ bundleUrl);
+      const { results }: { results: SearchMatch[] } = await pagefind.search(query);
+      const count = results.length;
+      status.textContent = count ? `${count} ${count === 1 ? 'result' : 'results'} for “${query}”` : `No results for “${query}”.`;
+      if (!count) return;
+
+      let shown = 0;
+      const loadMore = async () => {
+        more.disabled = true;
+        try {
+          const batch = await Promise.all(results.slice(shown, shown + pageSize).map((match) => match.data()));
+          resultsList.append(...batch.map(renderResult));
+          shown += batch.length;
+          more.hidden = shown >= count;
+        } catch {
+          status.textContent = 'Some results could not be loaded. Please try again.';
+          more.hidden = false;
+        } finally {
+          more.disabled = false;
+        }
+      };
+
+      more.addEventListener('click', loadMore);
+      await loadMore();
+    } catch {
+      status.textContent = 'Search is currently unavailable. You can still browse the archive.';
+    }
+  }
+
+  function renderResult(result: Awaited<ReturnType<SearchMatch['data']>>) {
+    const item = document.createElement('li');
+    const meta = document.createElement('div');
+    meta.className = 'story-meta';
+    if (result.meta.category) {
+      const category = document.createElement('span');
+      category.className = `topic topic-${result.meta.category.toLowerCase()}`;
+      category.textContent = result.meta.category;
+      meta.append(category);
+    }
+    if (result.meta.sponsored) {
+      const badge = document.createElement('span');
+      badge.className = 'sponsored-label';
+      badge.textContent = result.meta.sponsored;
+      meta.append(badge);
+    }
+    const heading = document.createElement('h2');
+    const link = document.createElement('a');
+    link.href = result.url;
+    link.textContent = result.meta.title;
+    heading.append(link);
+
+    const excerpt = document.createElement('p');
+    const parsed = new DOMParser().parseFromString(result.excerpt, 'text/html');
+    for (const node of parsed.body.childNodes) {
+      if (node.nodeName === 'MARK') {
+        const mark = document.createElement('mark');
+        mark.textContent = node.textContent;
+        excerpt.append(mark);
+      } else {
+        excerpt.append(node.textContent ?? '');
+      }
+    }
+    item.append(meta, heading, excerpt);
+    return item;
+  }
+</script>
