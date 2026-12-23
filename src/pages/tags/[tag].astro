@@ -17,7 +17,7 @@ const { group } = Astro.props;
 const description = `Read the latest Jurvix articles tagged ${group.name}.`;
 ---
 
-<SiteLayout title={`${group.name} – Tag`} description={description} noindex={group.articles.length < 3}>
+<SiteLayout title={`${group.name} – Tag`} description={description} noindex={group.articles.length < 2}>
   <PageIntro title={group.name} {description} eyebrow="Tag" />
   <div class="listing content-section">
     {group.articles.map((article) => <ArticleCard article={article} variant="row" />)}

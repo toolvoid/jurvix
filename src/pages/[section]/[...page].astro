@@ -34,7 +34,7 @@ const pageLabel = page.currentPage > 1 ? `Page ${page.currentPage}` : undefined;
 const title = pageLabel ? `${section.title} – ${pageLabel}` : section.title;
 ---
 
-<SiteLayout {title} description={`${section.description}${pageLabel ? ` ${pageLabel}.` : ''}`}>
+<SiteLayout {title} description={`${section.description}${pageLabel ? ` ${pageLabel}.` : ''}`} noindex={page.data.length === 0}>
   <PageIntro title={section.title} description={section.description} eyebrow={pageLabel} topic={section.id} />
   <div class="listing content-section">
     {page.data.length ? (

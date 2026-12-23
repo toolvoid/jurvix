@@ -53,7 +53,7 @@ Use `models`, `tools`, `research`, or `news` for the `category`. Dates use `YYYY
 
 | Field | Value |
 | --- | --- |
-| `tags` | An array of labels such as `[Evaluation, On-device AI]`. Each label generates a tag page. Tag pages with fewer than three published articles are marked `noindex` and omitted from the sitemap. |
+| `tags` | An array of labels such as `[Evaluation, On-device AI]`. Each label generates a tag page. Tag pages with fewer than two published articles are marked `noindex` and omitted from the sitemap. |
 | `image` | A cover image URL. Put local files under `public/images/` and reference them as `/images/filename.webp`. Use Markdown image syntax with alt text for informational images within the story. |
 | `imageAlt` | A short description of the cover image for readers who cannot see it. Required when `image` is set. |
 | `source` | The original source URL. |

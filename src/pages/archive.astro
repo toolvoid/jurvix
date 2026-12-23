@@ -19,7 +19,7 @@ for (const article of articles) {
 }
 ---
 
-<SiteLayout title="Archive" description={description}>
+<SiteLayout title="Archive" description={description} noindex={articles.length === 0}>
   <PageIntro title="Archive" {description} />
   <div class="archive content-section">
     {[...archive].map(([year, months]) => (
