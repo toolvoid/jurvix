@@ -1,5 +1,6 @@
 ---
 import SiteLayout from './SiteLayout.astro';
+import PageIntro from '../components/PageIntro.astro';
 
 interface Props {
   title: string;
@@ -10,9 +11,6 @@ const { title, description } = Astro.props;
 ---
 
 <SiteLayout title={title} description={description}>
-  <div class="page-intro">
-    <h1>{title}</h1>
-    <p>{description}</p>
-  </div>
-  <div class="prose info-prose"><slot /></div>
+  <PageIntro {title} {description} />
+  <div class="prose info-prose content-section"><slot /></div>
 </SiteLayout>

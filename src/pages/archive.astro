@@ -1,5 +1,7 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import EmptyPanel from '../components/EmptyPanel.astro';
+import PageIntro from '../components/PageIntro.astro';
 import { articleUrl, formatDate, formatMonth, getPublishedNews, type Article } from '../lib/news';
 import { categoryNames } from '../lib/topics';
 
@@ -18,11 +20,8 @@ for (const article of articles) {
 ---
 
 <SiteLayout title="Archive" description={description}>
-  <div class="page-intro">
-    <h1>Archive</h1>
-    <p>{description}</p>
-  </div>
-  <div class="archive">
+  <PageIntro title="Archive" {description} />
+  <div class="archive content-section">
     {[...archive].map(([year, months]) => (
       <section class="archive-year" aria-labelledby={`year-${year}`}>
         <h2 id={`year-${year}`}>{year}</h2>
@@ -47,6 +46,6 @@ for (const article of articles) {
         </div>
       </section>
     ))}
-    {!articles.length && <p class="empty-state">No articles have been published yet.</p>}
+    {!articles.length && <EmptyPanel title="The archive is empty for now" description="Published stories will appear here by month. Follow Jurvix to get them as they go live." />}
   </div>
 </SiteLayout>

@@ -5,10 +5,10 @@ function startGrid(canvas) {
   if (!context) return;
   const hero = canvas.closest('.home-intro');
   const blocked = matchMedia('(hover: none), (pointer: coarse), (prefers-reduced-motion: reduce)');
-  const dark = matchMedia('(prefers-color-scheme: dark)');
+  const root = document.documentElement;
   const dots = [], palette = [];
   const spacing = 26, baseRadius = 1.2, reach = 200, haloRadius = 14;
-  let base, bounds, width, height, scaleX, scaleY, pointer;
+  let base, bounds, width, height, scaleX, scaleY, pointer, dark;
   let frame = 0, lastFrame = 0, lastMove = -Infinity, phase = 0;
   function requestDraw() {
     if (frame || canvas.hidden) return;
@@ -21,6 +21,7 @@ function startGrid(canvas) {
     frame = 0;
     canvas.hidden = blocked.matches || document.hidden;
     if (canvas.hidden) return;
+    dark = root.dataset.theme === 'dark';
     width = canvas.clientWidth;
     height = canvas.clientHeight;
     const scale = Math.min(devicePixelRatio, 2);
@@ -29,15 +30,19 @@ function startGrid(canvas) {
     scaleX = canvas.width / width;
     scaleY = canvas.height / height;
     bounds = canvas.getBoundingClientRect();
-    // Pad the text rectangles so nearby halos cannot wash over the lettering.
+    // Measure text nodes so the empty width of the block-level emphasis stays interactive.
     const textBounds = [], range = document.createRange();
-    for (const text of hero.querySelectorAll('h1, p')) {
-      range.selectNodeContents(text);
-      textBounds.push(...range.getClientRects());
+    for (const element of hero.querySelectorAll('h1, p')) {
+      const text = document.createTreeWalker(element, NodeFilter.SHOW_TEXT);
+      for (let node = text.nextNode(); node; node = text.nextNode()) {
+        if (!node.textContent.trim()) continue;
+        range.selectNodeContents(node);
+        textBounds.push(...range.getClientRects());
+      }
     }
     dots.length = palette.length = 0;
     for (let hue = 0; hue < 360; hue += 6) {
-      const tone = `${hue} 82% ${dark.matches ? 63 : 56}%`;
+      const tone = `${hue} ${dark ? '68% 68%' : '82% 42%'}`;
       const halo = context.createRadialGradient(0, 0, 0, 0, 0, haloRadius);
       halo.addColorStop(0, `hsl(${tone} / .54)`);
       halo.addColorStop(.42, `hsl(${tone} / .17)`);
@@ -56,7 +61,8 @@ function startGrid(canvas) {
         base.arc(x, y, baseRadius, 0, Math.PI * 2);
       }
     }
-    requestDraw();
+    lastFrame = performance.now();
+    draw(lastFrame);
   }
   function draw(now) {
     const elapsed = Math.max(0, now - lastFrame);
@@ -71,10 +77,10 @@ function startGrid(canvas) {
     let glowing = false;
     context.setTransform(scaleX, 0, 0, scaleY, 0, 0);
     context.clearRect(0, 0, width, height);
-    context.globalAlpha = dark.matches ? .18 : .16;
-    context.fillStyle = dark.matches ? '#536aab' : '#2c5395';
+    context.globalAlpha = dark ? .25 : .28;
+    context.fillStyle = dark ? '#b4a08e' : '#313c85';
     context.fill(base);
-    context.globalCompositeOperation = 'lighter';
+    context.globalCompositeOperation = dark ? 'lighter' : 'source-over';
     for (let i = 0; i < dots.length; i++) {
       const dot = dots[i];
       const distance = inside ? (dot.x - x) ** 2 + (dot.y - y) ** 2 : reach ** 2;
@@ -118,7 +124,6 @@ function startGrid(canvas) {
   }, { passive: true });
   document.addEventListener('visibilitychange', rebuild);
   blocked.addEventListener('change', rebuild);
-  dark.addEventListener('change', rebuild);
+  new MutationObserver(rebuild).observe(root, { attributeFilter: ['data-theme'] });
   rebuild();
-  document.fonts.ready.then(rebuild);
 }

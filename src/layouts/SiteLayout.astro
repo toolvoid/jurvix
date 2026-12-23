@@ -2,6 +2,7 @@
 import Brand from '../components/Brand.astro';
 import { site } from '../config';
 import { sections } from '../lib/topics';
+import themeSource from '../scripts/theme.js?raw';
 import '../styles/site.css';
 
 interface Props {
@@ -19,6 +20,7 @@ const pageTitle = home ? 'Jurvix | AI News' : `${title} | Jurvix`;
 const canonical = new URL(canonicalPath ?? Astro.url.pathname, site.url).href;
 const socialImage = new URL(image ?? site.socialImage, site.url).href;
 const adsenseId = site.adsensePublisherId?.trim();
+const themeScript = themeSource.replace(/\r\n?/g, '\n');
 const pathname = Astro.url.pathname;
 const nav = [
   { title: 'Home', href: '/' },
@@ -41,6 +43,7 @@ const footer = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
+    <script is:inline set:html={themeScript}></script>
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -74,25 +77,34 @@ const footer = [
             <a href={href} aria-current={pathname === href ? 'page' : undefined} class:list={[href !== '/' && pathname.startsWith(href) && 'active']}>{title}</a>
           ))}
         </nav>
-        <form class="header-search" action="/search/" method="get" role="search" aria-label="Header search">
-          <input type="search" name="q" aria-label="Search AI news" placeholder="Search news" required />
-          <button type="submit" aria-label="Search"><span class="search-icon" aria-hidden="true"></span></button>
-        </form>
+        <div class="header-actions">
+          <form class="header-search" action="/search/" method="get" role="search" aria-label="Header search">
+            <input type="search" name="q" aria-label="Search AI news" placeholder="Search news" required />
+            <button type="submit" aria-label="Search"><span class="search-icon" aria-hidden="true"></span></button>
+          </form>
+          <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+            <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 13.3a9 9 0 0 1-10.2-10.2 9 9 0 1 0 10.2 10.2Z" /></svg>
+            <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M19 5l-1.5 1.5m-11 11L5 19" /></svg>
+          </button>
+        </div>
       </div>
     </header>
-    <main id="main-content" class:list={['container', home && 'home-content']}>
+    <main id="main-content" class:list={['container', home && 'home-content']} tabindex="-1">
       <slot />
     </main>
     <footer class="site-footer">
-      <div class="container">
-        <div class="footer-top">
+      <div class="container footer-inner">
+        <div class="footer-brand">
           <Brand />
+          <p>Just Useful Reports on Vital Intelligence eXplained</p>
+        </div>
+        <div class="footer-links">
           <nav aria-label="Footer navigation">
             {footer.map(({ title, href }) => <a href={href} aria-current={pathname === href ? 'page' : undefined}>{title}</a>)}
-            <a href="/rss.xml">RSS</a>
+            <a class="footer-rss" href="/rss/" aria-current={pathname === '/rss/' ? 'page' : undefined}>RSS</a>
           </nav>
+          <p class="footer-note">Written by hand. Sources always linked.</p>
         </div>
-        <p class="footer-note">Jurvix: Just Useful Reports on Vital Intelligence eXplained</p>
       </div>
     </footer>
   </body>

@@ -1,5 +1,5 @@
 ---
-import { articleUrl, formatDate, type Article } from '../lib/news';
+import { articleUrl, formatDate, readingMinutes, type Article } from '../lib/news';
 import { categoryNames } from '../lib/topics';
 
 interface Props {
@@ -23,10 +23,13 @@ const Heading = variant === 'row' ? 'h2' : 'h3';
     <div class="story-meta">
       <span class:list={['topic', `topic-${category}`]}>{categoryNames[category]}</span>
       {sponsored && <span class="sponsored-label">Sponsored</span>}
-      <time datetime={date.toISOString()}>{formatDate(date)}</time>
     </div>
     <Heading><a href={href}>{title}</a></Heading>
     <p>{summary}</p>
+    <div class="story-byline">
+      <time datetime={date.toISOString()}>{formatDate(date)}</time>
+      <span>{readingMinutes(article)} min read</span>
+    </div>
     {variant === 'lead' && <a class="story-action" href={href}>Read article <span aria-hidden="true">↗</span></a>}
   </div>
 </article>

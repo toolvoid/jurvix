@@ -8,9 +8,8 @@ const fullDate = new Intl.DateTimeFormat('en-US', {
   timeZone: 'UTC',
 });
 
-const monthAndYear = new Intl.DateTimeFormat('en-US', {
+const monthName = new Intl.DateTimeFormat('en-US', {
   month: 'long',
-  year: 'numeric',
   timeZone: 'UTC',
 });
 
@@ -30,8 +29,16 @@ export function formatDate(date: Date) {
   return fullDate.format(date);
 }
 
+export function readingMinutes(article: Article) {
+  const prose = (article.body ?? article.data.summary)
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
+  const words = prose.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu)?.length ?? 0;
+  return Math.max(1, Math.ceil(words / 225));
+}
+
 export function formatMonth(date: Date) {
-  return monthAndYear.format(date);
+  return monthName.format(date);
 }
 
 export function groupByTag(articles: Article[]) {

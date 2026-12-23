@@ -22,7 +22,7 @@ The build prints the total number of files in `dist/` after Pagefind finishes. O
 
 ## Add an article
 
-Create a Markdown file in `src/content/news/`. Use a distinct kebab-case filename such as `openai-gpt-update.md`. It becomes `/news/openai-gpt-update/` and stays the same when the publication date changes. Keep filenames stable after publication.
+Create a Markdown file in `src/content/news/`. Use a distinct kebab-case filename such as `openai-gpt-update.md`. It becomes `/news/openai-gpt-update/`. Keep filenames stable after publication so existing links keep working.
 
 ```markdown
 ---
@@ -30,10 +30,24 @@ title: "A short, descriptive headline"
 date: 2026-12-21
 summary: "A one-sentence explanation for cards, feeds, and search engines."
 category: models
+draft: true
 ---
 
-Write the article here. Use level-two headings for sections.
+Start with what changed and who it affects.
+
+## What changed
+
+Summarize the announcement and link to the original source.
+
+## Why this matters
+
+Explain what the change means for readers.
 ```
+
+1. Run `npm run dev` and open `/news/openai-gpt-update/` on the local address Astro prints. The page displays a Draft badge.
+2. When the story is ready, set `draft: false`. Run `npm run build` and use `npm run preview` to check the article, listings, and search index before deploying.
+
+Draft previews exist on the development server. Production builds exclude drafts from article pages, listings, search, and RSS.
 
 Use `models`, `tools`, `research`, or `news` for the `category`. Dates use `YYYY-MM-DD` and display in UTC. The remaining fields are optional.
 
@@ -61,6 +75,8 @@ Use an HTML link with `rel="sponsored"` for affiliate links in an article. Jurvi
 4. Deploy, then add `jurvix.com` under the Pages project’s custom domains. Follow the dashboard’s DNS instructions.
 
 Use the plain static output for Pages. The build includes `/rss.xml`, `/robots.txt`, `/sitemap-index.xml`, and the project’s custom `404.html`. Check the file count in the build log as the archive grows. The free Pages plan supports up to 20,000 files per site.
+
+Cloudflare applies `public/_headers` to the deployed static output. Those rules prevent cross-origin framing and set long browser caching for fingerprinted `/_astro/` assets. The production build also applies Astro’s script policy when AdSense is disabled. The base Cloudflare headers apply with either ad setting.
 
 See the [Cloudflare Pages build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/) and [custom domains guide](https://developers.cloudflare.com/pages/configuration/custom-domains/).
 

@@ -1,0 +1,128 @@
+---
+interface Props {
+  animate: boolean;
+}
+
+const { animate } = Astro.props;
+---
+
+<figure class="processor-board">
+  <div class="processor-scene" aria-hidden="true">
+    {animate && (
+      <>
+        <canvas class="processor-wiring"></canvas>
+        <canvas class="processor-traces"></canvas>
+      </>
+    )}
+    <div class="processor-chip">
+      <div class="processor-package">
+        <div class="processor-die"><span class="brand-mark"></span></div>
+      </div>
+    </div>
+  </div>
+  <figcaption>
+    <span>Processor data flow</span>
+    {animate && <button class="processor-control" type="button" hidden>Pause animation</button>}
+  </figcaption>
+</figure>
+
+<script>
+  import '../scripts/processor-board.js';
+</script>
+
+<style>
+  .processor-board {
+    --board: light-dark(#eee1d2, #211d19);
+    --board-light: light-dark(#fcf4e9, #382b23);
+    --board-grid: light-dark(rgb(105 70 47 / .09), rgb(226 174 124 / .07));
+    --board-metal: light-dark(#9d7253, #a97b58);
+    --board-line: light-dark(rgb(140 83 49 / .25), rgb(192 146 109 / .22));
+    min-width: 0;
+    margin: 0;
+    padding: .625rem .625rem .375rem;
+    border: 1px solid var(--paper-edge);
+    border-radius: .375rem;
+    background: var(--surface);
+    box-shadow: var(--paper-shadow);
+  }
+
+  .processor-scene {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    aspect-ratio: 4 / 3;
+    border: 1px solid var(--line);
+    border-radius: .25rem;
+    background:
+      linear-gradient(90deg, var(--board-grid) 1px, transparent 1px) center / 16px 16px,
+      linear-gradient(var(--board-grid) 1px, transparent 1px) center / 16px 16px,
+      radial-gradient(ellipse at center, var(--board-light), var(--board) 76%);
+  }
+
+  .processor-scene::before {
+    position: absolute;
+    inset: 0;
+    background:
+      repeating-linear-gradient(0deg, var(--board-line) 0 1px, transparent 1px 13px) center / 86% 29% no-repeat,
+      repeating-linear-gradient(90deg, var(--board-line) 0 1px, transparent 1px 13px) center / 24% 85% no-repeat;
+    content: '';
+  }
+  .processor-scene[data-ready]::before { display: none; }
+  .processor-wiring, .processor-traces { position: absolute; inset: 0; width: 100%; height: 100%; }
+
+  .processor-chip {
+    position: absolute;
+    inset: 33% 36%;
+    display: grid;
+  }
+
+  .processor-chip::before {
+    position: absolute;
+    inset: -.35rem;
+    background:
+      repeating-linear-gradient(0deg, var(--board-metal) 0 2px, transparent 2px 6px) center / 100% 79% no-repeat,
+      repeating-linear-gradient(90deg, var(--board-metal) 0 2px, transparent 2px 6px) center / 79% 100% no-repeat;
+    content: '';
+  }
+
+  .processor-package {
+    position: relative;
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--board-metal);
+    border-radius: .5rem;
+    background: linear-gradient(145deg, light-dark(#674e3e, #49372c), light-dark(#271f1a, #171312));
+    box-shadow: 0 7px 16px rgb(23 13 8 / .29), inset 0 0 0 3px rgb(238 195 153 / .13);
+  }
+
+  .processor-die {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 64%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border: 1px solid #987352;
+    border-radius: .3rem;
+    background:
+      repeating-linear-gradient(135deg, rgb(225 174 124 / .09) 0 1px, transparent 1px 5px),
+      #30251e;
+  }
+
+  .processor-die::after {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle, #ffdbc0, rgb(248 148 87 / .48) 46%, transparent 75%);
+    opacity: var(--chip-power, 0);
+    content: '';
+  }
+  .processor-die .brand-mark { width: 40%; background: #f2bb91; }
+
+  figcaption { display: flex; justify-content: space-between; align-items: center; gap: var(--space-1); min-height: 2rem; color: var(--muted); font-size: .75rem; font-weight: 600; }
+  .processor-control { min-height: 1.75rem; padding: 0 var(--space-1); border: 1px solid var(--control-line); border-radius: .25rem; background: transparent; color: var(--ink); }
+  .processor-control:hover { border-color: var(--accent); color: var(--accent); }
+
+  @media (min-width: 46rem) {
+    .processor-scene { aspect-ratio: 1.16; }
+  }
+</style>

@@ -1,26 +1,31 @@
 ---
 import SiteLayout from '../layouts/SiteLayout.astro';
+import EmptyPanel from '../components/EmptyPanel.astro';
+import PageIntro from '../components/PageIntro.astro';
+import { site } from '../config';
 import { getPublishedNews } from '../lib/news';
 
 const description = 'Search the full text of published Jurvix articles.';
 const hasArticles = (await getPublishedNews()).length > 0;
+if (hasArticles && import.meta.env.PROD && !site.adsensePublisherId?.trim()) {
+  Astro.csp?.insertScriptResource("'wasm-unsafe-eval'");
+}
 ---
 
 <SiteLayout title="Search" description={description} noindex>
-  <div class="page-intro">
-    <h1>Search</h1>
-    <p>{description}</p>
-  </div>
-  <div class="search-page">
+  <PageIntro title="Search" {description}>
     <form class="search-form" action="/search/" method="get" role="search" aria-label="Article search">
       <label for="search-query" class="visually-hidden">Search AI news</label>
       <input id="search-query" type="search" name="q" placeholder="Search articles…" required />
       <button class="button" type="submit">Search</button>
     </form>
-    <p id="search-status" role="status" data-has-articles={String(hasArticles)}>{!hasArticles && 'No articles have been published yet.'}</p>
+  </PageIntro>
+  <div class="search-page content-section">
+    {!hasArticles && <EmptyPanel title="Search opens with the first stories" description="Once articles are published, search will find matches in headlines and article text." />}
+    <p id="search-status" role="status" data-has-articles={String(hasArticles)}></p>
     <ol id="search-results" class="search-results" aria-label="Search results"></ol>
     <button id="search-more" class="button" type="button" hidden>Load more results</button>
-    <noscript><p>Enable JavaScript to search, or <a href="/archive/">browse the archive</a>.</p></noscript>
+    {hasArticles && <noscript><p>Enable JavaScript to search, or <a href="/archive/">browse the archive</a>.</p></noscript>}
   </div>
 </SiteLayout>
 
@@ -54,8 +59,12 @@ const hasArticles = (await getPublishedNews()).length > 0;
       const pagefind = await import(/* @vite-ignore */ bundleUrl);
       const { results }: { results: SearchMatch[] } = await pagefind.search(query);
       const count = results.length;
-      status.textContent = count ? `${count} ${count === 1 ? 'result' : 'results'} for “${query}”` : `No results for “${query}”.`;
-      if (!count) return;
+      if (!count) {
+        status.textContent = `No results for “${query}”.`;
+        return;
+      }
+
+      const resultStatus = `${count} ${count === 1 ? 'result' : 'results'} for “${query}”`;
 
       let shown = 0;
       const loadMore = async () => {
@@ -64,6 +73,7 @@ const hasArticles = (await getPublishedNews()).length > 0;
           const batch = await Promise.all(results.slice(shown, shown + pageSize).map((match) => match.data()));
           resultsList.append(...batch.map(renderResult));
           shown += batch.length;
+          status.textContent = resultStatus;
           more.hidden = shown >= count;
         } catch {
           status.textContent = 'Some results could not be loaded. Please try again.';

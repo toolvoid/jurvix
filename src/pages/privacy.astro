@@ -11,10 +11,10 @@ import { site } from '../config';
   <h2>Analytics</h2>
   <p>When enabled, Cloudflare Web Analytics helps us understand site traffic and page performance. See <a href="https://developers.cloudflare.com/web-analytics/">Cloudflare’s Web Analytics documentation</a>.</p>
   <h2>Email</h2>
-  <p>When you contact us at {site.email}, we receive your email address and the information you choose to send. We use that information to respond to and follow up on your message.</p>
+  <p>When you contact us at <a href={`mailto:${site.email}`}>{site.email}</a>, we receive your email address and the information you choose to send. We use that information to respond to and follow up on your message.</p>
   <h2>Advertising</h2>
   <p>When Google AdSense serves ads on Jurvix, Google and its partners may use cookies or similar technologies to serve, personalize, and measure ads. See <a href="https://policies.google.com/technologies/ads">Google’s advertising privacy information</a>.</p>
   <p>To limit interest-based advertising from participating companies in your browser, visit <a href="https://www.aboutads.info">YourAdChoices</a> or go directly to the <a href="https://optout.aboutads.info/">WebChoices opt-out tool</a>.</p>
   <h2>Links to other sites</h2>
-  <p>Linked sites handle information under their own privacy policies. For privacy questions about Jurvix, email {site.email}.</p>
+  <p>Linked sites handle information under their own privacy policies. For privacy questions about Jurvix, email <a href={`mailto:${site.email}`}>{site.email}</a>.</p>
 </InfoLayout>

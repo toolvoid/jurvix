@@ -1,6 +1,8 @@
 ---
 import type { GetStaticPaths, Page } from 'astro';
 import ArticleCard from '../../components/ArticleCard.astro';
+import EmptyPanel from '../../components/EmptyPanel.astro';
+import PageIntro from '../../components/PageIntro.astro';
 import Pagination from '../../components/Pagination.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
 import { getPublishedNews, type Article } from '../../lib/news';
@@ -28,17 +30,20 @@ interface Props {
 }
 
 const { page, section } = Astro.props;
-const suffix = page.currentPage > 1 ? ` – Page ${page.currentPage}` : '';
+const pageLabel = page.currentPage > 1 ? `Page ${page.currentPage}` : undefined;
+const title = pageLabel ? `${section.title} – ${pageLabel}` : section.title;
 ---
 
-<SiteLayout title={`${section.title}${suffix}`} description={`${section.description}${page.currentPage > 1 ? ` Page ${page.currentPage}.` : ''}`}>
-  <div class="page-intro">
-    <h1>{section.title}{suffix}</h1>
-    <p>{section.description}</p>
-  </div>
-  <div class="listing">
-    {page.data.map((article) => <ArticleCard article={article} variant="row" />)}
-    {!page.data.length && <p class="empty-state">No articles have been published in this section yet.</p>}
+<SiteLayout {title} description={`${section.description}${pageLabel ? ` ${pageLabel}.` : ''}`}>
+  <PageIntro title={section.title} description={section.description} eyebrow={pageLabel} topic={section.id} />
+  <div class="listing content-section">
+    {page.data.length ? (
+      page.data.map((article) => <ArticleCard article={article} variant="row" />)
+    ) : (
+      <EmptyPanel title={section.id === 'today' ? 'First stories are on the way' : `No ${section.title.toLowerCase()} stories yet`} description="Add Jurvix to your feed reader to see new stories as they’re published.">
+        {section.id !== 'today' && <a class="text-link" href="/today/">See all news <span aria-hidden="true">→</span></a>}
+      </EmptyPanel>
+    )}
   </div>
   <Pagination page={page} />
 </SiteLayout>

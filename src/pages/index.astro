@@ -1,11 +1,18 @@
 ---
 import ArticleCard from '../components/ArticleCard.astro';
+import ProcessorBoard from '../components/ProcessorBoard.astro';
 import SiteLayout from '../layouts/SiteLayout.astro';
 import { site } from '../config';
 import { getPublishedNews } from '../lib/news';
+import { categoryNames } from '../lib/topics';
 
 const [lead, ...articles] = (await getPublishedNews()).slice(0, 10);
 const heroMotion = !site.adsensePublisherId?.trim();
+const desks = [
+  { id: 'models', description: 'New models and updates.', icon: 'm12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5' },
+  { id: 'tools', description: 'AI products and workflows.', icon: 'M4 7h16M4 17h16M8 4v6m8 4v6' },
+  { id: 'research', description: 'Papers and key findings.', icon: 'M9 3h6m-5 0v7l-5 8a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-8V3M8 15h8' },
+] as const;
 ---
 
 <SiteLayout home title="AI News" description={site.description}>
@@ -15,8 +22,21 @@ const heroMotion = !site.adsensePublisherId?.trim();
         <canvas class="hero-grid" aria-hidden="true" hidden></canvas>
       </div>
     )}
-    <h1 id="home-title">Daily AI news, <em>simplified.</em></h1>
-    <p>{site.description}</p>
+    <div class="hero-copy">
+      <h1 id="home-title">Daily AI news, <em>simplified.</em></h1>
+      <p>{site.description}</p>
+      <div class="hero-actions">
+        <a class="button" href="/today/">Read today's news <span aria-hidden="true">→</span></a>
+        <a class="button button-secondary" href="/rss/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="19" r="1" /><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16" /></svg>
+          Subscribe via RSS
+        </a>
+      </div>
+      <nav class="hero-topics" aria-label="Explore news by category">
+        {desks.map(({ id }) => <a class:list={['topic', `topic-${id}`]} href={`/${id}/`}>{categoryNames[id]}</a>)}
+      </nav>
+    </div>
+    <ProcessorBoard animate={heroMotion} />
   </section>
   {lead ? (
     <>
@@ -39,7 +59,25 @@ const heroMotion = !site.adsensePublisherId?.trim();
         </section>
       )}
     </>
-  ) : <p class="empty-state">No articles have been published yet.</p>}
+  ) : (
+    <section class="launch-section" aria-labelledby="launch-title">
+      <div class="section-bar"><h2 id="launch-title">First stories land here soon</h2></div>
+      <p>Explore what we cover and follow along as new stories are published.</p>
+      <div class="desk-grid">
+        {desks.map(({ id, description, icon }) => (
+          <a class:list={['desk-card', `desk-${id}`]} href={`/${id}/`}>
+            <span class="desk-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d={icon} /></svg></span>
+            <div>
+              <h3>{categoryNames[id]}</h3>
+              <p>{description}</p>
+            </div>
+            <span class="desk-arrow" aria-hidden="true">↗</span>
+          </a>
+        ))}
+      </div>
+      <a class="text-link launch-rss" href="/rss/">Follow Jurvix via RSS <span aria-hidden="true">→</span></a>
+    </section>
+  )}
 </SiteLayout>
 
 <script>

@@ -1,0 +1,22 @@
+---
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<section class="empty-panel">
+  <span class="empty-icon" aria-hidden="true">
+    <svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h4"/></svg>
+  </span>
+  <div>
+    <h2>{title}</h2>
+    <p>{description}</p>
+    <div class="button-group">
+      <a class="button" href="/rss/">Follow via RSS <span aria-hidden="true">→</span></a>
+      <slot />
+    </div>
+  </div>
+</section>

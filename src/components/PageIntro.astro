@@ -1,0 +1,17 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  eyebrow?: string;
+  topic?: 'today' | 'models' | 'tools' | 'research';
+}
+
+const { title, description, eyebrow, topic } = Astro.props;
+---
+
+<header class="page-panel page-intro" data-topic={topic}>
+  {eyebrow && <p class="eyebrow">{eyebrow}</p>}
+  <h1>{title}</h1>
+  <p class="page-description">{description}</p>
+  <slot />
+</header>
