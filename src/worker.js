@@ -1,5 +1,5 @@
-import { site } from '../src/config.ts';
-import { listingPageSize } from '../src/lib/listing-window.mjs';
+import { site } from './config.ts';
+import { listingPageSize } from './lib/listing-window.mjs';
 
 const archiveUrl = new URL('/archive/', site.url).href;
 
@@ -83,14 +83,16 @@ function sendResponse(request, response) {
   return new Response(request.method === 'HEAD' ? null : response.body, { status: response.status, headers });
 }
 
-export async function onRequest({ request, next, env }) {
+async function fetch(request, env) {
   const { pathname } = new URL(request.url);
   const page = todayPage(pathname);
   const archive = pathname === '/archive/' || pathname === '/archive';
   const sitemap = /^\/sitemap-\d+\.xml$/.test(pathname);
-  if (!((page || archive || sitemap) && ['GET', 'HEAD'].includes(request.method))) return next();
+  if (!((page || archive || sitemap) && ['GET', 'HEAD'].includes(request.method))) {
+    return env.ASSETS.fetch(request);
+  }
 
-  const asset = await next(new Request(request.url));
+  const asset = await env.ASSETS.fetch(new Request(request.url));
   if (!asset.ok) return sendResponse(request, asset);
 
   const timesAsset = await env.ASSETS.fetch(new URL('/listing-times.json', request.url));
@@ -114,3 +116,5 @@ export async function onRequest({ request, next, env }) {
 
   return sendResponse(request, updateListing(asset, { page, lastPage, hasArticles: page ? currentCount > 0 : hasArchive, now }));
 }
+
+export default { fetch };

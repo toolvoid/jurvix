@@ -67,20 +67,15 @@ The repository ships with three fictional sample articles marked as drafts. Add 
 
 Use an HTML link with `rel="sponsored"` for affiliate links in an article. Jurvix adds a visible Sponsored label next to the link and preserves the external link attributes.
 
-## Deploy to Cloudflare Pages
+## Deploy to Cloudflare Workers
 
-1. Push this project and `package-lock.json` to a Git repository.
-2. Create a Pages project from the repository in the Cloudflare dashboard and select your production branch.
-3. Set the build command to `npm run build` and the build output directory to `dist`. Set the root directory to the project directory if it is inside a larger repository. Pages reads the Node version from `.node-version`.
-4. Deploy, then add `jurvix.com` under the Pages project’s custom domains. Follow the dashboard’s DNS instructions.
+The production Worker builds from `main`. Workers Builds uses `npm run build` followed by `npx wrangler deploy`. The Wrangler configuration serves the static Astro output from `dist/`, including `/rss.xml`, `/robots.txt`, `/sitemap-index.xml`, and the custom `404.html`.
 
-Use the plain static output for Pages. The build includes `/rss.xml`, `/robots.txt`, `/sitemap-index.xml`, and the project’s custom `404.html`. Check the file count in the build log as the archive grows. The free Pages plan supports up to 20,000 files per site.
-
-Cloudflare Pages runs the function in `functions/` for Today, Archive, and the sitemap. It applies the 24-hour cutoff on request, so articles move between the listings without a rebuild. To preview the cutoff locally, build the site and run `npx wrangler pages dev dist`.
+The Worker applies the 24-hour cutoff to Today, Archive, and the sitemap on request, so articles move between the listings without a rebuild. To preview the Worker locally, build the site and run `npx wrangler dev`.
 
 Cloudflare applies `public/_headers` to the deployed static output. Those rules prevent cross-origin framing and set long browser caching for fingerprinted `/_astro/` assets. The production build also applies Astro’s script policy when AdSense is disabled. The base Cloudflare headers apply with either ad setting.
 
-See the [Cloudflare Pages build configuration](https://developers.cloudflare.com/pages/configuration/build-configuration/) and [custom domains guide](https://developers.cloudflare.com/pages/configuration/custom-domains/).
+See the [Workers Builds configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/) and [static assets guide](https://developers.cloudflare.com/workers/static-assets/binding/).
 
 ## Configure ads
 

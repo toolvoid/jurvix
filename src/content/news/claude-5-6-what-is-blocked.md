@@ -1,11 +1,11 @@
 ---
 title: "Claude 5.6: What Is Blocked and Should You Care?"
-date: 2026-12-24
+date: 2026-12-24T09:33:55+05:30
 summary: "Claude Opus 5.6 and Sonnet 5.6 are out with new limits. Here is what gets blocked and whether students and app builders are affected."
 category: models
 image: /images/claude-5-6-what-is-blocked-cover.webp
 imageAlt: "Claude 5.6: What gets blocked? Labels read Allowed and Switched."
-draft: true
+draft: false
 ---
 
 Claude 5.6 is here, with two new models and new limits. If you use Claude to study or build apps, most of your work should be fine. If you are trying to build your own AI model from the ground up, parts of it may now be blocked.
