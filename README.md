@@ -49,7 +49,7 @@ Explain what the change means for readers.
 
 Draft previews exist on the development server. Production builds exclude drafts from article pages, listings, search, and RSS.
 
-Use `models`, `tools`, `research`, or `news` for the `category`. Dates use `YYYY-MM-DD` and display in UTC. The remaining fields are optional.
+Use `models`, `tools`, `research`, or `news` for the `category`. When publishing, set `date` to the publication time with a time-zone offset, such as `2026-12-24T18:30:00+05:30`. Today shows the article for 24 hours from that time, then Archive lists it by year and month. Its article URL and category listing stay available. Existing date-only values are read as midnight UTC, and displayed dates use UTC. The remaining fields are optional.
 
 | Field | Value |
 | --- | --- |
@@ -75,6 +75,8 @@ Use an HTML link with `rel="sponsored"` for affiliate links in an article. Jurvi
 4. Deploy, then add `jurvix.com` under the Pages project’s custom domains. Follow the dashboard’s DNS instructions.
 
 Use the plain static output for Pages. The build includes `/rss.xml`, `/robots.txt`, `/sitemap-index.xml`, and the project’s custom `404.html`. Check the file count in the build log as the archive grows. The free Pages plan supports up to 20,000 files per site.
+
+Cloudflare Pages runs the function in `functions/` for Today, Archive, and the sitemap. It applies the 24-hour cutoff on request, so articles move between the listings without a rebuild. To preview the cutoff locally, build the site and run `npx wrangler pages dev dist`.
 
 Cloudflare applies `public/_headers` to the deployed static output. Those rules prevent cross-origin framing and set long browser caching for fingerprinted `/_astro/` assets. The production build also applies Astro’s script policy when AdSense is disabled. The base Cloudflare headers apply with either ad setting.
 

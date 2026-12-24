@@ -5,19 +5,21 @@ import EmptyPanel from '../../components/EmptyPanel.astro';
 import PageIntro from '../../components/PageIntro.astro';
 import Pagination from '../../components/Pagination.astro';
 import SiteLayout from '../../layouts/SiteLayout.astro';
+import { archiveTime, listingPageSize } from '../../lib/listing-window.mjs';
 import { getPublishedNews, type Article } from '../../lib/news';
 import { sections } from '../../lib/topics';
 
 export const getStaticPaths = (async ({ paginate }) => {
   const articles = await getPublishedNews();
+  const now = Date.now();
 
   return sections.flatMap((section) => {
     const entries = section.id === 'today'
-      ? articles
+      ? articles.filter(({ data }) => archiveTime(data.date) > now)
       : articles.filter(({ data }) => data.category === section.id);
 
     return paginate(entries, {
-      pageSize: 10,
+      pageSize: listingPageSize,
       params: { section: section.id },
       props: { section },
     });
@@ -30,18 +32,28 @@ interface Props {
 }
 
 const { page, section } = Astro.props;
+const today = section.id === 'today';
+const hasArticles = page.data.length > 0;
 const pageLabel = page.currentPage > 1 ? `Page ${page.currentPage}` : undefined;
 const title = pageLabel ? `${section.title} – ${pageLabel}` : section.title;
 ---
 
-<SiteLayout {title} description={`${section.description}${pageLabel ? ` ${pageLabel}.` : ''}`} noindex={page.data.length === 0}>
+<SiteLayout {title} description={`${section.description}${pageLabel ? ` ${pageLabel}.` : ''}`} noindex={!hasArticles}>
   <PageIntro title={section.title} description={section.description} eyebrow={pageLabel} topic={section.id} />
   <div class="listing content-section">
-    {page.data.length ? (
-      page.data.map((article) => <ArticleCard article={article} variant="row" />)
-    ) : (
-      <EmptyPanel title={section.id === 'today' ? 'First stories are on the way' : `No ${section.title.toLowerCase()} stories yet`} description="Add Jurvix to your feed reader to see new stories as they’re published.">
-        {section.id !== 'today' && <a class="text-link" href="/today/">See all news <span aria-hidden="true">→</span></a>}
+    {page.data.map((article) => (
+      <ArticleCard {article} variant="row" todayUntil={today ? archiveTime(article.data.date) : undefined} />
+    ))}
+    {today && (
+      <div data-listing-empty hidden={hasArticles}>
+        <EmptyPanel title="No stories in the last 24 hours" description="Read earlier stories in the archive or follow the feed for new ones.">
+          <a class="text-link" href="/archive/">Browse the archive <span aria-hidden="true">→</span></a>
+        </EmptyPanel>
+      </div>
+    )}
+    {!today && !hasArticles && (
+      <EmptyPanel title={`No ${section.title.toLowerCase()} stories yet`} description="Add Jurvix to your feed reader to see new stories as they’re published.">
+        <a class="text-link" href="/archive/">Browse past stories <span aria-hidden="true">→</span></a>
       </EmptyPanel>
     )}
   </div>
