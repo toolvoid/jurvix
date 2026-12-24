@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 397" role="img" aria-labelledby="layers-title layers-desc">
+  <title id="layers-title">Three steps in internal agent oversight</title>
+  <desc id="layers-desc">Automated blockers screen actions before they run. Separate monitors review sampled logs afterward, including some blocked actions. Human reviewers receive selected cases and decide whether they merit investigation.</desc>
+  <rect width="620" height="397" rx="24" fill="#10172b"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="32" y="52" fill="#f6f8ff" font-size="30" font-weight="700">Internal agent oversight</text>
+    <g fill="#1e2a44">
+      <rect x="30" y="79" width="560" height="86" rx="12"/>
+      <rect x="30" y="180" width="560" height="86" rx="12"/>
+      <rect x="30" y="281" width="560" height="86" rx="12"/>
+    </g>
+    <g fill="#85dcfb" font-size="24" font-weight="700">
+      <text x="52" y="114">Automated blocking</text>
+      <text x="52" y="215">Later monitoring</text>
+      <text x="52" y="316">Human review</text>
+    </g>
+    <g fill="#f6f8ff" font-size="23">
+      <text x="52" y="145">Screens actions before they run</text>
+      <text x="52" y="246">Reviews a sample of activity logs</text>
+      <text x="52" y="347">Assesses cases surfaced by monitoring</text>
+    </g>
+  </g>
+</svg>

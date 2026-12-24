@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 670" role="img" aria-labelledby="finance-benchmarks-title finance-benchmarks-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="finance-benchmarks-title">Two finance benchmarks with different leaders</title>
+  <desc id="finance-benchmarks-desc">OpenAI internal 56-task test: GPT-6.3 Astra 50.9 percent, Claude Fable 5.2 46.8 percent. Independent Vals Finance Agent v2.1: Claude Fable 5.2 69.47 percent, rank 1, 4.83 dollars per test; GPT-6.3 Astra 65.95 percent, rank 12, 10.19 dollars per test. The two tests are not comparable.</desc>
+  <rect width="600" height="670" rx="20" fill="#0f1b33" />
+  <text x="300" y="46" font-size="28" fill="#f4f7ff" text-anchor="middle" font-weight="700">Two tests, two different leaders</text>
+  <rect x="25" y="70" width="550" height="230" rx="16" fill="#1c2c4f" stroke="#ffd166" stroke-width="3" />
+  <text x="50" y="105" font-size="25" fill="#ffd166" text-anchor="start" font-weight="700">OpenAI internal test</text>
+  <text x="50" y="138" font-size="25" fill="#b8c4dc" text-anchor="start" font-weight="400">Average on 56 banking tasks</text>
+  <text x="50" y="178" font-size="25" fill="#f4f7ff" text-anchor="start" font-weight="400">GPT-6.3 Astra</text>
+  <text x="550" y="178" font-size="25" fill="#ffd166" text-anchor="end" font-weight="700">50.9%</text>
+  <rect x="50" y="190" width="500" height="22" rx="11" fill="#2b3d66" />
+  <rect x="50" y="190" width="254.5" height="22" rx="11" fill="#ffd166" />
+  <text x="50" y="244" font-size="25" fill="#f4f7ff" text-anchor="start" font-weight="400">Claude Fable 5.2</text>
+  <text x="550" y="244" font-size="25" fill="#4fd1c5" text-anchor="end" font-weight="700">46.8%</text>
+  <rect x="50" y="256" width="500" height="22" rx="11" fill="#2b3d66" />
+  <rect x="50" y="256" width="234.0" height="22" rx="11" fill="#4fd1c5" />
+  <text x="300" y="333" font-size="25" fill="#ff8c7a" text-anchor="middle" font-weight="700">Each test uses its own scoring</text>
+  <rect x="25" y="355" width="550" height="260" rx="16" fill="#1c2c4f" stroke="#4fd1c5" stroke-width="3" />
+  <text x="50" y="390" font-size="25" fill="#4fd1c5" text-anchor="start" font-weight="700">Vals Finance Agent v2.1</text>
+  <text x="50" y="423" font-size="25" fill="#b8c4dc" text-anchor="start" font-weight="400">Independent test, December 22</text>
+  <text x="50" y="463" font-size="25" fill="#f4f7ff" text-anchor="start" font-weight="400">Claude Fable 5.2 (rank 1)</text>
+  <text x="550" y="463" font-size="25" fill="#4fd1c5" text-anchor="end" font-weight="700">69.47%</text>
+  <rect x="50" y="475" width="500" height="22" rx="11" fill="#2b3d66" />
+  <rect x="50" y="475" width="347.4" height="22" rx="11" fill="#4fd1c5" />
+  <text x="50" y="529" font-size="25" fill="#f4f7ff" text-anchor="start" font-weight="400">GPT-6.3 Astra (rank 12)</text>
+  <text x="550" y="529" font-size="25" fill="#ffd166" text-anchor="end" font-weight="700">65.95%</text>
+  <rect x="50" y="541" width="500" height="22" rx="11" fill="#2b3d66" />
+  <rect x="50" y="541" width="329.8" height="22" rx="11" fill="#ffd166" />
+  <text x="300" y="595" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Cost per test: Fable $4.83, Astra $10.19</text>
+  <text x="300" y="645" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">All bars use a 0 to 100% scale</text>
+</svg>

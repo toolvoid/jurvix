@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 466" role="img" aria-labelledby="funnel-title funnel-desc">
+  <title id="funnel-title">METR’s first round of monitoring trials</title>
+  <desc id="funnel-desc">Of 861 simulated trials, the later monitoring pipeline sampled 646. Its first automated stage flagged 272. Reports surfaced 17 to human reviewers, who flagged zero as concerning.</desc>
+  <rect width="620" height="466" rx="24" fill="#10172b"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="32" y="49" fill="#f6f8ff" font-size="30" font-weight="700">METR’s monitoring results</text>
+    <text x="33" y="82" fill="#c2d0e6" font-size="21">First round of simulated trials</text>
+    <g fill="#1e2a44">
+      <rect x="30" y="110" width="560" height="54" rx="10"/>
+      <rect x="30" y="176" width="560" height="54" rx="10"/>
+      <rect x="30" y="242" width="560" height="54" rx="10"/>
+      <rect x="30" y="308" width="560" height="54" rx="10"/>
+      <rect x="30" y="374" width="560" height="54" rx="10" fill="#26344f"/>
+    </g>
+    <g fill="#85dcfb" font-size="30" font-weight="750" text-anchor="middle">
+      <text x="83" y="148">861</text>
+      <text x="83" y="214">646</text>
+      <text x="83" y="280">272</text>
+      <text x="83" y="346">17</text>
+      <text x="83" y="412">0</text>
+    </g>
+    <g fill="#f6f8ff" font-size="25">
+      <text x="130" y="146">Simulated trials</text>
+      <text x="130" y="212">Sampled for later monitoring</text>
+      <text x="130" y="278">Flagged by the first monitor</text>
+      <text x="130" y="344">Surfaced for human review</text>
+      <text x="130" y="410">Flagged as concerning by humans</text>
+    </g>
+  </g>
+</svg>

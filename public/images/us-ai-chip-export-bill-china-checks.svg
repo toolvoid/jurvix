@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-labelledby="checks-title checks-desc">
+  <title id="checks-title">Proposed checks on covered AI chips sent abroad</title>
+  <desc id="checks-desc">If enacted, S. 6088 could lead to anti-diversion checks on covered data-center products shipped abroad, including to India. Examples in the bill include on-site audits, confirmation from eligible U.S. companies or their subsidiaries, and software-based location verification. Implementing rules would determine which methods apply.</desc>
+  <rect width="600" height="640" rx="24" fill="#0d1330" />
+  <text x="300" y="48" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Covered AI chips sent abroad</text>
+  <text x="300" y="82" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Proposal could also apply in India</text>
+  <rect x="40" y="110" width="190" height="120" rx="18" fill="#1b2547" stroke="#8fa3d9" stroke-width="3" />
+  <rect x="370" y="110" width="190" height="120" rx="18" fill="#1b2547" stroke="#4cc9a0" stroke-width="3" />
+  <rect x="110" y="128" width="50" height="50" rx="8" fill="#ffd166" />
+  <path d="M120,118 v10 M120,178 v10" stroke="#ffd166" stroke-width="5" />
+  <path d="M135,118 v10 M135,178 v10" stroke="#ffd166" stroke-width="5" />
+  <path d="M150,118 v10 M150,178 v10" stroke="#ffd166" stroke-width="5" />
+  <text x="135" y="215" font-size="22" fill="#fff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">US AI chip</text>
+  <rect x="435" y="126" width="60" height="15" rx="4" fill="#4cc9a0" />
+  <circle cx="445" cy="133" r="3" fill="#0d1330" />
+  <rect x="435" y="146" width="60" height="15" rx="4" fill="#4cc9a0" />
+  <circle cx="445" cy="153" r="3" fill="#0d1330" />
+  <rect x="435" y="166" width="60" height="15" rx="4" fill="#4cc9a0" />
+  <circle cx="445" cy="173" r="3" fill="#0d1330" />
+  <text x="465" y="215" font-size="22" fill="#fff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Server in India</text>
+  <path d="M230,170 C280,120 320,120 370,170" stroke="#8fa3d9" stroke-width="4" fill="none" />
+  <text x="300" y="278" font-size="24" fill="#ffd166" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Possible anti-diversion checks</text>
+  <rect x="60" y="300" width="480" height="84" rx="18" fill="#1b2547" stroke="#4cc9a0" stroke-width="3" />
+  <circle cx="105" cy="342" r="20" fill="#4cc9a0" />
+  <text x="105" y="350" font-size="22" fill="#0d1330" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">1</text>
+  <text x="320" y="336" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">On-site check</text>
+  <text x="320" y="366" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Audits at the approved site</text>
+  <rect x="60" y="400" width="480" height="84" rx="18" fill="#1b2547" stroke="#ffd166" stroke-width="3" />
+  <circle cx="105" cy="442" r="20" fill="#ffd166" />
+  <text x="105" y="450" font-size="22" fill="#0d1330" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">2</text>
+  <text x="320" y="436" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Company confirmation</text>
+  <text x="320" y="466" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">A U.S. firm accounts for the chips</text>
+  <rect x="60" y="500" width="480" height="84" rx="18" fill="#1b2547" stroke="#ff7b9c" stroke-width="3" />
+  <circle cx="105" cy="542" r="20" fill="#ff7b9c" />
+  <text x="105" y="550" font-size="22" fill="#0d1330" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">3</text>
+  <text x="320" y="536" font-size="24" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Location verification</text>
+  <text x="320" y="566" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Software checks chip location</text>
+  <text x="300" y="616" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Rules would determine which checks apply</text>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" role="img" aria-labelledby="finance-workflow-title finance-workflow-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="finance-workflow-title">From source data to a checked document</title>
+  <desc id="finance-workflow-desc">Source data and an AI model produce evidence you can open, then a draft workbook or memo, which a person checks and approves.</desc>
+  <rect width="600" height="680" rx="20" fill="#0f1b33" />
+  <text x="300" y="46" font-size="28" fill="#f4f7ff" text-anchor="middle" font-weight="700">From data to a checked document</text>
+  <rect x="30" y="75" width="255" height="130" rx="16" fill="#1c2c4f" stroke="#4fd1c5" stroke-width="3" />
+  <text x="157" y="122" font-size="25" fill="#4fd1c5" text-anchor="middle" font-weight="700">1. Source data</text>
+  <text x="157" y="153" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Filings, market</text>
+  <text x="157" y="187" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">data, firm files</text>
+  <rect x="315" y="75" width="255" height="130" rx="16" fill="#1c2c4f" stroke="#ffd166" stroke-width="3" />
+  <text x="442" y="122" font-size="25" fill="#ffd166" text-anchor="middle" font-weight="700">2. AI model</text>
+  <text x="442" y="153" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Searches and</text>
+  <text x="442" y="187" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">analyses</text>
+  <path d="M157,210 L157,252" stroke="#b8c4dc" stroke-width="4" fill="none" stroke-dasharray="8 8" />
+  <path d="M148,243 L157,254 L166,243" fill="none" stroke="#b8c4dc" stroke-width="4" />
+  <path d="M442,210 L442,252" stroke="#b8c4dc" stroke-width="4" fill="none" stroke-dasharray="8 8" />
+  <path d="M433,243 L442,254 L451,243" fill="none" stroke="#b8c4dc" stroke-width="4" />
+  <rect x="30" y="260" width="540" height="100" rx="16" fill="#1c2c4f" stroke="#f4f7ff" stroke-width="3" />
+  <text x="300" y="302" font-size="25" fill="#f4f7ff" text-anchor="middle" font-weight="700">3. Evidence you can open</text>
+  <text x="300" y="336" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Document, date, currency, period</text>
+  <path d="M300,365 L300,402" stroke="#b8c4dc" stroke-width="4" fill="none" stroke-dasharray="8 8" />
+  <path d="M291,393 L300,404 L309,393" fill="none" stroke="#b8c4dc" stroke-width="4" />
+  <rect x="30" y="410" width="540" height="90" rx="16" fill="#1c2c4f" stroke="#4fd1c5" stroke-width="3" />
+  <text x="300" y="446" font-size="25" fill="#4fd1c5" text-anchor="middle" font-weight="700">4. Draft workbook or memo</text>
+  <text x="300" y="482" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Editable, in the firm’s format</text>
+  <path d="M300,505 L300,542" stroke="#b8c4dc" stroke-width="4" fill="none" stroke-dasharray="8 8" />
+  <path d="M291,533 L300,544 L309,533" fill="none" stroke="#b8c4dc" stroke-width="4" />
+  <rect x="30" y="550" width="540" height="100" rx="16" fill="#1c2c4f" stroke="#ff8c7a" stroke-width="3" />
+  <text x="300" y="592" font-size="25" fill="#ff8c7a" text-anchor="middle" font-weight="700">5. A person checks and approves</text>
+  <text x="300" y="626" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Recalculate figures, verify sources</text>
+</svg>

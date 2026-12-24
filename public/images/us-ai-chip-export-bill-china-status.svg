@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="status-title status-desc">
+  <title id="status-title">Legislative status of S. 6088 as of December 24, 2026</title>
+  <desc id="status-desc">The Senate passed the bill by unanimous consent, and the House vote was 331 to zero. The bill was presented to the president on December 21. A signature or veto had not been confirmed as of December 24. Overriding a regular veto requires a two-thirds vote in each chamber.</desc>
+  <rect width="600" height="600" rx="24" fill="#0d1330" />
+  <text x="300" y="48" font-size="28" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Where S. 6088 stands</text>
+  <path d="M300,190 L300,230" stroke="#8fa3d9" stroke-width="4" fill="none" />
+  <path d="M300,340 L300,380" stroke="#8fa3d9" stroke-width="4" fill="none" />
+  <rect x="60" y="80" width="480" height="110" rx="18" fill="#1b2547" stroke="#4cc9a0" stroke-width="3" />
+  <text x="300" y="116" font-size="25" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Congress passed the bill</text>
+  <text x="300" y="148" font-size="23" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">House 331–0; Senate consent</text>
+  <rect x="60" y="230" width="480" height="110" rx="18" fill="#1b2547" stroke="#ffd166" stroke-width="3" />
+  <text x="300" y="266" font-size="25" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Presented to the president</text>
+  <text x="300" y="298" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">December 21, 2026</text>
+  <rect x="60" y="380" width="480" height="110" rx="18" fill="#1b2547" stroke="#8fa3d9" stroke-width="3" />
+  <text x="300" y="416" font-size="25" fill="#fff" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">If a regular veto is issued</text>
+  <text x="300" y="448" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Two-thirds in each chamber can override</text>
+  <text x="300" y="532" font-size="24" fill="#c9d4ff" font-weight="normal" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">Status as of December 24, 2026</text>
+  <text x="300" y="566" font-size="26" fill="#ffd166" font-weight="bold" text-anchor="middle" font-family="Arial,Helvetica,sans-serif">No signature or veto confirmed</text>
+</svg>

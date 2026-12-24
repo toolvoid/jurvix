@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 550" role="img" aria-labelledby="finance-access-title finance-access-desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="finance-access-title">The model and the finance plan are different</title>
+  <desc id="finance-access-desc">GPT-6.3 Astra is a general model. ChatGPT for Financial Services is a separate Enterprise-based plan for eligible institutions, with licensed data. No India price or rollout date is confirmed.</desc>
+  <rect width="600" height="550" rx="20" fill="#0f1b33" />
+  <text x="300" y="46" font-size="28" fill="#f4f7ff" text-anchor="middle" font-weight="700">Model and plan access</text>
+  <rect x="30" y="75" width="540" height="150" rx="16" fill="#1c2c4f" stroke="#ffd166" stroke-width="3" />
+  <text x="300" y="118" font-size="25" fill="#ffd166" text-anchor="middle" font-weight="700">GPT-6.3 Astra (the model)</text>
+  <text x="300" y="153" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">General model, announced December 11</text>
+  <text x="300" y="184" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">ChatGPT, Codex and API</text>
+  <text x="300" y="218" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">for eligible plans</text>
+  <text x="300" y="267" font-size="40" fill="#ff8c7a" text-anchor="middle" font-weight="700">≠</text>
+  <rect x="30" y="290" width="540" height="190" rx="16" fill="#1c2c4f" stroke="#4fd1c5" stroke-width="3" />
+  <text x="300" y="333" font-size="25" fill="#4fd1c5" text-anchor="middle" font-weight="700">ChatGPT for Financial Services</text>
+  <text x="300" y="373" font-size="25" fill="#f4f7ff" text-anchor="middle" font-weight="400">Separate Enterprise-based plan</text>
+  <text x="300" y="405" font-size="25" fill="#f4f7ff" text-anchor="middle" font-weight="400">Eligible institutions only</text>
+  <text x="300" y="437" font-size="25" fill="#f4f7ff" text-anchor="middle" font-weight="400">Licensed data with limits</text>
+  <text x="300" y="470" font-size="25" fill="#b8c4dc" text-anchor="middle" font-weight="400">Price through sales</text>
+  <text x="300" y="520" font-size="25" fill="#ff8c7a" text-anchor="middle" font-weight="700">India retail access unconfirmed</text>
+</svg>

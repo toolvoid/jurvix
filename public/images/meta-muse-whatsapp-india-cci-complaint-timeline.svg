@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" role="img" aria-labelledby="muse-timeline-title muse-timeline-desc">
+  <title id="muse-timeline-title">December 2026 in India</title>
+  <desc id="muse-timeline-desc">Instinct faced a cutoff before the Muse launch on 16 December in India. The reported filing on 19 December became public on 22 December.</desc>
+  <rect width="600" height="640" rx="24" fill="#0e1430" />
+  <text x="30" y="52" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#f4f7ff" text-anchor="start">December 2026</text>
+  <path d="M60,120 L60,560" stroke="#5eead4" stroke-width="5" fill="none" stroke-dasharray="8 10" />
+  <rect x="100" y="90" width="470" height="86" rx="18" fill="#1b2547" stroke="none" stroke-width="3" />
+  <circle cx="60" cy="133" r="16" fill="#fb7185" />
+  <text x="122" y="124" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fb7185" text-anchor="start">14 Dec</text>
+  <text x="122" y="156" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#f4f7ff" text-anchor="start">Instinct faces cutoff</text>
+  <rect x="100" y="198" width="470" height="86" rx="18" fill="#1b2547" stroke="none" stroke-width="3" />
+  <circle cx="60" cy="241" r="16" fill="#5eead4" />
+  <text x="122" y="232" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5eead4" text-anchor="start">16 Dec IST</text>
+  <text x="122" y="264" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#f4f7ff" text-anchor="start">Meta announces Muse</text>
+  <rect x="100" y="306" width="470" height="86" rx="18" fill="#1b2547" stroke="none" stroke-width="3" />
+  <circle cx="60" cy="349" r="16" fill="#a78bfa" />
+  <text x="122" y="340" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#a78bfa" text-anchor="start">18 Dec</text>
+  <text x="122" y="372" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#f4f7ff" text-anchor="start">Ministry seeks answers</text>
+  <rect x="100" y="414" width="470" height="86" rx="18" fill="#1b2547" stroke="none" stroke-width="3" />
+  <circle cx="60" cy="457" r="16" fill="#fbbf24" />
+  <text x="122" y="448" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24" text-anchor="start">19 Dec</text>
+  <text x="122" y="480" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#f4f7ff" text-anchor="start">Reported CCI filing</text>
+  <rect x="100" y="522" width="470" height="86" rx="18" fill="#1b2547" stroke="none" stroke-width="3" />
+  <circle cx="60" cy="565" r="16" fill="#fbbf24" />
+  <text x="122" y="556" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#fbbf24" text-anchor="start">22 Dec</text>
+  <text x="122" y="588" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#f4f7ff" text-anchor="start">Press reports the filing</text>
+</svg>
