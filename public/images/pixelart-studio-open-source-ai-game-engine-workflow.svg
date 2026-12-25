@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 922" role="img" aria-labelledby="title desc">
+<title id="title">From an idea to a playable game</title>
+<desc id="desc">Describe a mechanic, let your existing model write Lua through MCP, preview the result, playtest it, then export.</desc>
+<style>
+text{font-family:Arial,sans-serif;fill:#fff8ed}.sub{fill:#ccdaef;font-size:23px}.pulse{animation:light 4.8s ease-in-out infinite;animation-delay:var(--delay)}@keyframes light{0%,24%,100%{opacity:.18}9%{opacity:1}}@media(prefers-reduced-motion:reduce){.pulse{animation:none;opacity:.4}}
+</style>
+<rect width="600" height="922" rx="26" fill="#131934"/>
+<text x="34" y="55" font-size="35" font-weight="700">From idea to playable game</text>
+<text x="35" y="95" class="sub">A pixelart.studio workflow</text>
+<path d="M85 228v31m-8 -12 8 8 8-8" fill="none" stroke="#ffc576" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(30 126)">
+ <rect width="540" height="104" rx="18" fill="#202a4b"/>
+ <rect class="pulse" style="--delay:0.0s" x="1" y="1" width="538" height="102" rx="17" stroke="#ffc576" stroke-width="3" fill="none"/>
+ <circle cx="55" cy="52" r="34" fill="#ffc576"/>
+ <path transform="translate(55 52)" d="M-8 4a14 14 0 1 1 16 0l-3 7H-5ZM-4 17h8" fill="none" stroke="#141a36" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="106" y="43" font-size="27" font-weight="bold">1. Describe one idea</text>
+ <text x="106" y="78" class="sub">Try a rotating platform.</text>
+</g>
+<path d="M85 360v31m-8 -12 8 8 8-8" fill="none" stroke="#64e0dd" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(30 258)">
+ <rect width="540" height="104" rx="18" fill="#202a4b"/>
+ <rect class="pulse" style="--delay:0.8s" x="1" y="1" width="538" height="102" rx="17" stroke="#64e0dd" stroke-width="3" fill="none"/>
+ <circle cx="55" cy="52" r="34" fill="#64e0dd"/>
+ <path transform="translate(55 52)" d="M-8 -10l-11 10 11 10M8 -10l11 10-11 10M4 -16l-8 32" fill="none" stroke="#141a36" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="106" y="43" font-size="27" font-weight="bold">2. Your coding model</text>
+ <text x="106" y="78" class="sub">It writes the Lua game rules.</text>
+</g>
+<path d="M85 492v31m-8 -12 8 8 8-8" fill="none" stroke="#cbb4ff" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(30 390)">
+ <rect width="540" height="104" rx="18" fill="#202a4b"/>
+ <rect class="pulse" style="--delay:1.6s" x="1" y="1" width="538" height="102" rx="17" stroke="#cbb4ff" stroke-width="3" fill="none"/>
+ <circle cx="55" cy="52" r="34" fill="#cbb4ff"/>
+ <path transform="translate(55 52)" d="M-6 -15v9m12-9v9M-12-6h24v6a12 12 0 0 1-24 0ZM0 12v7" fill="none" stroke="#141a36" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="106" y="43" font-size="27" font-weight="bold">3. Connect through MCP</text>
+ <text x="106" y="78" class="sub">The assistant calls engine tools.</text>
+</g>
+<path d="M85 624v31m-8 -12 8 8 8-8" fill="none" stroke="#ffc576" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(30 522)">
+ <rect width="540" height="104" rx="18" fill="#202a4b"/>
+ <rect class="pulse" style="--delay:2.4s" x="1" y="1" width="538" height="102" rx="17" stroke="#ffc576" stroke-width="3" fill="none"/>
+ <circle cx="55" cy="52" r="34" fill="#ffc576"/>
+ <path transform="translate(55 52)" d="M-19-14h38v27h-38ZM-5-7l11 7-11 7ZM-9 19H9" fill="none" stroke="#141a36" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="106" y="43" font-size="27" font-weight="bold">4. Preview in the engine</text>
+ <text x="106" y="78" class="sub">Run the Lua code and see it play.</text>
+</g>
+<path d="M85 756v31m-8 -12 8 8 8-8" fill="none" stroke="#64e0dd" stroke-width="5" stroke-linecap="round"/>
+<g transform="translate(30 654)">
+ <rect width="540" height="104" rx="18" fill="#202a4b"/>
+ <rect class="pulse" style="--delay:3.2s" x="1" y="1" width="538" height="102" rx="17" stroke="#64e0dd" stroke-width="3" fill="none"/>
+ <circle cx="55" cy="52" r="34" fill="#64e0dd"/>
+ <path transform="translate(55 52)" d="M-17 12q-6 0-3-12l3-10q2-6 9-4l8 2 8-2q7-2 9 4l3 10q3 12-3 12l-10-7H-7ZM-13-3h8m-4-4v8M9-4h1m4 4h1" fill="none" stroke="#141a36" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="106" y="43" font-size="27" font-weight="bold">5. Playtest it yourself</text>
+ <text x="106" y="78" class="sub">Check the timing. Ask for a tweak.</text>
+</g>
+<g transform="translate(30 786)">
+ <rect width="540" height="104" rx="18" fill="#202a4b"/>
+ <rect class="pulse" style="--delay:4.0s" x="1" y="1" width="538" height="102" rx="17" stroke="#cbb4ff" stroke-width="3" fill="none"/>
+ <circle cx="55" cy="52" r="34" fill="#cbb4ff"/>
+ <path transform="translate(55 52)" d="M0-19V6m-9-9 9 9 9-9M-17 6v10h34V6" fill="none" stroke="#141a36" stroke-width="3.3" stroke-linejoin="round" stroke-linecap="round"/>
+ <text x="106" y="43" font-size="27" font-weight="bold">6. Export your game</text>
+ <text x="106" y="78" class="sub">Choose Linux, Windows or web.</text>
+</g>
+</svg>
