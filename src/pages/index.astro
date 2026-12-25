@@ -6,12 +6,13 @@ import { site } from '../config';
 import { getPublishedNews } from '../lib/news';
 import { categoryNames } from '../lib/topics';
 
-const [lead, ...articles] = (await getPublishedNews()).slice(0, 10);
+const [lead, ...articles] = (await getPublishedNews()).slice(0, 15);
 const heroMotion = !site.adsensePublisherId?.trim();
 const desks = [
   { id: 'models', description: 'New models and updates.', icon: 'm12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5' },
   { id: 'tools', description: 'AI products and workflows.', icon: 'M4 7h16M4 17h16M8 4v6m8 4v6' },
   { id: 'research', description: 'Papers and key findings.', icon: 'M9 3h6m-5 0v7l-5 8a2 2 0 0 0 1.7 3h10.6a2 2 0 0 0 1.7-3l-5-8V3M8 15h8' },
+  { id: 'industry', description: 'Policy, companies and community.', icon: 'M3 21h18M5 21V8l7-5 7 5v13M9 21v-5h6v5M9 10h.01M15 10h.01' },
 ] as const;
 ---
 

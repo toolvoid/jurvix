@@ -2,7 +2,7 @@
 title: "Meta Muse on WhatsApp: India's CCI complaint explained"
 date: 2026-12-24T22:55:49+05:30
 summary: "An Indian nonprofit wants WhatsApp reopened to rival AI assistants. The complaint asks for a temporary restriction on Muse if rivals remain excluded."
-category: news
+category: industry
 image: /images/meta-muse-whatsapp-india-cci-complaint-cover.png
 imageAlt: "One assistant inside a WhatsApp-style chat window and three rivals across a dashed line."
 source: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/

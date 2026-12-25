@@ -49,7 +49,7 @@ Explain what the change means for readers.
 
 Draft previews exist on the development server. Production builds exclude drafts from article pages, listings, search, and RSS.
 
-Use `models`, `tools`, `research`, or `news` for the `category`. When publishing, set `date` to the publication time with a time-zone offset, such as `2026-12-24T18:30:00+05:30`. Today shows the article for 24 hours from that time, then Archive lists it by year and month. Its article URL and category listing stay available. Existing date-only values are read as midnight UTC, and displayed dates use UTC. The remaining fields are optional.
+The `category` field is required. Use `models`, `tools`, `research`, or `industry`; missing or invalid values fail content validation. When publishing, set `date` to the publication time with a time-zone offset, such as `2026-12-24T18:30:00+05:30`. Today shows the article for 24 hours from that time, then Archive lists it by year and month. Its article URL and category listing stay available. Existing date-only values are read as midnight UTC, and displayed dates use UTC. The remaining fields are optional.
 
 | Field | Value |
 | --- | --- |

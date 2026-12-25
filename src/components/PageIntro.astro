@@ -1,9 +1,11 @@
 ---
+import type { Category } from '../lib/topics';
+
 interface Props {
   title: string;
   description: string;
   eyebrow?: string;
-  topic?: 'today' | 'models' | 'tools' | 'research';
+  topic?: 'today' | Category;
 }
 
 const { title, description, eyebrow, topic } = Astro.props;

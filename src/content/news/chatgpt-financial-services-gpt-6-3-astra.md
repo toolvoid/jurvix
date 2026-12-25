@@ -2,7 +2,7 @@
 title: "ChatGPT for Financial Services gets GPT-6.3 Astra"
 date: 2026-12-24T22:55:49+05:30
 summary: "OpenAI upgraded its finance product on December 22. Here is what is new, what the test scores show and who can actually get it."
-category: news
+category: tools
 image: /images/chatgpt-financial-services-gpt-6-3-astra-cover.png
 imageAlt: "Finance AI: check the evidence. A magnifying glass connects source documents to a checked report."
 source: https://openai.com/index/chatgpt-financial-services-updates/

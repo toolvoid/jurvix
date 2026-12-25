@@ -45,7 +45,7 @@ const { Content } = await render(article);
 const { title, date, summary, category, tags, image, imageAlt, source, sourceName, updated, sponsored, sponsor, draft } = article.data;
 const url = new URL(articleUrl(article), site.url).href;
 const sourceLabel = source && (sourceName ?? new URL(source).hostname);
-const categoryHref = category === 'news' ? undefined : `/${category}/`;
+const categoryHref = `/${category}/`;
 const structuredData = {
   '@context': 'https://schema.org',
   '@type': 'NewsArticle',
@@ -74,9 +74,7 @@ const structuredData = {
     <header class="article-header page-panel" data-topic={category}>
       <div class="article-heading">
         <div class="story-meta">
-          {categoryHref ? (
-            <a href={categoryHref} class:list={['topic', `topic-${category}`]} data-pagefind-meta="category">{categoryNames[category]}</a>
-          ) : <span class="topic topic-news" data-pagefind-meta="category">{categoryNames[category]}</span>}
+          <a href={categoryHref} class:list={['topic', `topic-${category}`]} data-pagefind-meta="category">{categoryNames[category]}</a>
           {sponsored && <span class="sponsored-label" data-pagefind-meta="sponsored">Sponsored</span>}
           {draft && <span class="topic" data-pagefind-ignore>Draft</span>}
         </div>

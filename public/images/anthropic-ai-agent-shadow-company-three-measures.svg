@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" font-family="Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">Three different measures</title>
+<desc id="d">Marks's informal 10x comparison (December 22), the October platform count of about 43,000 agents and about 5,300 employees, and December 21 research on automation in AI R and D.</desc>
+<rect width="600" height="760" fill="#10162f"/>
+<text x="300" y="52" fill="#fff" font-size="30" font-weight="bold" text-anchor="middle">Three different measures</text>
+<g fill="#1e2850"><rect x="30" y="85" width="540" height="190" rx="20"/><rect x="30" y="295" width="540" height="210" rx="20"/><rect x="30" y="525" width="540" height="205" rx="20"/></g>
+<g font-size="22" font-weight="bold"><text x="55" y="125" fill="#ffd166">1. A comparison (Dec 22)</text><text x="55" y="335" fill="#4ecdc4">2. A company count (October)</text><text x="55" y="565" fill="#ff9f7a">3. Research (published Dec 21)</text></g>
+<g fill="#fff" font-size="44" font-weight="bold"><text x="55" y="185">about 10x</text><text x="55" y="395">~43,000</text><text x="330" y="395">~5,300</text><text x="55" y="630">75%</text><text x="330" y="630">14%</text></g>
+<g fill="#cbd5f5" font-size="21"><text x="55" y="222">Samuel Marks's informal picture of</text><text x="55" y="250">agents vs people. Not a staff count.</text><text x="55" y="426">agents running</text><text x="330" y="426">employees</text><text x="55" y="462">Roughly 8 to 1 (our calculation),</text><text x="55" y="488">on the most-used agent platform.</text><text x="55" y="662">analysis/building</text><text x="330" y="662">deciding tasks</text><text x="55" y="705">R&amp;D tasks at Level 4+ in October</text></g>
+</svg>

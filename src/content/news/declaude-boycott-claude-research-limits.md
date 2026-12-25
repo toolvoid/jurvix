@@ -2,7 +2,7 @@
 title: "DeClaude Boycott: Who Gets Access to Claude’s Research Tools?"
 date: 2026-12-24T22:55:49+05:30
 summary: "Some researchers say they cancelled Claude subscriptions. The DeClaude debate centres on who gets research access, when users get a warning and who keeps the data."
-category: models
+category: industry
 image: /images/declaude-boycott-claude-research-limits-cover.png
 imageAlt: "A chip routes a signal along two paths beside the words #DeClaude and Why some developers are walking away."
 source: https://www.anthropic.com/news/expanding-safeguards-ai-research

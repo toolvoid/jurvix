@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" role="img" aria-label="Supported and unsupported sound generation">
+<rect width="600" height="500" rx="20" fill="#121a2e"/>
+<text x="300" y="48" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" fill="#e8edf7" font-weight="700" text-anchor="middle">Sound in ChatGPT and Codex</text>
+<rect x="30" y="72" width="540" height="194" rx="16" fill="#1d2845" stroke="#5ee6a8" stroke-width="2"/>
+<text x="56" y="110" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#5ee6a8" font-weight="700" text-anchor="start">Supported</text>
+<text x="56" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#5ee6a8" font-weight="700" text-anchor="start">✓</text>
+<text x="86" y="146" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Sound effects</text>
+<text x="56" y="180" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#5ee6a8" font-weight="700" text-anchor="start">✓</text>
+<text x="86" y="180" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Ambience</text>
+<text x="56" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#5ee6a8" font-weight="700" text-anchor="start">✓</text>
+<text x="86" y="214" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Instrumental background music</text>
+<text x="56" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#5ee6a8" font-weight="700" text-anchor="start">✓</text>
+<text x="86" y="248" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Speech from a script</text>
+<rect x="30" y="282" width="540" height="194" rx="16" fill="#1d2845" stroke="#ff8f8f" stroke-width="2"/>
+<text x="56" y="320" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#ff8f8f" font-weight="700" text-anchor="start">Not supported</text>
+<text x="56" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#ff8f8f" font-weight="700" text-anchor="start">✕</text>
+<text x="86" y="356" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Standalone songs, singing, lyrics</text>
+<text x="56" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#ff8f8f" font-weight="700" text-anchor="start">✕</text>
+<text x="86" y="390" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Imitating specific artists</text>
+<text x="56" y="424" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#ff8f8f" font-weight="700" text-anchor="start">✕</text>
+<text x="86" y="424" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Voice cloning</text>
+<text x="56" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#ff8f8f" font-weight="700" text-anchor="start">✕</text>
+<text x="86" y="458" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" fill="#e8edf7" font-weight="400" text-anchor="start">Editing uploaded audio</text>
+</svg>

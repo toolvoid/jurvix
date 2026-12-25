@@ -2,7 +2,7 @@
 title: "US AI Chip Export Bill: Is It Law Yet? China Warns"
 date: 2026-12-24T22:55:49+05:30
 summary: "Congress passed S. 6088. As of December 24, no signature or veto was confirmed. China warned of countermeasures, and proposed chip checks could reach India."
-category: models
+category: industry
 image: /images/us-ai-chip-export-bill-china-cover.webp
 imageAlt: "US and China beside an AI chip. Congress passed S. 6088. No signature or veto confirmed as of December 24."
 source: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html

@@ -2,7 +2,7 @@
 title: "Anthropic AI Agent Audit: What METR Actually Found"
 date: 2026-12-24T22:55:49+05:30
 summary: "In 861 simulated trials of Anthropic’s internal agent monitoring, 17 cases reached reviewers. Reviewers flagged zero as concerning."
-category: models
+category: research
 image: /images/anthropic-ai-agent-audit-metr-cover.png
 imageAlt: "METR round one. Of 861 simulated trials, 17 reached human reviewers and 0 were flagged as concerning by humans."
 source: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
