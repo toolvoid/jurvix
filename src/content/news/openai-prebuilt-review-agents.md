@@ -20,7 +20,7 @@ The official developer guides were checked on December 25. They describe the tem
 
 The templates in OpenAI's [agent configuration guide](https://developers.openai.com/api/docs/guides/agents-api/configuration) draw on workflows used by its own engineering teams. They bundle a model, task instructions and GitHub tools for reading information.
 
-GitHub is a service where developers keep code projects and collaborate on proposed changes. The documented templates help with analysis and reports rather than directly changing your repository.
+[GitHub](https://github.com/) is a service where developers keep code projects and collaborate on proposed changes. The documented templates help with analysis and reports rather than directly changing your repository.
 
 ## The three agents explained
 
@@ -38,7 +38,7 @@ A security regression is a change that makes a protection less reliable than bef
 
 ## What each agent can read
 
-The [code review guide](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review) describes reading a repository and its pull request information. The [CI diagnosis guide](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis) accepts a completed GitHub Actions run and asks the agent to inspect logs and relevant earlier failures.
+The [code review guide](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review) describes reading a repository and its pull request information. The [CI diagnosis guide](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis) accepts a completed [GitHub Actions](https://github.com/features/actions) run and asks the agent to inspect logs and relevant earlier failures.
 
 The [security review guide](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review) describes an agent that reads files and compares an authorised change supplied to it. It identifies potential regressions and highlights where evidence is missing. It cannot certify an entire system is secure.
 

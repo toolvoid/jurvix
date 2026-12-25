@@ -10,7 +10,7 @@ sourceName: "Anthropic structured outputs changelog"
 draft: false
 ---
 
-Anthropic's new Claude 5.6 models can fail to return the exact JSON format a developer asks for, even when the API says the request succeeded. You can still be charged for the response. If your app expects every AI answer to fit a fixed form, check before switching models.
+Anthropic's new [Claude 5.6 models](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) can fail to return the exact JSON format a developer asks for, even when the API says the request succeeded. You can still be charged for the response. If your app expects every AI answer to fit a fixed form, check before switching models.
 
 The change was [announced on December 21](https://claude.com/changelog/structured-outputs-v2) for both Claude Opus 5.6 and Claude Sonnet 5.6. It is separate from the [research restrictions on Claude 5.6](/news/claude-5-6-what-is-blocked/) we covered earlier. Here, the issue is what your app receives, not what questions users can ask.
 
@@ -26,7 +26,7 @@ Imagine a receipt-reading tool. Your app needs the shop name, spending amount an
 
 Anthropic calls the new feature Structured Outputs v2. According to its [troubleshooting guide](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting), an output can rarely fail to match a schema on models newer than 5.5. Instead of the expected data, your app may get incomplete JSON or no useful output.
 
-The direct Claude API can return HTTP 200. This status normally signals that a server handled the request successfully. It does not mean the resulting data is complete.
+The direct [Claude API](https://platform.claude.com/docs/en/api/overview) can return HTTP 200. This status normally signals that a server handled the request successfully. It does not mean the resulting data is complete.
 
 Check the response's stop reason, a field that tells you why the model stopped generating. The new value is `schema_enforcement_failed`. That is your warning to reject the response rather than use it.
 

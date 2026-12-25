@@ -10,7 +10,7 @@ sourceName: Anthropic’s December 18 research policy
 draft: false
 ---
 
-Carnegie Mellon researcher Chenyan Xiong said he cancelled his research group’s Claude subscriptions. AI researcher Nathan Lambert shared a screenshot of his own cancellation. [Tom’s Guide reported both announcements](https://www.tomsguide.com/ai/claude/anthropic-facing-declaude-boycott-over-claude-opus-5-6-limits-and-secret-downgrades-to-older-ai-models) amid calls to **#DeClaude**, a boycott over Anthropic’s limits on AI research.
+Carnegie Mellon researcher Chenyan Xiong said he cancelled his research group’s [Claude](https://claude.com/) subscriptions. AI researcher Nathan Lambert shared a screenshot of his own cancellation. [Tom’s Guide reported both announcements](https://www.tomsguide.com/ai/claude/anthropic-facing-declaude-boycott-over-claude-opus-5-6-limits-and-secret-downgrades-to-older-ai-models) amid calls to **#DeClaude**, a boycott over Anthropic’s limits on AI research.
 
 The dispute started before Claude Opus 5.6 launched. On December 18, [Anthropic announced restrictions](https://www.anthropic.com/news/expanding-safeguards-ai-research) on help with pretraining, the stage when a language model first learns patterns from large amounts of data. Anthropic said its internal research models would keep access to capabilities it was limiting for outside users.
 
@@ -54,7 +54,7 @@ For details on which tasks are affected, see [Jurvix’s Claude 5.6 explainer](/
 
 Some developers took their objections into software licensing. The authors of [MIT + NO CLAUDE](https://github.com/the-shop/mitnc) offer MIT-style permissions while excluding Anthropic and related parties. They describe the licence as source-available because the [Open Source Definition](https://opensource.org/osd) bars discrimination against particular people or groups.
 
-On December 19, a contributor proposed changing Bun’s licence from MIT to MITNC. The project [closed issue #51331 as “not planned”](https://github.com/oven-sh/bun/issues/51331) on December 21. [Bun’s licence](https://github.com/oven-sh/bun/blob/main/LICENSE.md) still lists MIT terms. The issue provides no adoption count for the proposed licence.
+On December 19, a contributor proposed changing [Bun](https://bun.com/)’s licence from MIT to MITNC. The project [closed issue #51331 as “not planned”](https://github.com/oven-sh/bun/issues/51331) on December 21. [Bun’s licence](https://github.com/oven-sh/bun/blob/main/LICENSE.md) still lists MIT terms. The issue provides no adoption count for the proposed licence.
 
 ## Who keeps the prompts and responses?
 
@@ -74,7 +74,7 @@ Anthropic [says it excludes commercial inputs and outputs from model training by
 
 The published announcement describes restrictions by research task and model. It identifies no India-specific pretraining rule.
 
-India’s [December 22 government review](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48) reports that nine startups had put 15 foundation models on AIKosh. A team building a new language model has a different stake in this policy from a student using Claude to build a website. Anthropic says ordinary coding falls outside the intended scope of the pretraining filter, though mistakes are possible.
+India’s [December 22 government review](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48) reports that nine startups had put 15 foundation models on [AIKosh](https://aikosh.indiaai.gov.in/). A team building a new language model has a different stake in this policy from a student using Claude to build a website. Anthropic says ordinary coding falls outside the intended scope of the pretraining filter, though mistakes are possible.
 
 Before renewing a subscription, a research group can test a representative task using non-sensitive material and record which model answered. A team handling client data can ask its administrator to confirm the retention terms for the workspace it will actually use. Those checks give both teams a concrete basis for deciding whether to stay.
 

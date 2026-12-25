@@ -36,10 +36,10 @@ A base model that can be customised may be useful even if it does not lead every
 
 Yes. NVIDIA's [December 1 announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/) outlines a number of model projects:
 
-- **Nemotron:** models intended for enterprise, coding and knowledge work.
-- **Cosmos and GR00T:** families concerned with physical AI and robotics.
-- **Alpamayo:** models for mobility systems.
-- **BioNeMo:** software and models for digital biology and life sciences.
+- **[Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/):** models intended for enterprise, coding and knowledge work.
+- **[Cosmos](https://www.nvidia.com/en-us/ai/cosmos/) and [GR00T](https://www.nvidia.com/en-us/industries/robotics/isaac-groot/):** families concerned with physical AI and robotics.
+- **[Alpamayo](https://www.nvidia.com/en-us/solutions/autonomous-vehicles/alpamayo/):** models for mobility systems.
+- **[BioNeMo](https://docs.nvidia.com/bionemo-framework/latest/):** software and models for digital biology and life sciences.
 
 The same announcement placed Nemotron 4 Super's expected debut in early 2027. That is an announced plan, not proof that the release is already available.
 

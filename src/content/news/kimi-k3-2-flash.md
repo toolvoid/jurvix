@@ -10,7 +10,7 @@ imageAlt: "Illustration of an efficient AI model balancing work and cost."
 
 Moonshot AI announced Kimi K3.2 Flash on December 22. The new model is designed for everyday tasks where speed and cost matter more than squeezing out the strongest possible answer.
 
-You can try it inside Kimi's products. Developers expecting to use its public API, however, still have to wait for the promised rollout and downloadable weights.
+You can try it inside Kimi's products. Developers expecting to use its [public API](https://platform.kimi.com/), however, still have to wait for the promised rollout and downloadable weights.
 
 ## What is Kimi K3.2 Flash?
 
@@ -22,7 +22,7 @@ A token is a small unit of information processed by a language model. A large co
 
 ## What is available right now?
 
-Moonshot began its rollout in Kimi's website, mobile app, Kimi Work and Kimi Code on December 22. These are Kimi products, not third-party API services.
+Moonshot began its rollout in [Kimi's website](https://www.kimi.com/en), mobile app, [Kimi Work](https://www.kimi.com/en/products/kimi-work) and [Kimi Code](https://www.kimi.com/code) on December 22. These are Kimi products, not third-party API services.
 
 The company says public API access and model weights will follow in the coming weeks. It has not announced an exact date in that release. So if you intend to connect Kimi K3.2 Flash to your own website or host the model yourself, do not assume that the new API or weights are already available today.
 

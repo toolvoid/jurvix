@@ -8,7 +8,7 @@ image: /images/loyal-puli-1-5-ternary-model-cover.png
 imageAlt: "Illustration of a large matrix of values compressed into a smaller matrix."
 ---
 
-Loyal AI announced Loyal Puli 1.5 on December 24: a text-only AI model you can download, with 27.85 billion parameters in a file set of about 6.98 GB. It matters if you want to run AI on your own hardware. Read the license first, because it names Anthropic, the company behind Claude.
+Loyal AI announced [Loyal Puli 1.5](https://loyal.ai/puli1.5) on December 24: a text-only AI model you can download, with 27.85 billion parameters in a file set of about 6.98 GB. It matters if you want to run AI on your own hardware. Read the license first, because it names Anthropic, the company behind Claude.
 
 > **What is a parameter?** It is a number the model learned during training. Think of billions of tiny dials, all set in advance.
 
@@ -58,10 +58,10 @@ The formats are not interchangeable:
 
 - **Loyal's packed files (about 6.98 GB):** need Loyal's own runner. Launch materials describe Apple silicon and Nvidia GPU options.
 - **Ternary GGUF (7.6 GB):** needs llama.cpp with Loyal's patch.
-- **Standard GGUF (16.9 GB to 29.6 GB):** works with recent ordinary llama.cpp, but is much larger. Details are on the [GGUF page](https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B-GGUF).
-- **vLLM route:** unpacks to 16-bit and needs about 56 GB of extra disk, plus enough GPU memory for the large version.
+- **Standard GGUF (16.9 GB to 29.6 GB):** works with recent ordinary [llama.cpp](https://github.com/ggml-org/llama.cpp), but is much larger. Details are on the [GGUF page](https://huggingface.co/LoyalAI/Loyal-Puli-1.5-30B-GGUF).
+- **[vLLM](https://docs.vllm.ai/en/latest/) route:** unpacks to 16-bit and needs about 56 GB of extra disk, plus enough GPU memory for the large version.
 
-> **What is GGUF?** A [file format for storing AI models](https://www.huggingface.co/docs/hub/en/gguf) so that local apps can load them.
+> **What is GGUF?** A [file format for storing AI models](https://huggingface.co/docs/hub/en/gguf) so that local apps can load them.
 
 Loyal's model page listed no hosted provider when checked. Running it yourself still costs hardware and power.
 

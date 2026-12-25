@@ -8,7 +8,7 @@ image: /images/glm-5-4-open-weights-cover.png
 imageAlt: "Diagrammatic illustration of model weights and local server infrastructure."
 ---
 
-Z.ai has published downloadable GLM-5.4 weights on Hugging Face. That happened on December 23, about a month after the model was first announced.
+Z.ai has published downloadable [GLM-5.4 weights](https://huggingface.co/zai-org/GLM-5.4) on Hugging Face. That happened on December 23, about a month after the model was first announced.
 
 The release gives researchers and developers more control over where their AI runs. But a download of roughly 780 GB is not something most students can run on a home computer. There is also a licence condition that matters to large AI hosting businesses.
 
@@ -16,14 +16,14 @@ The release gives researchers and developers more control over where their AI ru
 
 The official [GLM-5.4 repository history](https://huggingface.co/zai-org/GLM-5.4/commits/main) records the initial upload on December 23, followed by an update to the licence.
 
-This is the release of the files behind an existing model, not the first launch of GLM-5.4 itself. Z.ai had already made the model available through its hosted service.
+This is the release of the files behind an existing model, not the first launch of GLM-5.4 itself. Z.ai had already made the model available through its [hosted service](https://chat.z.ai/).
 
 There are two official downloads:
 
 | Format | Approximate download size |
 | --- | ---: |
-| MXFP8 | 780 GB |
-| BF16 | 1.51 TB |
+| [MXFP8](https://huggingface.co/zai-org/GLM-5.4/tree/main) | 780 GB |
+| [BF16](https://huggingface.co/zai-org/GLM-5.4-BF16/tree/main) | 1.51 TB |
 
 Hugging Face lists approximately 754 billion stored parameters for the model. A parameter is a learned number inside the AI. These numbers contain patterns the model learned during training. The files that store them are called weights.
 

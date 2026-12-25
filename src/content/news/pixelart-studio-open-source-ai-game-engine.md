@@ -18,9 +18,9 @@ The [original Show HN post](https://news.ycombinator.com/item?id=51048456) descr
 
 Think of an AI assistant as a programmer and the engine as the workshop where its code runs. The assistant reads examples and generates game code in Lua, a scripting language used to express rules such as movement, collisions and scoring. The engine is written in Rust, and it renders the code so you can see and play the result.
 
-> **What is MCP?** Model Context Protocol is a way for AI assistants to connect to external tools and read or change project information. Here it gives a compatible coding agent a way to interact with the game rather than just return a text answer.
+> **What is MCP?** [Model Context Protocol](https://modelcontextprotocol.io/docs/getting-started/intro) is a way for AI assistants to connect to external tools and read or change project information. Here it gives a compatible coding agent a way to interact with the game rather than just return a text answer.
 
-The project's documentation describes connections to Claude, Claude Code, Codex and Cursor; other compatible MCP clients can connect to a local server. The engine itself does not include a language model. A reference collection on the [official site](https://pixelart.studio/) supplies examples, visual recipes and guides for drawing in code.
+The project's documentation describes connections to [Claude](https://claude.com/), [Claude Code](https://code.claude.com/docs/en/overview), [Codex](https://openai.com/codex/) and [Cursor](https://cursor.com/); other compatible MCP clients can connect to a local server. The engine itself does not include a language model. A reference collection on the [official site](https://pixelart.studio/) supplies examples, visual recipes and guides for drawing in code.
 
 ![A game idea goes to your coding model, then through MCP to a Lua game preview. You playtest it, request changes or export the game.](/images/pixelart-studio-open-source-ai-game-engine-workflow.svg)
 

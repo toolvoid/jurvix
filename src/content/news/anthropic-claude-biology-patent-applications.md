@@ -12,7 +12,7 @@ Anthropic has filed patent applications associated with eight of the 270 biologi
 
 ## What is Claude Conjectures?
 
-On December 17, Anthropic introduced [Claude Conjectures](https://www.anthropic.com/conjectures), a catalogue of promising biological questions suggested with help from its AI agents. The company wants researchers to investigate the ideas and has offered up to $100 million in funding across the programme.
+On December 17, Anthropic introduced [Claude Conjectures](https://www.anthropic.com/conjectures), a [catalogue](https://conjectures.claude.com/) of promising biological questions suggested with help from its AI agents. The company wants researchers to investigate the ideas and has offered up to $100 million in funding across the programme.
 
 A **conjecture** is a claim with some supporting evidence that still needs to be tested. Think of it as a promising lead, not a final answer.
 

@@ -10,7 +10,7 @@ sourceName: METR’s agent control and monitoring assessment
 draft: false
 ---
 
-An audit published on 22 December found gaps in how Anthropic monitors its internal AI agents. In the first round, researchers ran **861 simulated trials**. Of the **17 cases** that reached human reviewers, **zero** were flagged as concerning. The results come from staged tests of internal safeguards. Public Claude users were outside the audit’s scope.
+An audit published on 22 December found gaps in how [Anthropic](https://www.anthropic.com/) monitors its internal AI agents. In the first round, researchers ran **861 simulated trials**. Of the **17 cases** that reached human reviewers, **zero** were flagged as concerning. The results come from staged tests of internal safeguards. Public Claude users were outside the audit’s scope.
 
 *Claude, an Anthropic product, assisted with the draft. AI also helped edit the cover and check sources. The audit figures were checked against METR’s public reports.*
 

@@ -8,7 +8,7 @@ image: /images/anthropic-ai-agent-shadow-company-cover.png
 imageAlt: "Illustration of a small group of people overseeing a much larger network of connected AI agents"
 ---
 
-Anthropic's Samuel Marks says the company now has a "shadow company" of AI agents about 10 times larger than its human staff. That does not mean 10 times more employees, or that people have been replaced. It is a picture of how much work now runs through software, and why someone still has to manage it.
+[Anthropic](https://www.anthropic.com/)'s Samuel Marks says the company now has a "shadow company" of AI agents about 10 times larger than its human staff. That does not mean 10 times more employees, or that people have been replaced. It is a picture of how much work now runs through software, and why someone still has to manage it.
 
 > **What is an AI agent?** It is an AI program that takes a goal and works through the steps, such as writing code and running it. A chatbot answers you; an [agent](https://en.wikipedia.org/wiki/Software_agent) goes and does the task.
 

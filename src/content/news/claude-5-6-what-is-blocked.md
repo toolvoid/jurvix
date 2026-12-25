@@ -8,7 +8,7 @@ imageAlt: "Claude 5.6: What gets blocked? Labels read Allowed and Switched."
 draft: false
 ---
 
-Claude 5.6 is here, with two new models and new limits. If you use Claude to study or build apps, most of your work should be fine. If you are trying to build your own AI model from the ground up, parts of it may now be blocked.
+Claude 5.6 is here, with two new models and new limits. If you use [Claude](https://claude.com/) to study or build apps, most of your work should be fine. If you are trying to build your own AI model from the ground up, parts of it may now be blocked.
 
 *Note: this article was drafted with help from Claude, which is made by Anthropic, the company covered here.*
 

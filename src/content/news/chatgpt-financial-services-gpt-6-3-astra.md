@@ -10,7 +10,7 @@ sourceName: OpenAI
 draft: false
 ---
 
-OpenAI upgraded ChatGPT for Financial Services on December 22 with GPT-6.3 Astra, a new search index and company screening tools. For an analyst checking a spreadsheet, one change matters before the model starts calculating. The search system now does more work in advance to find details buried in filings.
+OpenAI upgraded [ChatGPT for Financial Services](https://openai.com/index/introducing-chatgpt-financial-services/) on December 22 with GPT-6.3 Astra, a new search index and company screening tools. For an analyst checking a spreadsheet, one change matters before the model starts calculating. The search system now does more work in advance to find details buried in filings.
 
 ## What changed
 

@@ -16,7 +16,7 @@ This is an interesting option for teams exploring AI they can host themselves. T
 
 ## What is Tencent Hy4.1 Flash?
 
-Tencent's [official model card](https://huggingface.co/tencent/Hy4.1-flash), checked on December 25, lists the regular model and a four-bit version as open weights. Its [official code repository](https://github.com/Tencent-Hunyuan/Hy4.1-flash) lists the same releases. The model improves on Hy4 Flash while keeping its predecessor's API pricing, according to Tencent.
+Tencent's [official model card](https://huggingface.co/tencent/Hy4.1-flash), checked on December 25, lists the regular model and a [four-bit version](https://huggingface.co/tencent/Hy4.1-flash-INT4) as open weights. Its [official code repository](https://github.com/Tencent-Hunyuan/Hy4.1-flash) lists the same releases. The model improves on Hy4 Flash while keeping its predecessor's API pricing, according to Tencent.
 
 | Specification | Tencent's published figures |
 |---|---|
@@ -46,7 +46,7 @@ The active count is a measure of computation, not the total files you must store
 
 Tencent describes improvements in knowledge work, visual front-end development and running tasks on a computer. Front-end development means the part of an app or website that a person sees and uses.
 
-Tencent reports a 74.9% task success rate on OSWorld 2.1, up 6.8 percentage points from Hy4 Flash. OSWorld tests whether models complete specific tasks in a computer environment.
+Tencent reports a 74.9% task success rate on [OSWorld](https://osworld-v2.xlang.ai/) 2.1, up 6.8 percentage points from Hy4 Flash. OSWorld tests whether models complete specific tasks in a computer environment.
 
 That is Tencent's measurement, not a test conducted by Jurvix. It does not prove the model will complete the same percentage of your real tasks.
 

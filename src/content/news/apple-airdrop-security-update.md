@@ -10,7 +10,7 @@ sourceName: "Apple iOS and iPadOS security advisory"
 draft: false
 ---
 
-If you use AirDrop to move files between your Apple devices, check your software version. Apple released a security update on December 21, and on December 24 researchers at Calif reported that a fixed flaw could also be used in an AirDrop attack requiring no tap from the phone owner.
+If you use [AirDrop](https://support.apple.com/en-us/119857) to move files between your Apple devices, check your software version. Apple released a security update on December 21, and on December 24 researchers at Calif reported that a fixed flaw could also be used in an AirDrop attack requiring no tap from the phone owner.
 
 The researchers demonstrated the issue on test devices. That is different from proving ordinary iPhone users are being attacked. The most useful step is to keep all your devices updated.
 

@@ -8,7 +8,7 @@ image: /images/openai-sound-chatgpt-codex-cover.png
 imageAlt: "Original illustration of a multicoloured audio waveform and the words Text in, Sound out."
 ---
 
-OpenAI has added sound generation to ChatGPT and Codex. If you are a student or creator on a paid plan, you can now describe a sound in words and get new audio for your video, game or animation.
+OpenAI has added sound generation to [ChatGPT](https://chatgpt.com/) and [Codex](https://openai.com/codex/). If you are a student or creator on a paid plan, you can now describe a sound in words and get new audio for your video, game or animation.
 
 It is not a song maker.
 
