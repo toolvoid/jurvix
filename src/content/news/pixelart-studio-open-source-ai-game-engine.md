@@ -1,6 +1,6 @@
 ---
 title: "Pixelart.studio: an open-source AI pixel game engine"
-date: 2026-12-25
+date: 2026-12-25T20:41:27+05:30
 summary: "Pixelart.studio lets your existing AI write Lua games, preview pixel art and export to desktop or web, with a community originality check."
 category: tools
 image: /images/pixelart-studio-open-source-ai-game-engine-cover.png

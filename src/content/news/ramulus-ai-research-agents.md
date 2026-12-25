@@ -1,6 +1,6 @@
 ---
 title: "Ramulus: Can AI Agents Solve Long Research Problems?"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "A new Ramulus preprint describes a team of AI agents reaching an exact geometry result and shows why persistent research memory and verification matter."
 category: research
 draft: false

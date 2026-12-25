@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT Sound: What You Can and Can't Make"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI sound in ChatGPT and Codex makes effects, ambience, instrumental music and speech on paid plans, but not songs."
 category: tools
 draft: false

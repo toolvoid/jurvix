@@ -1,6 +1,6 @@
 ---
 title: "Anthropic's AI agent 'shadow company' is not a headcount"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "An Anthropic lead compared its AI agents to a company ten times bigger than its staff. Here is what that number does and does not mean."
 category: industry
 draft: false

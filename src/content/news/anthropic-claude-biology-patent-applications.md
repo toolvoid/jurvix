@@ -1,6 +1,6 @@
 ---
 title: "Anthropic’s 8 Biology Patent Applications Explained"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Anthropic’s AI biology programme has disclosed patent applications tied to eight ideas. Here is what that means for researchers and open science."
 category: research
 image: /images/anthropic-claude-biology-patent-applications-cover.png

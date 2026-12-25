@@ -1,6 +1,6 @@
 ---
 title: "Kimi K3.2 Flash: A Cheaper AI for Everyday Work"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Moonshot AI's Kimi K3.2 Flash is rolling out in its apps, with lower announced API prices, a large context window and important limitations."
 category: models
 draft: false

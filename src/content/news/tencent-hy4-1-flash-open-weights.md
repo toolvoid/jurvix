@@ -1,6 +1,6 @@
 ---
 title: "Tencent Hy4.1 Flash: Open Weights, Big Hardware Needs"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Tencent's latest Hy4.1 Flash model offers image input, a million-token context and downloadable weights. Here is what the specs really mean."
 category: models
 image: /images/tencent-hy4-1-flash-open-weights-cover.png

@@ -1,6 +1,6 @@
 ---
 title: "GLM-5.4 Weights Are Out: Can You Run It Locally?"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Z.ai has released GLM-5.4 model weights. Here is what changes for developers, what the new licence allows and why a normal laptop is not enough."
 category: models
 draft: false

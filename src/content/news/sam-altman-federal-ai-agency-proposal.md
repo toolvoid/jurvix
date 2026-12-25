@@ -1,6 +1,6 @@
 ---
 title: "Sam Altman Wants a New US Federal AI Agency"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI’s CEO is calling for a regulator to oversee the most capable AI models. Here is the proposal, why it matters and what is not law."
 category: industry
 image: /images/sam-altman-federal-ai-agency-proposal-cover.png

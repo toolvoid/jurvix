@@ -1,6 +1,6 @@
 ---
 title: "OpenAI's Three Review Agents: What Developers Get"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI's Agents API beta has three ready-made GitHub reviewers for code, test failures and security checks. Here is where each one fits."
 category: tools
 image: /images/openai-prebuilt-review-agents-cover.png

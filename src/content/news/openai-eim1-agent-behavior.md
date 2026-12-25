@@ -1,6 +1,6 @@
 ---
 title: "OpenAI EIM-1 Agents: What Their Virtual Wedding Shows"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI's December 23 investigation describes experimental agents creating art and a virtual wedding, and explains why this is not proof of sentience."
 category: research
 image: /images/openai-eim1-agent-behavior-cover.png

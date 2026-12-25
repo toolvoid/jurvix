@@ -1,6 +1,6 @@
 ---
 title: "NVIDIA Wants to Become a Frontier AI Model Company"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Jensen Huang’s No Priors interview outlines NVIDIA’s move beyond chips into powerful specialist AI models. Here is what has and has not changed."
 category: industry
 image: /images/nvidia-jensen-huang-frontier-ai-model-company-cover.png

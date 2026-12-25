@@ -1,6 +1,6 @@
 ---
 title: "Loyal Puli 1.5: A 30B-Class AI Model in a 6.98 GB Download"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Loyal packs a text-only 30B-class AI model into a 6.98 GB download, but its license shuts out Anthropic and limits Claude integrations."
 category: models
 draft: false

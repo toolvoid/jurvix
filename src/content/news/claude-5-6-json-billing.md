@@ -1,6 +1,6 @@
 ---
 title: "Claude 5.6 JSON Failures Can Still Cost You Money"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Claude 5.6 can return incomplete structured JSON and still bill developers. Learn how to catch the error before it reaches your app."
 category: tools
 image: /images/claude-5-6-json-billing-cover.png

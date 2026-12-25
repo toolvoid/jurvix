@@ -1,6 +1,6 @@
 ---
 title: "AirDrop Security Flaw: Update Your iPhone and Mac"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "Researchers showed AirDrop could be abused without a tap. Apple patched a related security flaw; here's how to update and reduce your exposure."
 category: tools
 image: /images/apple-airdrop-security-update-cover.png

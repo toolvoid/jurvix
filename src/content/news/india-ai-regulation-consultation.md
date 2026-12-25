@@ -1,6 +1,6 @@
 ---
 title: "India's AI Regulation Draft: What Changes Could Come?"
-date: 2026-12-25
+date: 2026-12-25T12:41:41+05:30
 summary: "MeitY is asking for public feedback on AI safety, hiring, privacy and powerful agents. Here's what the December consultation could mean for you."
 category: industry
 image: /images/india-ai-regulation-consultation-cover.png

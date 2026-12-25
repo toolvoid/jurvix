@@ -575,7 +575,7 @@ a.topic:hover { text-decoration: underline; }
   .story-row .story-media { aspect-ratio: 1.65; }
   .story-row .story-copy { padding: var(--space-2); }
   .empty-panel { grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3); }
-  .archive-year { grid-template-columns: 6rem minmax(0, 1fr); }
+  .archive-year { grid-template-columns: max-content minmax(0, 1fr); }
   .article-neighbors { grid-template-columns: 1fr 1fr; }
   .article-neighbors a[rel='next'] { grid-column: 2; text-align: right; }
 }
