@@ -6,7 +6,9 @@ import { site } from '../config';
 import { getPublishedNews } from '../lib/news';
 import { categoryNames } from '../lib/topics';
 
-const [lead, ...articles] = (await getPublishedNews()).slice(0, 15);
+const published = (await getPublishedNews()).slice(0, 15);
+const latest = published.slice(0, 2);
+const articles = published.slice(2);
 const heroMotion = !site.adsensePublisherId?.trim();
 const desks = [
   { id: 'models', description: 'New models and updates.', icon: 'm12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4 9 5 9-5' },
@@ -39,14 +41,16 @@ const desks = [
     </div>
     <ProcessorBoard animate={heroMotion} />
   </section>
-  {lead ? (
+  {latest.length > 0 ? (
     <>
       <section class="lead-section" aria-labelledby="lead-title">
         <div class="section-bar">
-          <h2 id="lead-title">Latest story</h2>
+          <h2 id="lead-title">{latest.length === 1 ? 'Latest story' : 'Latest stories'}</h2>
           <a href="/today/">Today’s news <span aria-hidden="true">→</span></a>
         </div>
-        <ArticleCard article={lead} variant="lead" />
+        <div class="card-grid">
+          {latest.map((article) => <ArticleCard article={article} />)}
+        </div>
       </section>
       {articles.length > 0 && (
         <section class="more-section" aria-labelledby="more-title">

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<title>Median load time for signed-in Perplexity web users</title>
+<rect width="640" height="480" fill="#fff8eb" rx="20"/>
+<g font-family="Arial,sans-serif" fill="#172937" font-size="28">
+<text x="30" y="43" font-weight="bold">Median time in milliseconds</text>
+<path stroke="#d7c6af" stroke-width="2" d="M30 253H610"/>
+<text x="30" y="94" font-weight="700">All session opens</text><text x="30" y="147">Before</text><rect x="148" y="118" width="341.7" height="36" rx="8" fill="#963e27"/><text x="503.7" y="147">1,340</text><text x="30" y="211">After</text><rect x="148" y="182" width="290.7" height="36" rx="8" fill="#00665d"/><text x="452.7" y="211">1,140</text><text x="30" y="306" font-weight="700">Switching chats</text><text x="30" y="359">Before</text><rect x="148" y="330" width="219.3" height="36" rx="8" fill="#963e27"/><text x="381.3" y="359">860</text><text x="30" y="423">After</text><rect x="148" y="394" width="138.975" height="36" rx="8" fill="#00665d"/><text x="300.975" y="423">545</text>
+</g></svg>
