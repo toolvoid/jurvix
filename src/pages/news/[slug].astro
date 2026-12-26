@@ -1,4 +1,5 @@
 ---
+import Cover from '../../components/Cover.astro';
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
 import { site } from '../../config';
@@ -89,7 +90,7 @@ const structuredData = {
       </div>
     </header>
 
-    {image && <img class="article-image" src={image} alt={imageAlt ?? ''} decoding="async" fetchpriority="high" />}
+    {image && <Cover src={image} alt={imageAlt ?? ''} layout="article" priority />}
 
     <div class="prose article-prose">
       <Content />

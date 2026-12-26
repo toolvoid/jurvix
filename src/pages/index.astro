@@ -49,7 +49,7 @@ const desks = [
           <a href="/today/">Today’s news <span aria-hidden="true">→</span></a>
         </div>
         <div class="card-grid">
-          {latest.map((article) => <ArticleCard article={article} />)}
+          {latest.map((article) => <ArticleCard article={article} latest />)}
         </div>
       </section>
       {articles.length > 0 && (

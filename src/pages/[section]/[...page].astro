@@ -41,8 +41,8 @@ const title = pageLabel ? `${section.title} – ${pageLabel}` : section.title;
 <SiteLayout {title} description={`${section.description}${pageLabel ? ` ${pageLabel}.` : ''}`} noindex={!hasArticles}>
   <PageIntro title={section.title} description={section.description} eyebrow={pageLabel} topic={section.id} />
   <div class="listing content-section">
-    {page.data.map((article) => (
-      <ArticleCard {article} variant="row" todayUntil={today ? archiveTime(article.data.date) : undefined} />
+    {page.data.map((article, index) => (
+      <ArticleCard {article} variant="row" priority={index === 0} todayUntil={today ? archiveTime(article.data.date) : undefined} />
     ))}
     {today && (
       <div data-listing-empty hidden={hasArticles}>

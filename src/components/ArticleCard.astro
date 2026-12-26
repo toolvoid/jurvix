@@ -2,13 +2,17 @@
 import { articleUrl, formatDate, readingMinutes, type Article } from '../lib/news';
 import { categoryNames } from '../lib/topics';
 
+import Cover from './Cover.astro';
+
 interface Props {
+  latest?: boolean;
+  priority?: boolean;
   article: Article;
   variant?: 'lead' | 'grid' | 'row';
   todayUntil?: number;
 }
 
-const { article, variant = 'grid', todayUntil } = Astro.props;
+const { article, variant = 'grid', latest, priority, todayUntil } = Astro.props;
 const { title, date, summary, category, image, imageAlt, sponsored } = article.data;
 const href = articleUrl(article);
 const Heading = variant === 'row' ? 'h2' : 'h3';
@@ -17,7 +21,7 @@ const Heading = variant === 'row' ? 'h2' : 'h3';
 <article class:list={['story-card', `story-${variant}`, image && 'has-image']} data-today-until={todayUntil}>
   {image && (
     <a class="story-media" href={href} aria-hidden={imageAlt ? undefined : 'true'} tabindex="-1">
-      <img src={image} alt={imageAlt ?? ''} loading={variant === 'lead' ? 'eager' : 'lazy'} decoding="async" fetchpriority={variant === 'lead' ? 'high' : undefined} />
+      <Cover src={image} alt={imageAlt ?? ''} layout={latest ? 'lead' : variant} priority={priority ?? (variant === 'lead')} />
     </a>
   )}
   <div class="story-copy">

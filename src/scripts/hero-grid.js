@@ -1,3 +1,5 @@
+import { lightEffects } from './light-effects.js';
+
 const canvas = document.querySelector('.hero-grid');
 if (canvas && !navigator.maxTouchPoints) startGrid(canvas);
 function startGrid(canvas) {
@@ -24,7 +26,7 @@ function startGrid(canvas) {
     dark = root.dataset.theme === 'dark';
     width = canvas.clientWidth;
     height = canvas.clientHeight;
-    const scale = Math.min(devicePixelRatio, 2);
+    const scale = Math.min(devicePixelRatio, lightEffects ? 1 : 2);
     canvas.width = Math.round(width * scale);
     canvas.height = Math.round(height * scale);
     scaleX = canvas.width / width;
@@ -66,6 +68,10 @@ function startGrid(canvas) {
   }
   function draw(now) {
     const elapsed = Math.max(0, now - lastFrame);
+    if (lightEffects && frame && elapsed < 30) {
+      frame = requestAnimationFrame(draw);
+      return;
+    }
     lastFrame = now;
     const active = pointer && now - lastMove < 120;
     const x = active ? pointer.clientX - bounds.left : -1;

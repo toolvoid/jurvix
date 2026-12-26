@@ -1,3 +1,5 @@
+import { lightEffects } from './light-effects.js';
+
 const board = document.querySelector('.processor-board');
 const canvas = board?.querySelector('.processor-traces');
 const context = canvas?.getContext('2d');
@@ -104,7 +106,7 @@ function drawProcessor(board, canvas, context, boardContext) {
 
   function tick(now) {
     const step = now - lastDraw;
-    if (step >= 30) {
+    if (step >= (lightEffects ? 60 : 30)) {
       elapsed = (elapsed + step) % cycle;
       lastDraw = now;
       paint();
@@ -124,7 +126,7 @@ function drawProcessor(board, canvas, context, boardContext) {
   }
 
   function refreshSize() {
-    const scale = Math.min(devicePixelRatio, 2);
+    const scale = Math.min(devicePixelRatio, lightEffects ? 1 : 2);
     const pixelsWide = Math.round(canvas.clientWidth * scale);
     const pixelsHigh = Math.round(canvas.clientHeight * scale);
     for (const layer of [boardContext, context]) {

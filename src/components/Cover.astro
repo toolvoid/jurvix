@@ -1,0 +1,34 @@
+---
+import { responsiveCover } from '../lib/covers';
+
+interface Props {
+  src: string;
+  alt: string;
+  layout: 'row' | 'grid' | 'lead' | 'article';
+  priority?: boolean;
+}
+
+const { src, alt, layout, priority = false } = Astro.props;
+const cover = await responsiveCover(src);
+// Match the container gutters and grid breakpoints in site.css.
+const sizes = {
+  row: '(min-width: 62rem) 16.7rem, (min-width: 38rem) max(9.5rem, 29vw - 1.35rem), calc(100vw - 3.5rem)',
+  grid: '(min-width: 76rem) 23.67rem, (min-width: 58rem) calc((100vw - 5rem) / 3), (min-width: 38rem) calc(50vw - 2rem), calc(100vw - 2rem)',
+  lead: '(min-width: 76rem) 36rem, (min-width: 38rem) calc(50vw - 2rem), calc(100vw - 2rem)',
+  article: '(min-width: 60rem) 57rem, (min-width: 38rem) calc(100vw - 3rem), calc(100vw - 2rem)',
+};
+---
+
+<picture>
+  {cover && <source type="image/webp" srcset={cover.srcset} sizes={priority ? sizes[layout] : `auto, ${sizes[layout]}`} />}
+  <img
+    class:list={[layout === 'article' && 'article-image']}
+    src={src}
+    alt={alt}
+    width={cover?.width}
+    height={cover?.height}
+    loading={priority ? 'eager' : 'lazy'}
+    decoding="async"
+    fetchpriority={priority ? 'high' : undefined}
+  />
+</picture>
