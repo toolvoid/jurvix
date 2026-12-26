@@ -1,0 +1,47 @@
+---
+title: "OpenETA-RL learns robot tasks in a simulated workspace"
+date: 2026-12-26T22:00:00+05:30
+summary: "OpenMOSS reports a 76% success rate on 50 unfamiliar simulation tasks. A smaller robot experiment shows what the team has checked on physical hardware."
+category: research
+image: /images/openeta-rl-simulated-robot-learning-cover.png
+imageAlt: "A robotic gripper transfers a blue cube from a virtual grid to a real table."
+draft: false
+---
+
+The [OpenMOSS team](https://github.com/OpenMOSS) has released OpenETA-RL, a research project that teaches software to control robots by rewarding successful attempts in simulation. The team reports a 76% success rate on one set of 50 unfamiliar virtual tasks.
+
+*Cover illustration by Jurvix.*
+
+The [December 25, 2026 project log](https://github.com/OpenMOSS/OpenETA) points to a separate release for the learning system. Its physical robot tests cover a much smaller set of jobs. That difference matters if you’re wondering how close the software is to handling a kitchen full of unfamiliar objects.
+
+## How does a simulated robot learn?
+
+Think of a virtual table with a cup and a tray. A program can check whether the cup finishes on the tray. A researcher doesn’t have to show the robot every movement in advance if the simulator can tell it whether each attempt met the goal.
+
+This is a simple example of reinforcement learning. The system tries actions and uses feedback to adjust its future choices. A reward is a score for an outcome.
+
+The [OpenETA-RL repository](https://github.com/OpenMOSS/OpenETA-RL) says the team started with Qwen3.8-27B. The team used simulated tasks with outcomes that software could check. It reports using no human demonstrations for this stage of training. The starting model already had knowledge from earlier training.
+
+![How the simulator teaches. Try an action. Check the outcome. Assign a reward. Adjust the next attempt](/images/openeta-rl-simulated-robot-learning-guide.svg)
+
+*Diagram by Jurvix. OpenETA December 25 project log.*
+
+## What do the two simulation scores mean?
+
+On VLABench the team reports 76% on 50 unfamiliar tasks. In a separate evaluation called LIBERO-Pro it reports 82.2% across 200 variations. A variation changes part of a task to see whether the system can still handle it when conditions shift.
+
+You can’t read the larger percentage as a six-point improvement from one version to the next. The tasks and scoring conditions changed between the tests.
+
+## Did the researchers use a physical robot?
+
+Yes. The authors report testing a Franka Research 3 on three jobs with ten attempts each. It completed every table-clearing and plate-stacking trial. It succeeded on six of the ten attempts to put an object into a slot.
+
+That gives 26 successes in 30 attempts, or **86.7%**. A single extra miss would move the headline result by more than three percentage points.
+
+The insertion result is especially worth keeping beside the average. Someone building a machine to fit parts into slots would care more about those four misses than about the 20 successes on other jobs. Jurvix hasn’t independently tested the robot or downloaded its weights.
+
+## Sources
+
+- [OpenETA December 25 project log](https://github.com/OpenMOSS/OpenETA)
+- [OpenETA-RL methods and results](https://github.com/OpenMOSS/OpenETA-RL)
+- [OpenMOSS project organisation](https://github.com/OpenMOSS)

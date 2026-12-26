@@ -1,0 +1,45 @@
+---
+title: "HappyShrimp 2.0 adds music editing in Alibaba Cloud"
+date: 2026-12-26T22:00:00+05:30
+summary: "Alibaba Cloud lists HappyShrimp 2.0 in Beijing. Here’s how reference clips work, what files the model accepts and what to check before uploading."
+category: models
+image: /images/happyshrimp-2-0-alibaba-music-editing-cover.png
+imageAlt: "Three coloured sound waves meet at a mixing dial."
+draft: false
+---
+
+Alibaba Cloud added HappyShrimp 2.0 to its [Beijing region model list](https://help.aliyun.com/en/model-studio/newly-released-models) on December 25, 2026. You can describe a new piece of music, give the system examples or ask it to edit a recording.
+
+*Cover illustration by Jurvix.*
+
+Which option you choose affects what you need to upload. For a student film with original music, it’s worth deciding how much of the existing work you want to keep.
+
+## When should you use a reference clip?
+
+If you’re starting from scratch, describe the scene in words. For example, you could ask for a quiet instrumental opening with room for dialogue and a brighter section after the speaker leaves.
+
+If your band owns a rehearsal recording, a reference clip can help communicate a mood that’s difficult to put into words. The [official guide](https://help.aliyun.com/en/model-studio/happyshrimp-guide) allows up to three clips for reference-based creation or editing. You can tell the system which aspect of each clip matters to you.
+
+Editing makes sense when you have a piece and want to revise part of it. Keep the original file so you can compare what happened outside the section you wanted to change.
+
+![Choose a starting point. New piece: describe it. Reference: supply examples. Edit: specify the change](/images/happyshrimp-2-0-alibaba-music-editing-guide.svg)
+
+*Diagram by Jurvix. Alibaba Cloud release log.*
+
+## What files can you supply?
+
+Alibaba accepts MP3 or WAV reference clips lasting ten seconds to ten minutes each. Its documentation specifies 320 KB to 25 MB per file. Check each source recording before starting a job.
+
+The guide lists stereo output at 44.1 kHz, meaning each of the two audio channels has 44,100 samples per second. You can get MP3 or WAV output. The format won’t tell you how the track fits the scene. Listen closely to the transition where the dialogue begins.
+
+## Can you use it from India?
+
+Alibaba lists China’s Beijing region for this service. The guide requires access and an API key there. A key lets software identify your account when it sends a request. This listing alone doesn’t establish that an Indian account can activate the service or use a nearby server.
+
+Before you send a recording, check that you control both the composition and the recording and have permission from everyone involved. An original instrumental piece avoids the extra question of who can authorise use of a singer’s voice.
+
+## Sources
+
+- [Alibaba Cloud release log](https://help.aliyun.com/en/model-studio/newly-released-models)
+- [Official music generation and file requirements](https://help.aliyun.com/en/model-studio/happyshrimp-guide)
+- [Model Studio API key setup](https://help.aliyun.com/en/model-studio/get-api-key)

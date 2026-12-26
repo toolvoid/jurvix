@@ -1,0 +1,47 @@
+---
+title: "Japan selects Sakana AI for physical AI research project"
+date: 2026-12-26T22:00:00+05:30
+summary: "Sakana AI plans to study how agents predict what happens after an action. Japan’s NEDO selection outlines the work and what the team aims to evaluate."
+category: industry
+image: /images/sakana-ai-sawara-nedo-physical-ai-cover.png
+imageAlt: "A robotic arm considers two positions for a small block."
+draft: false
+---
+
+[Sakana AI](https://sakana.ai/nedo-sawara/) announced on December 25, 2026 that Japan had selected its proposal to study physical AI. The researchers want to investigate how a machine can predict the consequences of an action before it moves.
+
+*Cover illustration by Jurvix.*
+
+The [selection notice](https://www.nedo.go.jp/koubo/CD3_100447.html) comes from NEDO, Japan’s public technology development agency. The announcement describes research plans. It gives developers no new robot model to download.
+
+## What does a machine need to predict?
+
+Imagine a robot pushing a box towards the edge of a table. A language model might explain the instruction perfectly. To pick a movement the robot also needs an estimate of where the box will end up.
+
+A world model learns to predict how a situation might change. A small push might leave the box in place. A larger one might move it beyond the edge. If the robot could compare those possibilities first, it could choose which action to try.
+
+That example illustrates the research question. Change the weight of the box or the surface of the table and the prediction gets harder.
+
+![Predicting a movement. Observe the current scene. Consider a possible action. Estimate the next scene](/images/sakana-ai-sawara-nedo-physical-ai-guide.svg)
+
+*Diagram by Jurvix. Sakana AI announcement in Japanese.*
+
+## How does Sawara fit in?
+
+Sakana plans to connect this work with its Sawara model family. The proposal brings together language and records of how an agent behaves. A record pairing an action with its result can reveal something a picture of the final scene leaves out.
+
+Take a photograph of a closed drawer and another of an open drawer. The pictures tell you what changed. A record of the movement can also tell you which handle someone pulled and in which direction.
+
+The group plans to train two kinds of models from the beginning. One will use language to work as an agent. The other will learn how physical objects behave from real-world data. Sakana also wants AI agents to help researchers choose and run experiments.
+
+## What comes after selection?
+
+The [research plan](https://www.nedo.go.jp/content/800078712.pdf) describes a staged approach. The team expects to evaluate small and medium-sized systems before increasing the scale. It also plans to communicate results through papers and benchmark tests.
+
+For a reader following the project, a useful result would show how predictions hold up in unfamiliar rooms. Watch for details of which objects the team used during training and which it kept aside for testing.
+
+## Sources
+
+- [Sakana AI announcement in Japanese](https://sakana.ai/nedo-sawara/)
+- [NEDO selection notice](https://www.nedo.go.jp/koubo/CD3_100447.html)
+- [Official project plan in Japanese, PDF](https://www.nedo.go.jp/content/800078712.pdf)
