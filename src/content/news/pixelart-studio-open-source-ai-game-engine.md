@@ -12,7 +12,7 @@ An open-source game engine called pixelart.studio was shared on Hacker News on D
 
 *Cover illustration: AI-generated.*
 
-The [original Show HN post](https://news.ycombinator.com/item?id=51048456) describes a Rust engine, Lua game logic, reusable visual recipes, and a way to publish games. The [public source repository](https://github.com/LegoFighter/pixelart-studio-engine) confirms the engine is open source and explains supported exports.
+The [project website](https://pixelart.studio/) describes a Rust engine, Lua game logic, reusable visual recipes, and a way to publish games. The [public source repository](https://github.com/LegoFighter/pixelart-studio-engine) confirms the engine is open source and explains supported exports.
 
 ## How does the pixelart.studio game engine work?
 
@@ -78,7 +78,7 @@ The project says the browser editor works with a free account and the desktop ap
 
 The creator says the AI is asked to label a game's novelty and compare it with similar games; copies are hidden from the community listing. The [game directory's explanation](https://pixelart.studio/games#how) says players' feedback determines rankings, not the AI's originality score. That score is explicitly an opinion. It should not be treated as proof that a game is unique, nor as copyright clearance.
 
-The Hacker News discussion also raised a practical concern: a game can look polished and still have boring or unbalanced mechanics. Some commenters saw value in faster prototyping, while others questioned the quality of automatically produced games. Those are individual reactions, not a survey or independent benchmark.
+When you try a game, check the mechanics as well as the artwork. A game can look polished and still have boring or unbalanced mechanics.
 
 ## What it means for indie developers
 
@@ -86,7 +86,6 @@ The strongest use case is a small playable prototype: test a new mechanic before
 
 ## Sources
 
-- [Hacker News: original December 25 announcement and discussion](https://news.ycombinator.com/item?id=51048456)
 - [pixelart.studio official project site](https://pixelart.studio/)
 - [Engine public repository and README](https://github.com/LegoFighter/pixelart-studio-engine)
 - [Engine licence](https://github.com/LegoFighter/pixelart-studio-engine/blob/main/LICENSE)

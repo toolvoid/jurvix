@@ -12,7 +12,7 @@ A computer has room to remember two items. You ask for A, then B, then A again. 
 
 The [Visualize skill](https://aaryan1524.github.io/Visualize/) gives a coding assistant instructions for turning questions like this into interactive lessons. You can step through an example, change a setting and see whether your prediction holds up.
 
-The project [appeared on Hacker News](https://news.ycombinator.com/item?id=51053961) at 2:41 am IST on December 26. It was already available by then. The developer had published the [version 5 beta](https://github.com/Aaryan1524/Visualize/releases/tag/v5.0.0-beta) on December 23.
+The developer published the [version 5 beta](https://github.com/Aaryan1524/Visualize/releases/tag/v5.0.0-beta) on December 23.
 
 ## What does the Visualize skill make?
 
@@ -46,4 +46,4 @@ The project uses the MIT licence. Your assistant may have its own usage charges.
 
 - [Visualize repository, worked examples and licence](https://github.com/Aaryan1524/Visualize)
 - [Visualize release history](https://github.com/Aaryan1524/Visualize/releases)
-- [Hacker News submission and timestamp](https://news.ycombinator.com/item?id=51053961)
+- [Visualize MIT licence](https://github.com/Aaryan1524/Visualize/blob/main/LICENSE)
