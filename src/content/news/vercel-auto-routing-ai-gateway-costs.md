@@ -1,0 +1,47 @@
+---
+title: "Vercel Auto Routing beta shows which model took the call"
+date: 2026-12-27T14:33:13.423Z
+summary: "Vercel’s AI Gateway can pick a model for text requests. Two fields in the response help developers identify who answered and check the bill."
+category: tools
+image: /images/vercel-auto-routing-ai-gateway-costs-cover.png
+imageAlt: "A routing switch links one incoming message to three destinations."
+draft: false
+---
+
+Vercel opened [Auto Routing](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway) in public beta on December 26, 2026. Developers can send text requests to one address and let AI Gateway pick a model for each job.
+
+*Original cover illustration by Jurvix.*
+
+That changes what you should save when a customer reports a poor answer. A log that says only **vercel/auto** tells you which option your app requested. The response records the model that actually replied.
+
+## Finding the actual model
+
+The [routing guide](https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing) explains how to read each response. In a project using [AI SDK](https://ai-sdk.dev/docs/introduction) version 6 or later, look inside the gateway information that comes back with the answer.
+
+- **canonicalSlug** identifies the model that handled the work.
+- **finalProvider** tells you who served it.
+
+A support team could store a request number, those two fields, the time taken and the amount charged. It could then compare two replies without copying a full customer conversation into an analytics report.
+
+![Follow one request. App sends vercel/auto. Gateway checks eligibility. Log the model that replied](/images/vercel-auto-routing-ai-gateway-costs-guide.svg)
+
+*Jurvix diagram based on December 26 beta announcement.*
+
+## Why might a simple follow-up stay on an expensive model?
+
+Imagine sending a technical manual and asking for a diagnosis. Your next question asks only for the page number. A second provider might charge less to generate those few words but have to read the entire manual again.
+
+The gateway considers whether the current provider can reuse earlier input. It also keeps tool results with the same model and provider during a tool call. Once the saved context expires, the next user request can reopen the choice.
+
+## What will appear on the bill?
+
+Vercel lists no routing surcharge. You pay [standard rates](https://vercel.com/docs/ai-gateway/pricing) for the model serving the answer and for the routing decision when the gateway makes a separate decision call. Include both when comparing costs.
+
+The beta supports text over HTTP. Batch requests and WebSocket sessions fall outside the documented route. For a task that must always use a specific model, you can still request that model directly.
+
+## Sources
+
+- [December 26 beta announcement](https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway)
+- [Routing rules and response fields](https://vercel.com/docs/ai-gateway/models-and-providers/auto-routing)
+- [Gateway pricing](https://vercel.com/docs/ai-gateway/pricing)
+- [AI SDK documentation](https://ai-sdk.dev/docs/introduction)

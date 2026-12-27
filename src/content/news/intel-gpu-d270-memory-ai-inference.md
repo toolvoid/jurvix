@@ -1,0 +1,44 @@
+---
+title: "Intel details 480 GB D270 GPU and its early AI tests"
+date: 2026-12-27T14:33:12.423Z
+summary: "Intel’s upcoming D270 has a 350-watt power envelope. Here’s which card Intel actually tested and why the advertised capacity needs context."
+category: industry
+image: /images/intel-gpu-d270-memory-ai-inference-cover.png
+imageAlt: "A large accelerator board with rows of memory chips and a cooling fan."
+draft: false
+---
+
+Intel detailed an upcoming air-cooled AI card on December 23, 2026. The Intel GPU D270 can carry up to **480 GB of memory**. For anyone using the announcement to plan a server, the most useful detail sits in the test notes. Intel used a card carrying a different amount of memory for the single-card comparison.
+
+*Original cover illustration by Jurvix.*
+
+The [engineering report](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html) describes early tests on preproduction hardware. The December test tells us about an engineering sample. Check availability separately with a supplier.
+
+## What did the engineers actually measure?
+
+Intel’s December 12 test notes describe a server with four preproduction D270 cards installed. The single-card configuration used one card with 160 GiB of LPDDR5X memory and a 350-watt limit. A GiB counts memory in powers of two. In decimal units, 160 GiB is about **172 GB**.
+
+Intel describes the Xe3P design as an air-cooled PCIe card, meaning it slots into a server. The 350-watt figure applies to the card. The rest of the machine draws power too.
+
+![Three different quantities. Up to 480 GB on the design. 160 GiB on the test card. 350 W power envelope](/images/intel-gpu-d270-memory-ai-inference-guide.svg)
+
+*Jurvix diagram based on Intel December 23 announcement and test notes.*
+
+## Why leave room after loading the model?
+
+Imagine reserving a large shelf for a handbook and a smaller space for each reader’s notes. A model’s learned values are like the handbook. Each ongoing chat also needs space for earlier calculations, known as a key and value cache. More readers and longer documents increase that second demand.
+
+Intel’s Qwen4-35B-A3B setup used 8,192 input tokens and 1,024 output tokens. A token is a small piece of text. The team varied the number of simultaneous requests from one to 64. At the top setting those requests represent 524,288 input tokens in total.
+
+## Which graph matters for a chat service?
+
+Intel used [AIPerf](https://github.com/ai-dynamo/aiperf) to send streaming requests and describes tests using [vLLM](https://github.com/vllm-project/vllm) and [SGLang](https://github.com/sgl-project/sglang). Its combined output rate adds up work across the active conversations. A person asking one question experiences only one of those streams.
+
+Ask for the wait before the first word and the time between words at the number of people you expect to serve. The December figures describe Intel’s engineering setup. Jurvix hasn’t tested the card.
+
+## Sources
+
+- [Intel December 23 announcement and test notes](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+- [AIPerf measurement tool](https://github.com/ai-dynamo/aiperf)
+- [vLLM serving framework](https://github.com/vllm-project/vllm)
+- [SGLang project](https://github.com/sgl-project/sglang)
