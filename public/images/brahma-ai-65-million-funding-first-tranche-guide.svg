@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="460" viewBox="0 0 600 460" role="img" aria-labelledby="title desc">
+<title id="title">How Brahma AI’s announced funding is paid in stages</title>
+<desc id="desc">Round announced September 23 for 150 million dollars. First closing 65 million dollars on December 23. Remaining 85 million dollars due January 31, 2027.</desc>
+<defs>
+<linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101e31"/><stop offset="1" stop-color="#183c3f"/></linearGradient>
+<pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#b6d0d1" opacity=".09"/></pattern>
+<clipPath id="bar"><rect x="32" y="168" width="536" height="82" rx="16"/></clipPath>
+<linearGradient id="done"><stop stop-color="#328f81"/><stop offset="1" stop-color="#4dd2af"/></linearGradient>
+</defs>
+<rect width="600" height="460" rx="18" fill="url(#bg)"/>
+<rect width="600" height="460" rx="18" fill="url(#dots)"/>
+<g font-family="system-ui, sans-serif">
+<text x="32" y="43" font-size="24" font-weight="700" fill="#edf6f5">One funding round, two closings</text>
+<rect x="32" y="67" width="536" height="80" rx="14" fill="#20394a" stroke="#4d7481"/>
+<g transform="translate(50 87)" fill="none" stroke="#f6d389" stroke-width="3" stroke-linecap="round"><rect x="0" y="0" width="41" height="39" rx="7"/><path d="M0 11H41M10 -4V5M31 -4V5M10 22H30M10 29H24"/></g>
+<text x="111" y="101" font-size="20" fill="#d1e1e7">September 23, 2026</text>
+<text x="111" y="130" font-size="27" font-weight="700" fill="#fff">$150M announced</text>
+<g clip-path="url(#bar)"><rect x="32" y="168" width="232.27" height="82" fill="url(#done)"/><rect x="264.27" y="168" width="303.73" height="82" fill="#354b68"/><path d="M264 171V248" stroke="#e7f8ec" stroke-width="3" opacity=".75"/></g>
+<text x="147" y="202" text-anchor="middle" fill="#071f22" font-size="28" font-weight="800">$65M</text>
+<text x="147" y="229" text-anchor="middle" fill="#082b2a" font-size="20" font-weight="700">received</text>
+<text x="416" y="202" text-anchor="middle" fill="#f6e6bb" font-size="28" font-weight="800">$85M</text>
+<text x="416" y="229" text-anchor="middle" fill="#f6e6bb" font-size="20" font-weight="700">due</text>
+<path d="M147 250V269M416 250V269" stroke="#88bcae" stroke-width="3" stroke-linecap="round"/>
+<rect x="32" y="270" width="244" height="112" rx="16" fill="#173c3d" stroke="#59cbb0"/>
+<circle cx="60" cy="302" r="13" fill="#54d3b1"/><path d="M53 301l5 5 9 -10" fill="none" stroke="#12323a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="309" font-size="20" font-weight="700" fill="#d9fff2">First closing</text>
+<text x="50" y="344" font-size="20" fill="#edf7f6">Dec 23, 2026</text>
+<text x="50" y="369" font-size="20" fill="#a8cec7">Confirmed</text>
+<rect x="290" y="270" width="278" height="112" rx="16" fill="#23354c" stroke="#bda76a"/>
+<g transform="translate(306 290)" stroke="#f3d98b" stroke-width="2.8" fill="none" stroke-linecap="round"><circle cx="13" cy="13" r="12"/><path d="M13 5V13L19 17"/></g>
+<text x="341" y="309" font-size="20" font-weight="700" fill="#f6e6bb">Second closing</text>
+<text x="309" y="344" font-size="20" fill="#edf7f6">By Jan 31, 2027</text>
+<text x="309" y="369" font-size="20" fill="#e8d5a5">Not yet received</text>
+<path d="M32 404H568" stroke="#5a8f8c" stroke-opacity=".7"/>
+<text x="32" y="434" font-size="19" fill="#c4dbdf">Source: Prime Focus filing, December 24, 2026</text>
+</g>
+</svg>

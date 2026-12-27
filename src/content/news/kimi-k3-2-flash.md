@@ -1,7 +1,8 @@
 ---
 title: "Kimi K3.2 Flash: A Cheaper AI for Everyday Work"
 date: 2026-12-25T12:41:41+05:30
-summary: "Moonshot AI's Kimi K3.2 Flash is rolling out in its apps, with lower announced API prices, a large context window and important limitations."
+updated: 2026-12-27
+summary: "Moonshot's Kimi K3.2 Flash is now listed on Vercel AI Gateway, with lower token prices and a one-million-token context window."
 category: models
 draft: false
 image: /images/kimi-k3-2-flash-cover.png
@@ -10,7 +11,7 @@ imageAlt: "Illustration of an efficient AI model balancing work and cost."
 
 Moonshot AI announced Kimi K3.2 Flash on December 22. The new model is designed for everyday tasks where speed and cost matter more than squeezing out the strongest possible answer.
 
-You can try it inside Kimi's products. Developers expecting to use its [public API](https://platform.kimi.com/), however, still have to wait for the promised rollout and downloadable weights.
+You can try it inside Kimi's products, and on December 25 [Vercel announced availability through its AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway). Moonshot's own public API and downloadable weights remain separate questions.
 
 ## What is Kimi K3.2 Flash?
 
@@ -24,13 +25,13 @@ A token is a small unit of information processed by a language model. A large co
 
 Moonshot began its rollout in [Kimi's website](https://www.kimi.com/en), mobile app, [Kimi Work](https://www.kimi.com/en/products/kimi-work) and [Kimi Code](https://www.kimi.com/code) on December 22. These are Kimi products, not third-party API services.
 
-The company says public API access and model weights will follow in the coming weeks. It has not announced an exact date in that release. So if you intend to connect Kimi K3.2 Flash to your own website or host the model yourself, do not assume that the new API or weights are already available today.
+The company says direct public API access and model weights will follow in the coming weeks. On December 25, Vercel listed K3.2 Flash on its AI Gateway with usage-based pricing and a model identifier, `moonshotai/kimi-k3.2-flash`. This gives developers another route through a third-party gateway. Moonshot's [own API guide](https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart) still says the model is not generally available through its direct API platform as of December 27. Do not confuse gateway access with an open-weight release or direct API availability.
 
 ## How much will the API cost?
 
-Moonshot has announced the following planned prices for a million tokens:
+Moonshot announced the following planned prices for a million tokens. Vercel's gateway lists the same dollar prices:
 
-| Usage | Announced price |
+| Usage | Gateway price |
 | --- | ---: |
 | Uncached input | $0.30 |
 | Output | $1.20 |
@@ -61,13 +62,13 @@ If you use a coding agent, be clear about the files and directories it should ac
 
 Students can check whether Flash works well for summarising their notes, identifying topics in documents or practising ordinary coding problems. They should still verify key facts and test code themselves.
 
-For small application developers, a cheaper API could make high-volume tasks more economical once it actually launches. One useful idea is to divide jobs: use an efficient model for routine work, then use a stronger model or human review where accuracy matters most.
+For small application developers, the gateway's lower token prices could make high-volume tasks more economical. One useful idea is to divide jobs: use an efficient model for routine work, then use a stronger model or human review where accuracy matters most.
 
 Do not assume the announced price alone describes your total cost. A model that produces long answers and uses more thinking can cost more per completed task than it first appears.
 
 ## Common questions
 
-**Is Kimi K3.2 Flash a free API?** No. Moonshot announced usage-based prices and said public API access would follow.
+**Is Kimi K3.2 Flash a free API?** No. Vercel lists usage-based prices, and Moonshot's own direct API rollout is still pending.
 
 **Can I download the weights today?** Moonshot has promised to open the weights in the coming weeks. A firm release date was not stated.
 
@@ -79,4 +80,6 @@ Do not assume the announced price alone describes your total cost. A model that 
 - [Moonshot research index with publication date](https://www.kimi.com/en/blog/)
 - [Artificial Analysis Kimi K3.2 Flash results](https://artificialanalysis.ai/models/kimi-k3-2-flash)
 - [Artificial Analysis Flash versus Pro comparison](https://artificialanalysis.ai/models/comparisons/kimi-k3-2-flash-vs-kimi-k3-1-pro)
-- [Kimi API platform](https://platform.kimi.com/)
+- [Moonshot's K3.2 Flash API guide and availability notice](https://platform.kimi.com/docs/guide/kimi-k3-2-flash-quickstart)
+- [Vercel AI Gateway, December 25 availability announcement](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-ai-gateway)
+- [Vercel model listing and prices](https://vercel.com/ai-gateway/models/moonshotai/kimi-k3.2-flash)

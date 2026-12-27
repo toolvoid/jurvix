@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="635" viewBox="0 0 600 635" role="img" aria-labelledby="title desc">
+<title id="title">From a written brief to an editable film</title><desc id="desc">A brief flows into scene code, followed by reviewers comparing candidate shots and rendered video.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#102231"/><stop offset="1" stop-color="#142c37"/></linearGradient>
+<linearGradient id="tile" x2="0" y2="1"><stop stop-color="#20394a"/><stop offset="1" stop-color="#18303d"/></linearGradient>
+<marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#79cec6"/></marker>
+<style>text{font-family:system-ui,sans-serif;fill:#f1f6f7} .label{font-size:25px;font-weight:700} .detail{font-size:20px;fill:#b3d1d3} .tag{font-size:20px;font-weight:700;fill:#f3d389} @media(prefers-reduced-motion:reduce){.pulse{display:none}}</style>
+</defs>
+<rect width="600" height="635" rx="30" fill="url(#bg)"/>
+<text x="300" y="40" font-size="29" font-weight="750" text-anchor="middle">Code becomes a film</text>
+<text x="300" y="69" class="detail" text-anchor="middle">NVIDIA's reported production workflow</text>
+<g fill="url(#tile)" stroke="#456577" stroke-width="2">
+<rect x="30" y="100" width="245" height="205" rx="24"/><rect x="325" y="100" width="245" height="205" rx="24"/>
+<rect x="325" y="360" width="245" height="205" rx="24"/><rect x="30" y="360" width="245" height="205" rx="24"/>
+</g>
+<g fill="none" stroke="#79cec6" stroke-width="5" stroke-linecap="round" marker-end="url(#arr)">
+<path d="M281 205H317"/><path d="M448 312V352"/><path d="M319 464H283"/>
+</g>
+<g fill="#ffe3a1" class="pulse">
+<circle r="5"><animateMotion path="M281 205H317" dur="1.8s" repeatCount="indefinite"/></circle>
+<circle r="5"><animateMotion path="M448 312V352" dur="1.8s" begin=".4s" repeatCount="indefinite"/></circle>
+<circle r="5"><animateMotion path="M319 464H283" dur="1.8s" begin=".8s" repeatCount="indefinite"/></circle>
+</g>
+<!-- brief -->
+<text class="tag" x="49" y="131">01</text>
+<rect x="112" y="131" width="80" height="82" rx="9" fill="#eac980"/>
+<path d="M126 152H176M126 167H172M126 183H158M126 198H180" fill="none" stroke="#455b65" stroke-width="5" stroke-linecap="round"/>
+<text class="label" x="152" y="245" text-anchor="middle">Written brief</text>
+<text class="detail" x="152" y="274" text-anchor="middle">Shots and action</text>
+<!-- code -->
+<text class="tag" x="344" y="131">02</text>
+<g fill="none" stroke="#8cddd3" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M405 177l-20 20 20 20M489 177l20 20-20 20M447 218l21-45"/>
+<path d="M427 149l20-17 20 17" stroke="#f4cf87" stroke-width="4"/>
+</g>
+<text class="label" x="447" y="245" text-anchor="middle">Editable code</text>
+<text class="detail" x="447" y="274" text-anchor="middle">Scene, camera, motion</text>
+<!-- review -->
+<text class="tag" x="344" y="391">03</text>
+<rect x="388" y="406" width="62" height="58" rx="8" fill="#477785" stroke="#82c5c5" stroke-width="2"/>
+<rect x="445" y="421" width="62" height="58" rx="8" fill="#547f81" stroke="#f2d28c" stroke-width="2"/>
+<path d="M459 450l10 10 20-22" stroke="#f6e6a9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text class="label" x="447" y="510" text-anchor="middle">Shot review</text>
+<text class="detail" x="447" y="539" text-anchor="middle">Choose a candidate</text>
+<!-- film -->
+<text class="tag" x="49" y="391">04</text>
+<rect x="100" y="409" width="105" height="68" rx="11" fill="#2d4d5f" stroke="#9dc2c5" stroke-width="3"/>
+<path d="M112 466l24-27 21 13 19-29 17 43Z" fill="#7ec4b7"/>
+<path d="M140 431v31l25-15Z" fill="#f1d49a"/>
+<text class="label" x="152" y="510" text-anchor="middle">Render film</text>
+<text class="detail" x="152" y="539" text-anchor="middle">Blender + compute</text>
+<text class="detail" x="300" y="600" text-anchor="middle">Review or revise before rendering again.</text>
+</svg>

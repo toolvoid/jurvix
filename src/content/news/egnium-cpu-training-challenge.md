@@ -1,0 +1,59 @@
+---
+title: "EGNIUM challenge puts CPU-only AI training to the test"
+date: 2026-12-27T09:38:13+05:30
+summary: "VIDRAFT says its EGNIUM system can train a fresh language model on a CPU. Here is what its December challenge measures and what it does not prove."
+category: research
+image: /images/egnium-cpu-training-challenge-cover.png
+imageAlt: "An illustrated processor powering a small network of glowing interconnected learning nodes."
+draft: false
+---
+
+What if you could compete in AI training without buying a graphics card? On December 26, 2026, VIDRAFT published its [Backpropagation-Free Challenge announcement](https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on), inviting people to submit datasets that its EGNIUM engine trains on a CPU.
+
+The competition began December 25 and runs until March 31, 2027. The organisers report promising training speeds, but the figures need to be read as results of their own experiments, not a conclusion about how all AI models should be trained.
+
+*Cover illustration by Jurvix.*
+
+## What is backpropagation-free training?
+
+A language model learns by making predictions and adjusting its internal values. The usual technique, called [backpropagation](https://en.wikipedia.org/wiki/Backpropagation), calculates how much different parts of a network contributed to its prediction error. That information guides the adjustments.
+
+A **CPU** is the general-purpose processor in a computer. A **GPU** handles many calculations in parallel and is commonly used to train large neural networks. EGNIUM is VIDRAFT's proposed way to train without the usual backward error calculation. Its challenge aims to measure what the engine learns when supplied with different datasets.
+
+## What do the reported speeds actually show?
+
+VIDRAFT compared systems using the same training input and a test with 4,096 questions. Here are its reported numbers:
+
+| Method | Hardware | Time | Test score |
+| --- | --- | --- | --- |
+| EGNIUM | One CPU server | 103–139 seconds | 959 |
+| EGNIUM | One H200 GPU | 11 seconds | 940 |
+| Backpropagation baseline | Eight H200 GPUs | 169–174 seconds | 933 |
+
+![The organisers' reported EGNIUM CPU, single-GPU and backpropagation baseline training times and test scores.](/images/egnium-cpu-training-challenge-guide.svg)
+
+*Diagram by Jurvix, based on VIDRAFT's reported measurements. Not an independent benchmark.*
+
+There is a separate result involving 10 million tokens, about 30 MB of text: the organisers say one CPU server trained a model on that input in 142 seconds. They report peak memory of 6.74 GB for that experiment.
+
+These are not runs on frontier-scale models such as ChatGPT. The challenge announcement does not establish that the test result will transfer to different models, tasks or much larger training runs. We could not find an independently reproduced technical evaluation in the announced materials. The organisers intend to turn season results into a research paper later.
+
+## How can a student participate without a GPU?
+
+The challenge uses a fixed training engine. The entrant supplies the data rather than a finished model. On the [challenge page](https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge), choose a subject and language, prepare a JSONL file containing one data record per line, and upload a public dataset to Hugging Face.
+
+You can enter one of 124 subjects in supported English or Korean tracks. The smaller division accepts up to 3 MB, and the standard division up to 30 MB. A hidden test compares the resulting model against a baseline for the same subject.
+
+Read the [participant guide](https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge/blob/main/GUIDE_en.md) before entering. The organisers offer three $1,000 awards, subject to their rules and final scoring. Use only material you have the rights to share publicly; do not submit private information or copyrighted textbooks without permission.
+
+## Quick recap
+
+- The organisers provide CPU training in the competition; you do not have to supply a GPU.
+- The speed and test figures are promising developer claims, not proof of an across-the-board replacement for conventional training.
+- The challenge is a practical opportunity to investigate how the quality of training data affects a fixed engine.
+
+## Sources
+
+- [VIDRAFT challenge announcement](https://huggingface.co/blog/FINAL-Bench/backpropagation-free-challenge-pretrain-an-llm-on)
+- [Challenge entry and rules](https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge)
+- [Participant guide](https://huggingface.co/spaces/FINAL-Bench/Backpropagation-Free-Challenge/blob/main/GUIDE_en.md)

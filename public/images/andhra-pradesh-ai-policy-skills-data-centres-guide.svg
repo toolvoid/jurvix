@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="525" viewBox="0 0 600 525" role="img" aria-labelledby="title desc">
+<title id="title">Andhra Pradesh AI skills target and proposed data centres</title>
+<desc id="desc">One state AI education policy seeks to reach 50 lakh people. Two separate data centre campuses are proposed at Rambilli, 400 megawatts, and Tootipala, 1,400 megawatts, for a total of 1,800 megawatts.</desc>
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#10263b"/><stop offset="1" stop-color="#153c3c"/></linearGradient><linearGradient id="skill"><stop stop-color="#213b50"/><stop offset="1" stop-color="#25544e"/></linearGradient><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#c0d5d6" opacity=".09"/></pattern><clipPath id="capacity"><rect x="32" y="364" width="536" height="18" rx="9"/></clipPath></defs>
+<rect width="600" height="525" rx="18" fill="url(#bg)"/>
+<rect width="600" height="525" rx="18" fill="url(#dots)"/>
+<g font-family="system-ui,sans-serif">
+<text x="32" y="43" font-size="24" font-weight="700" fill="#eff7f7">Two separate Cabinet approvals</text>
+<rect x="32" y="63" width="536" height="129" rx="16" fill="url(#skill)" stroke="#5caba4" stroke-width="1.5"/>
+<g transform="translate(57 91)" stroke="#8ce9d2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M0 0Q17 -9 38 4V55Q17 42 0 50ZM38 4Q59 -9 76 0V50Q59 42 38 55Z"/><path d="M8 12Q21 7 30 17M8 23Q21 18 30 28M46 17Q59 6 68 13M46 28Q59 17 68 24"/></g>
+<text x="157" y="94" font-size="20" fill="#bce6dc">AI education and training</text>
+<text x="157" y="134" font-size="36" font-weight="800" fill="#e7fff4">50 lakh people</text>
+<text x="157" y="164" font-size="20" fill="#d0e9df">Target, not completed</text>
+<text x="32" y="226" font-size="23" font-weight="700" fill="#eaf5f5">Proposed data centre capacities</text>
+<rect x="32" y="245" width="244" height="103" rx="15" fill="#233c4f" stroke="#688eae"/>
+<rect x="290" y="245" width="278" height="103" rx="15" fill="#233c4f" stroke="#85c5b5"/>
+<g transform="translate(48 270)" stroke="#acc7eb" fill="#21394a" stroke-width="2.3"><rect width="38" height="45" rx="5"/><path d="M8 11H30M8 23H30M8 35H30"/><circle cx="10" cy="11" r="2" fill="#acc7eb"/><circle cx="10" cy="23" r="2" fill="#acc7eb"/><circle cx="10" cy="35" r="2" fill="#acc7eb"/></g>
+<g transform="translate(306 270)" stroke="#a0e5cf" fill="#21394a" stroke-width="2.3"><rect width="38" height="45" rx="5"/><path d="M8 11H30M8 23H30M8 35H30"/><circle cx="10" cy="11" r="2" fill="#a0e5cf"/><circle cx="10" cy="23" r="2" fill="#a0e5cf"/><circle cx="10" cy="35" r="2" fill="#a0e5cf"/></g>
+<text x="100" y="280" font-size="21" fill="#d7e7ee">Rambilli</text><text x="100" y="321" font-size="29" font-weight="800" fill="#eef4ff">400 MW</text>
+<text x="359" y="280" font-size="21" fill="#d7e7ee">Tootipala</text><text x="359" y="321" font-size="29" font-weight="800" fill="#e1fff3">1,400 MW</text>
+<g clip-path="url(#capacity)"><rect x="32" y="364" width="119.1" height="18" fill="#a3bfea"/><rect x="151.1" y="364" width="416.9" height="18" fill="#68d2b6"/></g>
+<rect x="32" y="396" width="536" height="71" rx="14" fill="#203c43" stroke="#66b5a7"/>
+<text x="48" y="427" font-size="23" font-weight="700" fill="#eefaf4">1,800 MW combined</text>
+<text x="48" y="451" font-size="20" fill="#c5dfd7">Planned, not operational</text>
+<text x="32" y="503" fill="#c4dbdf" font-size="18">Sources: Cabinet briefing reports and AirTrunk</text>
+</g>
+</svg>
