@@ -36,7 +36,9 @@ Do not interpret one fix as a promise that every related security risk is gone. 
 
 Apple also described a distinct vulnerability, CVE-2026-145459, that may have been used in sophisticated attacks against specific people. That warning should not be confused with a confirmed real-world AirDrop attack.
 
-## What you can do now
+The researchers tested Contacts Only in their demonstration. That detail matters for households where everyone already uses the more restrictive setting. Check the software version on the receiving device as well as the phone you normally send from. The demonstration establishes a problem on affected software. It can’t tell you whether anyone accessed a particular phone.
+
+## How to check the receiving device
 
 ![Three defensive actions: update every device, turn AirDrop receiving off if necessary, and seek trusted help for suspected compromise](/images/apple-airdrop-security-update-checklist.svg)
 
@@ -49,14 +51,6 @@ Apple also described a distinct vulnerability, CVE-2026-145459, that may have be
 5. If you have a reason to suspect actual compromise, seek help from Apple or a trusted IT security professional. An update fixes known flaws but does not prove a previously affected device is clean.
 
 See Apple's [official iPhone update instructions](https://support.apple.com/en-in/118575) for the full process.
-
-## Common questions
-
-**Does Contacts Only protect every vulnerable device?** No. The reported demonstration specifically tested that setting on an affected version.
-
-**Does the report mean my phone was hacked?** No. There is no evidence presented here that your particular device was compromised.
-
-**Should I disable AirDrop forever?** The practical advice is to install the latest updates on every relevant device. If you cannot update, switch receiving off. If you suspect a security incident, get qualified help.
 
 ## Sources
 

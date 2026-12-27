@@ -16,8 +16,6 @@ A stable patch arrived the next day, followed by an experimental build on Decemb
 
 ## What can Hermes Agent 1.1 do with video?
 
-Imagine a creator planning a short animation. You might start with a reference image for the scene, pick a camera movement and describe how the action should end. Hermes can organize those instructions and send them to a supported video model.
-
 The release supports workflows such as storyboards of up to six shots, changes to existing clips and avatars that combine a face image with recorded speech. Nous lists 49 video model options through FAL, compared with 21 previously. Not every model supports every kind of input or edit.
 
 This does not mean Hermes has trained 49 video models of its own. It provides one place to use different tools from other providers.
@@ -29,6 +27,14 @@ The release notes say the video tools require either a paid Nous subscription or
 ![How a video request moves from a creator's references through Hermes to a supported video model, with a cost check before use](/images/hermes-agent-marquee-video-plugin-sdk-guide.svg)
 
 *Diagram by Jurvix. Simplified workflow based on the Hermes release notes.*
+
+## A six-shot storyboard you can check before rendering
+
+Here’s a proposed workflow based on the release notes. Imagine a library needs a short guide to returning a book. Use footage you own and make a list of six shots. Show the entrance, the return sign, the slot, the book going in, the confirmation and the exit.
+
+Ask Hermes to plan the shots before submitting anything to a video provider. Keep the same book colour and door position in adjacent shots. Check that the slot shown in the wide view matches the close-up. If the sign has to show exact opening hours, add that text from the library’s approved copy during editing.
+
+For a plugin author, the useful test is what happens when one shot fails. Record the provider’s job reference for each accepted request and check whether you can retrieve the five completed clips before requesting another render. Repeating the whole job could incur charges for work you already have. Jurvix did not submit a paid render.
 
 ## What is new for plugin developers?
 
@@ -42,15 +48,13 @@ The SDK is still in beta, meaning its interfaces may change. Keep experiments se
 
 Instead of asking its AI model to decide each individual click, Hermes can now plan a series of interactions and check controls along the way.
 
-In Nous Research's own small Linux comparison, a drawing task took 132 seconds instead of 337 seconds. The team also reported that three office tasks ran 17% faster, with an estimated 19% reduction in API cost. These are reported test results, not guarantees for Windows, macOS or other workloads. Jurvix has not independently repeated those tests.
+A drawing task in Nous Research’s Linux test took 132 seconds, down from 337. That saved three minutes and 25 seconds on that task. The team also reported that three office tasks ran 17% faster, with an estimated 19% reduction in API cost. These are reported test results, not guarantees for Windows, macOS or other workloads. Jurvix has not independently repeated those tests.
 
-## Which version should you install?
+## Stable fixes and the experimental build
 
 The [December 24 stable v1.1.1 patch](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.1) fixes mobile login problems when Android or iOS apps connect to an agent server running v1.1.0. The release notes recommend updating that server (the gateway), rather than reinstalling the mobile app.
 
 The [December 26 canary build](https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261226T205946Z-v1.1.1) includes more changes to context management and reconnect handling. A canary is an early test release; it is not the same as a stable upgrade.
-
-For ordinary use, stick with the stable release and check each external tool's permissions and costs before enabling it.
 
 ## Sources
 

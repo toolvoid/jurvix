@@ -62,21 +62,13 @@ The licence distinguishes providing access to model inference or fine-tuning fro
 
 This is why the accurate description is **open weights under a custom licence**, not unrestricted open source. Read the current agreement before using the weights in a business.
 
-## What should a student or small developer do?
+## The 140 GB gap on an eight-card server
 
-If you have an ordinary PC, start with the hosted model or a genuinely smaller local option. Test on the actual tasks you want to solve rather than buying hardware on the basis of a claimed ranking.
+A first capacity check uses the file sizes above. Eight cards with 80 GB each give **640 GB** in total. The 780 GB download exceeds that by 140 GB. Even a perfect split across those eight cards would put 97.5 GB of files on each card.
 
-If you are building an app, compare the cost and response times of a hosted service with the equipment, electricity and maintenance of running your own server. Remember that a larger model is not necessarily the right tool for a short translation, classification or data-cleaning task.
+With eight 120 GB cards, the same arithmetic leaves 180 GB across the machine. That is a budget for further checks. Your serving software may rearrange the weights, reserve working space and store a growing record of earlier tokens for each user. One full card can stop a deployment even when another has room.
 
-For a researcher with access to a sufficiently large computing cluster, the weights make independent experiments possible without depending entirely on the original provider.
-
-## Common questions
-
-**Did Z.ai release a new model on December 23?** The new development was publication of the model weights. GLM-5.4 had been announced earlier.
-
-**Can I download it for free?** The files are publicly listed. Running them still requires substantial computing resources, and licence conditions apply.
-
-**Does it work offline?** The downloaded weights can be deployed on compatible infrastructure. You need to obtain and configure the necessary software and hardware first.
+These estimates assume the whole download stays in graphics memory and use decimal GB. Moving parts to system memory changes the calculation and adds transfers. Before renting a machine, check the repository’s launch instructions for the exact format and how it distributes the work.
 
 ## Sources
 

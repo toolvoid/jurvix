@@ -8,13 +8,13 @@ image: /images/openai-sound-chatgpt-codex-cover.png
 imageAlt: "Original illustration of a multicoloured audio waveform and the words Text in, Sound out."
 ---
 
-OpenAI has added sound generation to [ChatGPT](https://chatgpt.com/) and [Codex](https://openai.com/codex/). If you are a student or creator on a paid plan, you can now describe a sound in words and get new audio for your video, game or animation.
+OpenAI has added sound generation to [ChatGPT](https://chatgpt.com/) and [Codex](https://openai.com/codex/). If you use a paid plan, you can now describe a sound in words and get new audio for your video, game or animation.
 
-It is not a song maker.
+For someone editing a video, the most useful starting point is a sound cue with a clear beginning and end.
 
 *Disclosure: Claude helped draft this article; OpenAI technology checked the official sources. No audio was generated or tested.*
 
-## What changed
+## Where to describe the sound
 
 A new [model built to turn text into audio](https://deploymentsafety.openai.com/sound) launched on December 23, 2026. You can describe how something should sound and when it should happen.
 
@@ -48,15 +48,17 @@ According to OpenAI's [help page](https://help.openai.com/en/articles/20001764-g
 
 Claims circulating about a blanket ban on every way to compose music in Codex have not been independently established. The official Sound documentation describes the capabilities and limits of this feature.
 
-## Why this matters for students and creators
+## One original sound, two ways to use it
 
-You can cover the small audio jobs in a project without hunting through sound libraries. Some example requests to adapt:
+Imagine a timer that needs a clear signal when a break ends. In ChatGPT, try this original brief.
 
-- **College presentation video:** "Calm instrumental background music, soft, no vocals."
-- **Game project:** "A wooden door creaks, then footsteps on gravel."
-- **Explainer animation:** "Read this script in a clear, friendly voice," followed by your script.
+> Make a short, dry wooden tap followed by a softer click. Leave a little silence at the end. No voice or music.
 
-These are examples we wrote. We have not tested the results.
+Listen once through a laptop speaker and again at low volume on a phone. If the click disappears, ask for a clearer gap before increasing the volume. That tests whether the two events are distinguishable.
+
+In Codex, the job can include the surrounding application. Ask it to connect an approved sound file to the timer’s completion event, honour the mute setting and show the same notification visually. Check that pausing and resuming the timer produces only one alert.
+
+These are suggested steps based on the documented tools. Jurvix hasn’t generated the clip or tested a timer. A developer planning a public sound service should check API availability separately from access inside the two products.
 
 ## The hidden watermark
 
@@ -64,13 +66,7 @@ These are examples we wrote. We have not tested the results.
 
 OpenAI says every clip from this model carries a [digital watermark](https://deploymentsafety.openai.com/sound/sound.pdf#page=5) made with Google DeepMind's [SynthID](https://deepmind.google/models/synthid/). It can be harder to detect in very short clips or when mixed with other sounds. You can check a file with OpenAI's [verification tool](https://openai.com/research/verify/).
 
-If your class or client has rules on AI content, tell them you used it.
-
-## Quick recap
-
-- Effects, ambience, instrumental music and scripted speech: supported.
-- Songs, singing, lyrics, artist imitation, voice cloning and audio editing: not supported.
-- Paid plans only, on web and desktop, with limits. No API.
+Keep the prompt and the final export together so a client can trace which sound you generated and which you recorded.
 
 ## Sources
 

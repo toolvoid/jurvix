@@ -60,19 +60,15 @@ First, the model uses the [Tencent Hy License](https://huggingface.co/tencent/Hy
 
 Second, running the model takes hardware, electricity and storage. Tencent's deployment examples use multi-GPU systems. The INT4 version stores model values using fewer bits to reduce memory use, but this does not turn the model into something small enough for an ordinary laptop.
 
-If you are building a low-budget college project, a smaller model or limited hosted testing may be a better starting point. Check hardware requirements and costs before downloading large files just because the model has Flash in its name.
+## How much room would the weights need?
 
-## Does Hy4.1 Flash replace ChatGPT or Claude?
+For a first estimate, multiply 220 billion parameters by the bytes used to store each one. Two bytes per weight gives **440 GB**. At four bits, two weights fit in a byte, so the same count gives **110 GB**. These are decimal estimates for the numbers alone.
 
-Not necessarily. Look at what you need: image understanding, writing, actual coding performance, speed and the cost of each completed task. A million-token context limit can help with large files, but you do not need it for an everyday short question.
+A pair of 48 GB graphics cards offers 96 GB combined. Even the simple four-bit estimate exceeds that by 14 GB. Two 80 GB cards leave a theoretical 50 GB before the software sets aside memory for calculations, saved conversation data and details needed to unpack the weights.
 
-Teams might prefer self-hosted AI for greater control over their deployment. Depending on your setup, this can also help keep data within your own system. It is not a privacy guarantee. Your logs, hosting providers and access controls still matter.
+The 12 billion active figure describes a step of computation. The next token can use different parts of the network. Keeping only the active portion in memory would require another way to bring in those other parts.
 
-## Quick recap
-
-- Hy4.1 Flash supports text and image input and downloadable regular and INT4 weights.
-- The 12-billion active parameter count does not mean only 12 billion numbers need storing.
-- Tencent's computer-use benchmark result is promising, but test your own workload and review hardware and licence requirements.
+For a short trial, compare a hosted endpoint with the cost of reserving the full machine. For a steady workload, measure requests completed per hour at your usual input length before deciding. Jurvix has not benchmarked either configuration.
 
 ## Sources
 
@@ -81,4 +77,3 @@ Teams might prefer self-hosted AI for greater control over their deployment. Dep
 - [Tencent: INT4 model weights](https://huggingface.co/tencent/Hy4.1-flash-INT4)
 - [Tencent: Hy License](https://huggingface.co/tencent/Hy4.1-flash/blob/main/LICENSE)
 - [Agent Arena: Hy4.1 Flash (High), December 23 ranking](https://arena.ai/leaderboard/agent/models/hy4.1-flash-high-pi5c)
-

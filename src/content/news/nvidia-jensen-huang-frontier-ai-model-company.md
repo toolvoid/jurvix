@@ -10,7 +10,7 @@ draft: false
 
 NVIDIA wants to be known for more than its graphics chips. In a [December 22 interview on the No Priors podcast](https://www.youtube.com/watch?v=RW2ExRs1U3o), CEO Jensen Huang described a future in which the company is also a frontier AI model developer.
 
-For software builders, the important part is not whether NVIDIA is trying to produce a better chatbot than ChatGPT. It is the company's plan to make its own powerful models available as a starting point for other businesses.
+The distinction for a company buying computing power is whether it also wants NVIDIA to supply the model. A developer might use the same chips while changing the model that handles each new request.
 
 ## What does a frontier AI model mean?
 
@@ -32,9 +32,9 @@ NVIDIA already supplies tools across those layers. Building models gives the com
 
 A base model that can be customised may be useful even if it does not lead every general-purpose chatbot test.
 
-## Does NVIDIA have models already?
+## NVIDIA’s existing model families
 
-Yes. NVIDIA's [December 1 announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/) outlines a number of model projects:
+NVIDIA's [December 1 announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/) outlines a number of model projects:
 
 - **[Nemotron](https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/):** models intended for enterprise, coding and knowledge work.
 - **[Cosmos](https://www.nvidia.com/en-us/ai/cosmos/) and [GR00T](https://www.nvidia.com/en-us/industries/robotics/isaac-groot/):** families concerned with physical AI and robotics.
@@ -45,17 +45,13 @@ The same announcement placed Nemotron 4 Super's expected debut in early 2027. Th
 
 The company reports performance improvements for some model products. Those are NVIDIA's own reported results, and you should consult independent tests before assuming a model is better for your needs.
 
-## What does this mean if you build AI in India?
+## Which part of the stack would a buyer be choosing?
 
-You may get more choices when deciding whether to use an external AI API or run an adaptable model on infrastructure you control. There is a trade-off: running a large model yourself can still require expensive hardware and maintenance, even when the downloadable model is available.
+Imagine a warehouse team deciding how to read labels and plan a robot’s next move. An offer could bundle the processor, the software that runs the model and the model itself. A buyer who changes only the model should be able to tell which services still require the same hardware.
 
-NVIDIA's chip business remains important. Huang's vision adds model development to the strategy; it does not mean the company has stopped selling GPUs, or that it will replace OpenAI, Anthropic, or other labs.
+Ask the supplier for two demonstrations on the same recorded set of warehouse scenes. First keep the machine fixed and switch models. Then keep the model fixed and change the serving setup. Record missed labels, time to the first usable instruction and the cost of processing the full set.
 
-## Quick recap
-
-- Huang discussed NVIDIA's future as a frontier model company on December 22.
-- NVIDIA already has model families spanning different industries.
-- The interview describes a direction, not a fresh product launch or a confirmed benchmark win.
+The first comparison shows how much the results change when the model changes on that hardware. The second exposes the cost of the surrounding software and hardware. That distinction is why Huang’s comments matter to a purchasing team even before the next announced model arrives.
 
 ## Sources
 
@@ -63,4 +59,3 @@ NVIDIA's chip business remains important. Huang's vision adds model development 
 - [Interview transcript, The Singju Post](https://singjupost.com/full-transcript-of-jensen-huang-interview-on-no-priors-podcast-dec-22-2026/)
 - [NVIDIA: December 1 model and industry roadmap announcement](https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries/)
 - [Related: Jurvix on US AI chip policy](https://jurvix.com/news/us-ai-chip-export-bill-china/)
-

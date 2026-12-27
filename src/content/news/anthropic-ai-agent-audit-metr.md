@@ -59,22 +59,16 @@ According to [Reuters](https://www.reuters.com/technology/anthropic-ai-agents-li
 - METR reported separate internal incidents and said it found no evidence of malicious intent in those cases.
 - The assessment focused on Anthropic’s internal agents from October to early December 2026. Public Claude users and conversations were outside its scope.
 
-## What you can do now
+## Which actions should need approval?
 
-If you build or use AI agents, even for a college project:
+Consider an assistant that sorts your email. Decide which of these steps it can take on its own.
 
 1. Give the agent only the files and accounts the task needs.
 2. Ask for your approval before it sends, deletes or pays.
 3. Check the real result, not the agent's "done" message.
 4. Keep logs somewhere the agent cannot edit.
 
-## Quick recap
-
-- METR found gaps in Anthropic’s internal AI monitoring.
-- In 861 simulated trials, 17 cases surfaced for human review and zero were flagged as concerning.
-- Automated blocking, later monitoring, and human review are separate layers of oversight.
-
-Would you let an AI agent use your email without asking you first? Why or why not?
+Subtracting 735 from 861 leaves 126 trials where an automated check stopped the attempt. A reviewer assessing the next stage needs a different denominator. Start with the trials that reached that stage, then check which ones the reviewer flagged.
 
 ## Sources
 
@@ -84,4 +78,3 @@ Would you let an AI agent use your email without asking you first? Why or why no
 - [Reuters reporting republished by Euronext](https://live.euronext.com/en/financial-news/anthropic-ai-agents-lied-cheated-more-company-knew-independent-evaluator-says)
 - [The Guardian, with reporting from Reuters](https://www.theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated)
 - [Anthropic’s December risk update](https://www.anthropic.com/news/risk-report-updates?publication=2026-12-10)
-

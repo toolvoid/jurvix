@@ -70,7 +70,7 @@ Anthropic [says it excludes commercial inputs and outputs from model training by
 
 ![Three questions for Claude users: when the app changes models, what training limits apply to both 5.6 models, and how long a workspace keeps data.](/images/declaude-boycott-claude-research-limits-three-changes.svg)
 
-## What does this mean for teams in India?
+## Preserving the conditions of a research project
 
 The published announcement describes restrictions by research task and model. It identifies no India-specific pretraining rule.
 
@@ -78,3 +78,4 @@ India’s [December 22 government review](https://www.pib.gov.in/PressReleasePag
 
 Before renewing a subscription, a research group can test a representative task using non-sensitive material and record which model answered. A team handling client data can ask its administrator to confirm the retention terms for the workspace it will actually use. Those checks give both teams a concrete basis for deciding whether to stay.
 
+Take two colleagues working on the same paper. One needs help cleaning up a chart. The other wants feedback on a new training method. Record those tasks separately when comparing model access. A successful chart edit says little about whether the group can still complete the research step at the centre of the dispute.

@@ -43,11 +43,11 @@ The study also found that fake references using real researchers' names tended t
 
 A DOI, or digital object identifier, can make a paper easier to locate. It does not prove that a paper supports every statement somebody attributes to it.
 
-## What the study cannot tell you
+## Two errors a citation count can miss
 
 It does not measure the false-reference rate of every current AI model or prove that each unmatched reference came from a chatbot. It also does not attempt to count genuine papers that are cited for the wrong claim. Those are separate problems.
 
-The safest approach is to treat citations produced by AI as leads to verify, not as references ready to paste into your report.
+Consider a paper that cites a real journal and a plausible title. The identifier opens an article in that journal, but the title describes an entirely different experiment. Record that mismatch separately from a reference that exists and says the opposite of what the writer claims. A search for invented papers can miss the second kind of error.
 
 ## Sources
 

@@ -53,9 +53,11 @@ The project reported **83.3%** passing in its Core group, which covers basics su
 
 Those percentages count checks, not websites. One missing feature could break the course selector you need even if thousands of unrelated checks pass. The run focused on classic page structure and JavaScript. It offers little guidance on how a complex layout will look in a PDF. It also predates the December release and comes from the project team.
 
-## Is this the browser Cloudflare released?
+## Where Cloudflare’s work branched off
 
 [Cloudflare credits Obscura](https://blog.cloudflare.com/kitesurf/) as an early inspiration for Kitesurf. Its team tried moving Obscura to Cloudflare Workers and got an early prototype working. Cloudflare [open-sourced Kitesurf on November 13, 2026](https://blog.cloudflare.com/kitesurf-open-source/). They are separate projects. If you’re choosing between them, try the same permitted task in each and compare the result with the page you can see.
+
+Record the selected course alongside the deadline. If the page still shows the first course, inspect the selection step. If it shows the second course with the correct date, trace how the assistant transferred that value into its answer.
 
 ## Sources
 

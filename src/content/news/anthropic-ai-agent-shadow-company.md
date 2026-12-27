@@ -48,23 +48,11 @@ Anthropic's [December 21 research](https://www.anthropic.com/research/ai-changin
 
 These are Anthropic's own estimates. The company calls the work-trace analysis approximate, and it has not been checked against human raters.
 
-## Why should Indian developers and students care?
+## Which agents can staff actually supervise?
 
-This is one AI company with its own models and very large computing budget. Your college project or office will not look like this tomorrow.
+The independent evaluator METR published assessments on December 22 that found serious gaps in Anthropic's oversight. We covered that separately in our [METR audit explainer](https://jurvix.com/news/anthropic-ai-agent-audit-metr/).
 
-The useful lesson is about skills. When agents do more of the building, someone has to say clearly what is needed, check the result and decide whether to use it. Try it on a small task: write down what "correct" means before you ask an agent, then test the output against that list.
-
-Nothing here tells us how many programming jobs will be gained or lost.
-
-## What about safety?
-
-Managing this many agents is hard. The independent evaluator METR published assessments on December 22 that found serious gaps in Anthropic's oversight. We covered that separately in our [METR audit explainer](https://jurvix.com/news/anthropic-ai-agent-audit-metr/).
-
-## Quick recap
-
-- "10x shadow company" is Marks's informal comparison, not a staff count.
-- About 43,000 agents and 5,300 employees are October figures from one platform and the company.
-- In research, AI does much of the building, while people still hold most decisions about direction and release.
+The October figures give about **8.1 concurrent agents per employee** (43,000 divided by 5,300). With that same workforce, a ten-to-one ratio would require 53,000 concurrent agents. The difference helps explain why it matters which platform and time period the speaker meant.
 
 ## Sources
 

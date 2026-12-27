@@ -24,7 +24,7 @@ Think of a library. You may open five books to answer one question and a differe
 
 *Diagram by Jurvix. Official Ling model card and hardware guide.*
 
-## Can it run on a laptop?
+## What the hardware guide calls for
 
 The project describes configurations with four NVIDIA GB300 GPUs or eight B200 or H200 GPUs. These are data centre processors. The [download listing](https://huggingface.co/inclusionAI/Ling-3.3-flash/tree/main) shows how the team divided the model across files. Planning a laptop setup around the active count alone would leave out most of that storage.
 
@@ -37,6 +37,8 @@ The context window is the amount of material the model can consider in one reque
 For a useful check, put a correction at the end of a long report and ask which date supersedes the original. Request the page that supports the answer. Repeat with the correction near the beginning.
 
 [Artificial Analysis](https://artificialanalysis.ai/models/ling-3-3-flash) lists an Intelligence Index score of 41 for Ling. That broad score and your document check answer different questions. The latter tells you whether you can trust a specific step in your workflow.
+
+Twenty reports of 50,000 tokens each use exactly a million tokens. Add instructions or a previous exchange and the request grows beyond that figure.
 
 ## Sources
 

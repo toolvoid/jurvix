@@ -36,9 +36,11 @@ File size covers the download. Your device also needs memory for the browser, th
 
 Try a short paragraph with two names and ask the model to match each person to a date. Compare the result with the paragraph. Try the same prompt with the thinking option on and off and compare how long the answer takes.
 
-## Can a business include it in a product?
+## A separate licensing check for commercial use
 
 Read the LFM Open License terms linked from the [model repository](https://huggingface.co/Mincofficial/Minico-M1.1-GGUF/tree/main). Commercial eligibility depends in part on organisational revenue. Anyone planning to bundle a file should check the terms for their organisation and the specific version they use.
+
+The 379 MB Q8_0 file takes 150 MB more than the 229 MB Q4_K_M file. Keeping both for comparison requires 608 MB of storage before you count the program itself. On a phone, check the free space again after the first download.
 
 ## Sources
 

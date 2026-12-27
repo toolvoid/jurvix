@@ -14,7 +14,7 @@ Alibaba Cloud added HappyShrimp 2.0 to its [Beijing region model list](https://h
 
 Which option you choose affects what you need to upload. For a student film with original music, it’s worth deciding how much of the existing work you want to keep.
 
-## When should you use a reference clip?
+## Choosing between a prompt and a recording
 
 If you’re starting from scratch, describe the scene in words. For example, you could ask for a quiet instrumental opening with room for dialogue and a brighter section after the speaker leaves.
 
@@ -37,6 +37,8 @@ The guide lists stereo output at 44.1 kHz, meaning each of the two audio channel
 Alibaba lists China’s Beijing region for this service. The guide requires access and an API key there. A key lets software identify your account when it sends a request. This listing alone doesn’t establish that an Indian account can activate the service or use a nearby server.
 
 Before you send a recording, check that you control both the composition and the recording and have permission from everyone involved. An original instrumental piece avoids the extra question of who can authorise use of a singer’s voice.
+
+For a 30-second film cue, keep two copies of the timeline. Mark the exact second the dialogue begins. Compare the original and edited versions at the same playback volume and listen for changes outside the requested section. That catches a track that sounds fine on its own but covers the first word of a scene.
 
 ## Sources
 

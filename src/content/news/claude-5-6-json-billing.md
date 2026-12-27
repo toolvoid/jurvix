@@ -44,7 +44,7 @@ This does not mean every Claude 5.6 reply is invalid. Anthropic describes these 
 
 ## Will you be billed if the output fails?
 
-Yes. Anthropic documents that a failed response is billed. That is the important distinction between a response your software can use and one the service charges for.
+Anthropic documents that a failed response is billed. That is the important distinction between a response your software can use and one the service charges for.
 
 If your software needs one response and then retries, it can pay for both requests. The amount depends on the input and generated tokens. Tokens are small pieces of data a model processes. Do not estimate charges using only the visible text.
 
@@ -60,17 +60,11 @@ Standard API rates for Sonnet 5.6 are $2 input and $10 output per million tokens
 
 Do not run tool calls from a failed response. Strict tool use is another way an app requests a precisely formatted action. See [Anthropic's strict tool use guide](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use).
 
-## Who is affected?
+## The missing currency in a receipt
 
 This is most relevant if you connect Claude to your software through the API. Ordinary users chatting for homework or writing do not have to change how they use the app because of this developer-facing schema change.
 
-If you built a college project with a receipt parser, study planner or form-filling feature, check the failure path on harmless, representative test inputs before switching models. The point is to test your application's reliability, not to force Claude to fail.
-
-## Quick recap
-
-- Claude 5.6 still supports structured outputs, but the API no longer promises every output will match the requested schema.
-- A failed schema response can cost money even if it cannot be used.
-- Check the stop reason, validate the data and control retries.
+Suppose a receipt reader gets a valid response containing a total but no currency. A program that fills in its usual currency could silently enter the wrong amount. Keep the original receipt and send the incomplete record for checking before posting a charge. An automatic retry adds another billable request and may return the same gap.
 
 ## Sources
 
@@ -79,4 +73,3 @@ If you built a college project with a receipt parser, study planner or form-fill
 - [Claude Platform: Strict tool use](https://platform.claude.com/docs/en/agents-and-tools/tool-use/strict-tool-use)
 - [Claude Platform: Release notes](https://platform.claude.com/docs/en/release-notes/overview)
 - [Jurvix: Claude 5.6 research limits](/news/claude-5-6-what-is-blocked/)
-

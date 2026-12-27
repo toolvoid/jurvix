@@ -14,7 +14,7 @@ Anthropic has filed patent applications associated with eight of the 270 biologi
 
 On December 17, Anthropic introduced [Claude Conjectures](https://www.anthropic.com/conjectures), a [catalogue](https://conjectures.claude.com/) of promising biological questions suggested with help from its AI agents. The company wants researchers to investigate the ideas and has offered up to $100 million in funding across the programme.
 
-A **conjecture** is a claim with some supporting evidence that still needs to be tested. Think of it as a promising lead, not a final answer.
+A **conjecture** is an idea with some supporting evidence that still needs to be tested. Think of it as a promising lead, not a final answer.
 
 The company said that it had early experimental evidence supporting four of its conjectures. That does not establish that all the others are correct, or that the four were the same ideas connected with the patent filings.
 
@@ -35,7 +35,7 @@ On December 21, [Nature reported](https://www.nature.com/articles/d41586-026-041
 
 An application is a request, not an approval. Jurvix has not verified the particular application numbers, their individual legal status, or whether the claims will eventually be granted.
 
-## What do labs get if they participate?
+## How far does the grant stretch?
 
 The [programme terms](https://conjectures.claude.com/grant-terms) describe grants for selected projects: $120,000 in cash, including up to $20,000 in indirect costs, and $100,000 in Claude usage credits.
 
@@ -45,17 +45,13 @@ Anthropic has said external researchers will keep ownership of the work they pro
 
 Anyone considering a project should review the actual agreement with their institution before accepting. Do not assume either that every idea is fully unencumbered or that the company owns all subsequent results.
 
-## What does it mean for AI-assisted research?
+## A rights check before the first experiment
 
-The interesting development is that AI systems can surface many possible questions at once. That can help researchers decide what is worth studying. It also makes careful checking, credit, publication, and intellectual property more important.
+Suppose a university team wants to test one listed idea with a technique it has already developed. Its grants office has two budgets to check. If the university charges the full $20,000 allowed for indirect costs, $100,000 of the cash award remains for direct costs. The separate Claude credits cannot pay a technician or buy laboratory supplies.
 
-For an AI or biology student, it is a reminder that identifying a pattern is not the same as demonstrating a fact. A promising idea still needs independent research, evidence and reproducibility.
+The technology transfer office has a different question. Which part of the proposed experiment did the lab already own, and which part might overlap with a pending claim? Give the office the catalogue entry, a dated description of the lab’s existing method and the grant terms. Ask for a decision on publication and licensing before agreeing to a commercial partner’s exclusive rights request.
 
-## Quick recap
-
-- Eight of the 270 catalogue entries examined were connected to patent-application disclosures, according to Nature.
-- The applications are not evidence of granted rights or successful experiments.
-- The programme offers cash and AI credits for selected research, subject to its written terms.
+The share in Nature’s review is about **3%** (8 divided by 270). That percentage measures ideas in the review, not the likelihood of approval. The lab still has to compare its chosen technique with the scope of any relevant application.
 
 ## Sources
 
@@ -63,4 +59,3 @@ For an AI or biology student, it is a reminder that identifying a pattern is not
 - [Nature: concerns about the programme, December 21](https://www.nature.com/articles/d41586-026-04177-7)
 - [Claude Conjectures: programme grant terms](https://conjectures.claude.com/grant-terms)
 - [Nature: initial coverage of the research and grants](https://www.nature.com/articles/d41586-026-04156-y)
-

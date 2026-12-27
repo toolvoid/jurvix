@@ -44,11 +44,13 @@ A cabinet approval and an earlier memorandum of understanding do not mean that c
 
 ## Can students enrol right now?
 
-The 50 lakh figure is a target, not the number who have already completed training. Jurvix has not located the full policy text or implementation notices specifying individual course dates, fees or enrolment routes. Although the cabinet briefing is publicly listed, its transcript was not available for this review; policy details above are attributed to the named news reports.
+The state set a target of 50 lakh people. An enrolment notice would need to identify a course, the provider and who qualifies. Jurvix has not located the full policy text or implementation notices specifying individual course dates, fees or enrolment routes. Although the cabinet briefing is publicly listed, its transcript was not available for this review; policy details above are attributed to the named news reports.
 
-If you are a student in Andhra Pradesh, look for official notices from your school, college or technical institute about the first courses and eligibility. Do not assume there is a compulsory new exam or free course before instructions are issued.
+Look for official notices from your school, college or technical institute about the first courses and eligibility. Do not assume there is a compulsory new exam or free course before instructions are issued.
 
 This state education and infrastructure story is separate from [India's consultation on AI regulation](/news/india-ai-regulation-consultation/).
+
+Suppose one student attends three workshops. The college can report three attendances but only one person trained. A progress report on the 50 lakh target needs to say which unit it uses. A separate count of people who completed an assessment would tell families how many learners finished the course.
 
 ## Sources
 

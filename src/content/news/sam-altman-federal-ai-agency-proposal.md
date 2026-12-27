@@ -44,21 +44,22 @@ But it would take a law, implementing rules and specific decisions to determine 
 
 The proposal could also start a discussion about how smaller AI companies would be treated, who pays for safety assessments, and how a regulator can remain independent from the firms it oversees.
 
-## What happens next?
+## What can a regulator already do?
+
+Take a hypothetical AI service that advertises a reliability guarantee to consumers. Under [Section 5 of the Federal Trade Commission Act](https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act), the FTC can act against unfair or deceptive practices within its jurisdiction. One question is whether the company’s evidence supports what it tells customers.
+
+OpenAI’s proposed checkpoint asks a different question. Before a lab advances beyond a specified capability, what would it need to show an outside authority about its ability to control the system? A developer could face that question before anyone sees an advertisement.
+
+A company could therefore have two different files to prepare. One documents the claims made to customers and the tests behind them. The other would explain the model’s capabilities and the evidence for allowing further development. Congress would have to specify who could demand that second file and what powers they would have.
+
+## What would give the agency legal powers?
 
 The US Congress and government would have to decide whether to establish such an agency and define its powers. There is no established launch date or final set of capability limits in OpenAI's proposal.
 
 Watch for a bill, its official text, and any eventual agency rules. A company's public statement is not equivalent to any of those steps.
-
-## Quick recap
-
-- Altman renewed a proposal for greater federal oversight on December 23.
-- The proposed regulator focuses on the most capable and potentially high-risk AI systems.
-- There is no new agency in operation or immediate change to ordinary ChatGPT use announced by this proposal.
 
 ## Sources
 
 - [OpenAI Global Affairs: original proposal, December 15](https://openaiglobalaffairs.substack.com/p/advancing-at-the-pace-of-human-control)
 - [TechCrunch: December 23 report on Altman’s renewed call](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
 - [Associated Press: report on the policy proposal](https://apnews.com/article/3d10f19c663c16ac63dac554bcf4830f)
-

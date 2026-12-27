@@ -39,7 +39,15 @@ Moonshot announced the following planned prices for a million tokens. Vercel's g
 
 Input is what you send to an AI service. Output is what it generates. Caching means a service can reuse parts of information it has processed before, which can reduce the cost in eligible requests.
 
-For example, 100,000 uncached input tokens and 10,000 output tokens at those announced rates would cost about $0.042 before other charges. That is a simple illustrative calculation, not the current price of a real application or a bill in Indian rupees. A real workload also needs to account for reasoning tokens, longer responses, cache writes and the provider's billing rules.
+At the same rates, adding 1,000 billable output tokens to every response adds $0.012 across ten requests. A team can see that change in its usage records even if the handbook stays the same.
+
+## How much could nine cache hits save?
+
+Take a hypothetical app that processes the same 100,000-token handbook ten times and generates 10,000 output tokens on each run. At the announced Gateway rates, each uncached run costs $0.030 for input plus $0.012 for output. Ten runs come to **$0.42**.
+
+If the first input is uncached and the next nine qualify in full for the cached rate, each repeat costs $0.0006 for input and $0.012 for output. The total falls to **$0.1554**. The $0.2646 difference comes entirely from input reuse.
+
+That second number assumes a best case. A changed handbook or a new question can leave some tokens outside the cache. Check how many tokens the gateway actually counted as cached. Once the input is cheap, the length of the reply makes up most of the bill.
 
 ## Is Flash better than Kimi K3.1 Pro?
 
@@ -52,27 +60,11 @@ Independent testing by [Artificial Analysis](https://artificialanalysis.ai/model
 ![A demanding problem goes to Pro while repeatable tasks go to Flash and the results are checked](/images/kimi-k3-2-flash-workload-choice.svg)
 *Diagram: Jurvix illustration of a possible AI workflow.*
 
-## Why does the reasoning setting matter?
+## What extra reasoning does to the bill
 
 The official post warns that Flash can use too many words, spend too long thinking on maximum effort, and sometimes explore files outside the intended task. Moonshot recommends Low or High reasoning effort for ordinary work, reserving the maximum setting for difficult tasks.
 
-If you use a coding agent, be clear about the files and directories it should access. Restrict access and review changes before applying them. A cheaper language model is not a substitute for permissions or testing.
-
-## What could Flash mean for Indian students and developers?
-
-Students can check whether Flash works well for summarising their notes, identifying topics in documents or practising ordinary coding problems. They should still verify key facts and test code themselves.
-
-For small application developers, the gateway's lower token prices could make high-volume tasks more economical. One useful idea is to divide jobs: use an efficient model for routine work, then use a stronger model or human review where accuracy matters most.
-
-Do not assume the announced price alone describes your total cost. A model that produces long answers and uses more thinking can cost more per completed task than it first appears.
-
-## Common questions
-
-**Is Kimi K3.2 Flash a free API?** No. Vercel lists usage-based prices, and Moonshot's own direct API rollout is still pending.
-
-**Can I download the weights today?** Moonshot has promised to open the weights in the coming weeks. A firm release date was not stated.
-
-**Should I replace my stronger model?** Test both on your real work. Flash is designed for everyday speed and price, with limitations on more demanding tasks.
+Moonshot has promised downloadable weights in the coming weeks without specifying a firm date. The Gateway prices above apply to hosted use.
 
 ## Sources
 

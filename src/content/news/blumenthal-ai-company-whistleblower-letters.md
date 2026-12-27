@@ -31,11 +31,11 @@ Blumenthal asks the companies to comply with existing state and federal protecti
 
 The letters say the panel accepts anonymous submissions and treats information confidentially. Those terms describe different choices. A person may leave their name off a report. Someone else might identify themselves to investigators and ask them to keep that identity private.
 
-## Why does this matter for AI oversight?
+## Who could explain a failed test?
 
 Consider a hypothetical safety review. A researcher sees a model fail a test. A separate employee knows which version the company tested and can explain how to read the results. Investigators could need both accounts to work out what happened.
 
-The letters explain why the senator wants people to be able to cooperate. Establishing whether a company punished an employee in any particular case would require evidence about that case. The December correspondence records the senator’s position and cites earlier disputes. It doesn’t decide those disputes or enact a new whistleblower law.
+A useful distinction when reading the correspondence is who made each statement. An employee can describe an incident, a senator can ask a company to preserve the right to report it, and a court can later decide a dispute. Only the second step follows directly from these letters.
 
 ## Sources
 

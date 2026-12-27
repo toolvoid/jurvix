@@ -41,15 +41,17 @@ If you were building a visual product finder, you could keep links to the origin
 
 DeepSeek's [official pricing page](https://api-docs.deepseek.com/quick_start/pricing/) lists **$0.75 per 1,000 successful requests** for direct text and image searches. A direct request is charged when it succeeds and returns at least one result. Failed requests and empty results are not charged.
 
-For example, 10,000 successful direct searches would cost $7.50 at that rate. Retrieving more results within the allowed limit does not change the price per request.
+Retrieving more results within the allowed limit does not change the price per request.
 
 When a model itself uses DeepSeek's server-side search tools, the search has no separate charge, but the model's token usage is still billed. A token is a small piece of information that a language model processes.
 
-## What changes for developers?
+## What happens when the catalogue needs a second pass?
 
 You can build visual search into a research tool, catalogue or educational app instead of sending users away to a separate service. Use images you have permission to share and check the provider's terms before sending personal photographs or retaining results.
 
 DeepSeek does not provide a public result-quality comparison in this announcement. Jurvix has not tested the service, so it is too early to say how it performs against other image search providers.
+
+A catalogue that makes one successful search for each of 2,000 products would pay $1.50 at the direct rate. If each product needs a second successful query from another angle, the search bill doubles to $3.00. Returning two pictures from a single query is a different operation from submitting that query twice.
 
 ## Sources
 

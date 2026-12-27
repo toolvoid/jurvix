@@ -30,6 +30,21 @@ The balance of $85 million is due at a second closing on or before January 31, 2
 
 *Diagram by Jurvix, based on the December 24 filing. Outstanding funds are not depicted as received.*
 
+## What the first $65 million changes
+
+The first payment accounts for **43.3%** of the announced round ($65 million divided by $150 million). That leaves 56.7% outstanding. The September announcement and the December receipt describe the same round. Adding them together would count the first payment twice.
+
+The [December 2 investor presentation, slide 32](https://nsearchives.nseindia.com/corporate/PFOCUS_02122026205257_PFLInvestorPresentationsigned.pdf#page=33) sets out the expected position once the transaction is complete.
+
+| What the investor wants to know | What Prime Focus projects at completion |
+| --- | --- |
+| Who holds the largest economic stake? | Double Negative Holdings, a UK subsidiary held through the group, with 65.67% of Brahma AI’s economic interest |
+| How much of the vote does Prime Focus retain? | Prime Focus Limited expects a voting interest of 24.99% |
+
+Economic interest describes participation in financial gains. Voting interest measures influence over decisions put to a vote. The percentages belong to different measures and entities. Subtracting them won’t tell you how much Multiples bought.
+
+The December 24 filing confirms the first payment. A reader tracking the deal still needs a closing notice for the remaining $85 million before treating the projected ownership arrangement as complete.
+
 ## What does Brahma AI actually build?
 
 Brahma AI's [enterprise platform](https://www.brahma.io/) brings content management and media creation into one system. Think of a studio handling hundreds of video clips, audio tracks and versions of a film. Staff need to find the right material, produce updated versions and keep the output organised.
@@ -40,19 +55,11 @@ Voice localisation means adapting recorded speech for audiences who speak differ
 
 The company says it was built from technology developed across DNEG, Metaphysic and Prime Focus Technologies.
 
-## What does this mean for creators and developers?
+## What a production studio can take from the filing
 
 The financing is notable because it supports tools for an entire media workflow, not just a standalone system that produces a video from a prompt. An enterprise buyer may care just as much about permissions, consistent brand material and tracing where content came from as the quality of a single generated clip.
 
-For an independent creator, this news does not establish a new consumer subscription price, free download or open-weight model. The documents mainly describe an investment and growth plans.
-
-## Quick recap
-
-- The $150 million round was announced in September.
-- The first $65 million closing happened on December 23 and was disclosed the following day.
-- The outstanding $85 million is due by January 31, 2027; its receipt has not been confirmed in this filing.
-
-For a different example of creative AI, read about [OpenAI's sound generation for ChatGPT and Codex](/news/openai-sound-chatgpt-codex/).
+A filmmaker looking for a public price list still needs a separate product announcement. The investor documents describe where the company plans to spend money. They give no rate for generating a finished minute of video.
 
 ## Sources
 

@@ -30,7 +30,7 @@ In the [team’s evaluation](https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/),
 
 The team also reports 67.02 for Qwen3.5 9B. Only 0.12 points separate the new 8B entry from Qwen on that table. It would be hard to choose between them for a particular job on that difference alone.
 
-## How could a Japanese-language team compare them?
+## A notice with two deadlines
 
 Try giving each model a short notice with two deadlines. One might apply to current students and one to new applicants. Ask it to produce a table in English while preserving the Japanese wording that identifies each group.
 
@@ -39,6 +39,8 @@ A reviewer who reads Japanese can then check whether the dates stayed with the c
 ## Where are the files?
 
 The institute provides [downloadable weights](https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking/tree/main) under Apache 2.0. Before downloading, check the exact file format supported by your software and allow memory for the input as well as the model.
+
+For the two-deadline example, score four fields separately. Check both dates and both groups. A fluent answer that swaps the two groups can preserve every numeral while giving both applicants the wrong instructions.
 
 ## Sources
 

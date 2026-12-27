@@ -33,7 +33,7 @@ Most of the model's main weights are stored as one of just three values. This is
 
 ![Diagram comparing a 55.74 GB 16-bit version with the 6.98 GB packed release](/images/loyal-puli-1-5-ternary-model-storage.svg)
 
-Loyal lists 55.74 GB for a 16-bit version and 6.98 GB for the packed one, about eight times smaller. That is a saving in storage. It does not mean eight times faster or eight times less electricity.
+Loyal lists 55.74 GB for a 16-bit version and 6.98 GB for the packed one, about one-eighth of the original size.
 
 **6.98 GB is also not the RAM you need.** A running model needs extra working memory. Loyal reports peaks of about 9.6 GB on an Apple M5 Max and about 7.4 GB of GPU memory on an Nvidia H200, in short tests. These do not guarantee that an 8 GB laptop or graphics card will work.
 
@@ -52,7 +52,7 @@ A **tool call** is when a model asks an app to do something, such as search or l
 
 Loyal reports that the first Puli scored 64/100 on the multiple-call test, so 91 is a big jump. But the full model scored higher on all seven tests Loyal compared. Loyal's figure of about 90% is an average of how much of the full model's score Puli kept. It does not mean "90% as smart".
 
-## Which file do you download?
+## Matching the download to the runtime
 
 The formats are not interchangeable:
 
@@ -91,11 +91,7 @@ You do not have to repeat the credit in exported text just because the model wro
 
 Because of these limits, "open weights with a restricted license" is a safer description than "open source". This is our plain-language reading, not legal advice.
 
-## Quick recap
-
-- A text-only, 30B-class model (27.85B) in a 6.98 GB download. Disk size is not RAM.
-- Loyal reports strong tool-calling results, but the full Meta model still scores higher.
-- The license excludes Anthropic, bans automated links with Claude, and requires credit.
+The download shrinks by **48.76 GB** when you move from 55.74 GB to 6.98 GB. That saves roughly 87.5% of the original file size. To measure the trade-off, compare answers to the same prompts with the same software settings. A storage saving alone gives you no accuracy figure.
 
 ## Sources
 

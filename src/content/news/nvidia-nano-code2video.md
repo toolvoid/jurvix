@@ -36,13 +36,15 @@ A token is a small piece of text or code processed by a model. The team estimate
 
 The researchers' published production notes explain that runs can involve manual corrections and external assets. This example is therefore not evidence that an unattended agent can make an entire professional film on a basic home computer.
 
-## Can students and creators use it?
+## Which parts of the production can you reuse?
 
 You can study the code and use the separate Nano Code2Video skill in a coding assistant. The [quick-start guide](https://github.com/NVlabs/nanolize/blob/main/nano-code2video/harness/docs/QUICKSTART.md) describes the full research harness, which needs suitable compute and configuration. Its smallest full example uses four CUDA GPUs and paid model sessions; it offers a separate CPU test of the pipeline without paid model calls.
 
 For an animation creator, the most practical starting point is a short scene with a single camera move and a few objects. Editable scene code could make revisions easier than regenerating a full clip. Whether it saves time or money depends on the animation, hardware and model used.
 
 The repository is Apache 2.0 licensed, but third-party assets and any model services have their own terms. Jurvix has not run the harness or reproduced its cost estimates.
+
+Divide the reported $4,518.60 by the 40 seconds of finished footage and you get about **$112.97 per finished second**. That ratio describes one production. It includes the team’s chosen process, so multiplying it by the length of your own film would give a misleading quote.
 
 ## Sources
 

@@ -42,7 +42,7 @@ The draft considers limited and revocable permissions, records of activity, acco
 
 *Illustration: Original Jurvix concept diagram of proposed safeguards, not requirements already in force.*
 
-## What this could mean for Indian students and startups
+## Who can reverse an automated decision?
 
 A small business making an AI assistant would need to understand which future obligations apply to its role. The company using an AI model is not always the same company that trained it.
 
@@ -50,17 +50,13 @@ Consider a college using AI to sort internship applications. What if the softwar
 
 For developers, that makes a useful starting point today: record what models and tools your application uses, explain important limitations, make critical actions reviewable and test the system on real-world use cases. These are good design practices, not a claim about a new legal obligation.
 
-## Can you send your own feedback?
+## Sending feedback before January 31
 
 Yes. The [MyGov portal](https://innovateindia.mygov.in/ai-consultation/) and the consultation PDF linked from it list **January 31, 2027** as the closing date. A separate [copy on MeitY's website](https://www.meity.gov.in/static/uploads/2026/12/39be1989d4b9e7bbf5232c02ea4886ee.pdf) lists January 15, 2027 instead. Check the current official submission page and, if you plan to contribute, submit early rather than rely on the later date.
 
 The portal says responses can identify the relevant question or section and be sent through MyGov or to the official consultation mailbox. Students, developers, researchers, businesses and ordinary members of the public are invited to share evidence and suggestions.
 
-## Quick recap
-
-- India opened a consultation on December 24. It is not a new law.
-- Ideas on the table include safety testing, human review and clearer control over AI agents.
-- The official MyGov materials list January 31 as the deadline, but a separate government PDF gives January 15. Confirm the current deadline and submit early.
+A useful submission can fit in a paragraph. Identify the section you want changed, describe a decision an assistant might make and name the person who should be able to reverse it. For example, a customer might approve an initial purchase while wanting a separate choice about future renewals. That gives officials a specific boundary to consider.
 
 ## Sources
 

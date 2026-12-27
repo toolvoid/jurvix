@@ -95,14 +95,12 @@ Anthropic says it has delayed its own next big training run by at least six week
 
 Both can be worried about something real. The open question is who gets to decide, and Anthropic itself says laws should cover every top AI company.
 
-## What does this mean for Indian students and builders?
+## Where an app request crosses into training
 
-- You can try Sonnet 5.6 on the free plan.
-- A college project that uses a ready model in an app should not be affected.
-- A project on training a language model from zero may be switched to an older model on Opus 5.6. Plan your tools before your deadline.
-- Do not depend on only one AI tool. Keep a second option ready, such as an open model you can run yourself.
+- **Using an existing model.** Passing a question to a model and displaying the reply involves no training step. The restriction on training a new base model addresses a different activity.
+- **Training a base model.** If the block appears while you are designing the training process, identify which stage of the work the policy covers before making plans around an older model.
 
-## Does it affect you?
+## What to record when a request fails
 
 | What you are doing | What to expect |
 |---|---|
@@ -114,18 +112,15 @@ Both can be worried about something real. The open question is who gets to decid
 
 "Not the target" is not a promise. Filters make mistakes.
 
-## Common questions
+## Plan access and the business workflow test
 
-**Is Claude 5.6 free?**
-Sonnet 5.6 is available on the free plan. Opus 5.6 needs a paid plan.
+Sonnet 5.6 is available on the free plan. Opus 5.6 requires a paid plan. In Anthropic’s business workflow comparison, Gemini 4 Neon scored 71% against 63% for Opus. That result covers one task set.
 
-**Is Opus 5.6 the best model at everything?**
-No. In Anthropic's own table, Google's Gemini 4 Neon scores higher on a business workflow test: 71% against 63%. Test scores also do not tell you how a model will do on your work.
+## How to report a mistaken refusal
 
-**What can you do if you are blocked by mistake?**
-Report it. Security and life science teams can also apply to Anthropic's verification programmes.
+If the assistant declines a request, record which model handled it and the reason shown on screen. If it answers but gets a calculation wrong, keep the input and expected result for comparison. Mixing those two outcomes into a single failure count makes it harder to tell whether a policy change affected the work.
 
-Have these filters ever stopped your normal work? Tell us what you were doing.
+Anthropic offers verification programmes for security and life science teams. A team reporting a mistaken block can describe its legitimate goal without including private research material.
 
 ## Sources
 

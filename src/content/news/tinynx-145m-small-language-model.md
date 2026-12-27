@@ -38,13 +38,15 @@ The developer reports a mean score of 48.48 across five tests, including HellaSw
 
 The [release post](https://huggingface.co/posts/Enderchef/730316182330183) compares TinyNX with several other compact models, but those comparisons are developer-reported. Jurvix has not independently benchmarked the model.
 
-## Can you use TinyNX as a local chatbot?
+## Local use and code permissions
 
 TinyNX is a **base model**, trained to predict the next piece of text. It is not an instruction-tuned chatbot trained to follow requests reliably. It may make up facts, repeat text and lose track of its context.
 
 The developer suggests starting with autocomplete or adapting the model to a narrow task with additional examples. Its relatively small weight file is attractive for experimentation, but there is no verified guarantee that it will run well on every older PC.
 
 The model requires custom architecture code in its standard loading example. You should review that code before executing it on your own machine, and test unknown models in an isolated environment. A Safetensors file does not make accompanying Python code automatically safe.
+
+A score averaged across five tests can hide a weak area. Two hypothetical models could both average 50. One scores 50 on every test. Another scores 90 on one, 10 on another and 50 on the other three. For a reading app, check the individual reading results before using the average to choose between them.
 
 ## Sources
 

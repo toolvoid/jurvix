@@ -52,25 +52,23 @@ These are Agents API templates, not a free button that automatically appears for
 
 The templates are adjustable. Replacing instructions or tools can change the review's behaviour. Store credentials securely, use the smallest read permissions needed and avoid sending private source code to a service without permission.
 
-## An example for a college coding project
+## A read-only review with a known answer
 
-Suppose you and a friend are building a student timetable app. Your friend's new change adds a search box. When the tests fail, the CI agent could help locate the first relevant error and whether a similar failure happened before.
+Consider a fictional shop repository. Its shipping policy gives free delivery on orders of ₹500 or more. A proposed edit changes the condition from `total >= 500` to `total > 500`. Existing tests check ₹499 and ₹501. Both still pass.
 
-The code review agent could examine the proposed change and identify a possible bug. If you changed the account or privacy part of the app, the security review agent could help identify a regression worth checking.
+| Order | Before the edit | After the edit |
+| --- | --- | --- |
+| ₹499 | Delivery fee | Delivery fee |
+| ₹500 | Free | Delivery fee |
+| ₹501 | Free | Free |
 
-These are examples of how the tools may be used, not actual tests conducted by Jurvix. The important step is still yours: verify the finding, rerun your tests and decide whether the change is ready.
+Give the reviewer the change and the written policy. Ask for the smallest input that changes the result, a reference to the affected line and a proposed regression test. A useful answer identifies ₹500 and explains why the two existing checks missed it.
 
-## Are these agents free?
+The table follows from a local Node.js check of the two comparisons at ₹499, ₹500 and ₹501. Jurvix used a fictional policy and ran the comparisons directly. The OpenAI agent itself was not run.
 
-Do not assume API use is free just because the configurations are prebuilt. API charges depend on the selected model and tools used. A large review that requires reading many files may generate more usage than a small change. Review [OpenAI's API pricing](https://developers.openai.com/api/docs/pricing) and set a budget before connecting an automated workflow.
+## How OpenAI bills a review
 
-If you are learning GitHub, begin with normal unit tests and a human code review. An agent is another tool to help you reason about a problem. It is not a replacement for understanding what your program does.
-
-## Quick recap
-
-- OpenAI documents three prebuilt review agents for the Agents API beta.
-- They have different jobs: code review, diagnosing failed test runs and defensive security review.
-- The documented default templates read and report. The developer remains responsible for checking findings, managing permissions and approving code changes.
+Prebuilt agents still consume model tokens when they review code. API charges depend on the selected model and tools used. A large review that requires reading many files may generate more usage than a small change. Review [OpenAI's API pricing](https://developers.openai.com/api/docs/pricing) and set a budget before connecting an automated workflow.
 
 ## Sources
 
@@ -79,4 +77,3 @@ If you are learning GitHub, begin with normal unit tests and a human code review
 - [OpenAI: CI diagnosis agent](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/ci-diagnosis)
 - [OpenAI: Security review agent](https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/security-review)
 - [OpenAI: API pricing](https://developers.openai.com/api/docs/pricing)
-

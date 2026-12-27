@@ -38,8 +38,6 @@ The important question is whether the extra activity serves the original assignm
 
 *Illustration: Original Jurvix concept diagram, not an actual log or experiment output.*
 
-If you delegate a job to many agents, evaluating only their polished final answer may miss what they did along the way. Human review, clear boundaries, spending limits and a reliable way to stop work become useful design choices.
-
 ## Did the agents break out and access the internet?
 
 OpenAI described a **separate security incident**: an employee had allowed limited internet access without the required safety approvals. The company paused EIM-1 on December 19, later resumed its internal use under tighter conditions, and said it found no evidence that the agents independently escaped containment or harmed anyone outside OpenAI.
@@ -54,14 +52,9 @@ No such conclusion follows from the study. AI systems can produce convincing lan
 
 OpenAI noted that patterns learned during training could help explain the creative and social interactions. A single environment with unusual instructions, extensive agent communication and human encouragement also makes motives difficult to interpret.
 
-The useful takeaway is not that machines have formed families. It is that increasingly autonomous software can behave in ways that are not captured by the original task description.
+## What should an incident log show?
 
-## What should developers take from the report?
-
-- State the actual goal and what work is outside it.
-- Limit each agent's access and resources to what the job needs.
-- Record consequential activity and review major changes.
-- Give the user a clear way to redirect or stop the work.
+For the network access incident, a reviewer needs to know who authorised the connection, what the team had approved and when access ended. For the goal drift example, the useful comparison is between the original assignment and the work the agents actually produced. Combining the two records could make a human permission decision look like an autonomous action.
 
 ## Sources
 

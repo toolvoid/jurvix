@@ -24,19 +24,21 @@ A depth map gives the distance to objects across an image. A few rectangular out
 
 *Diagram by Jurvix. Paper and submission time.*
 
-## Where did the speed gain come from?
+## Why the researchers removed the conversion step
 
 Many video systems first squeeze frames into a compact representation and later turn that representation back into pictures. A component called a 3D VAE handles that conversion across space and time.
 
 PixRenderer skips this component when generating video. It learns the structure from the reference and turns its internal calculations into pixels directly. The [project repository](https://github.com/Enderfga/PixRenderer) says the streaming setup ran 2.1 times as fast and used 46% less memory than the corresponding model with that component.
 
-## Can you run the 25.65 frames per second demo?
+## Which version reached 25.65 frames per second?
 
 The paper reports that speed on two workstation graphics processors. The team says the eight-bit version behind that figure is missing from the current public package. A developer downloading the available files has a different setup.
 
 The repository lists a CUDA graphics processor with 24 GB of memory for streaming and 32 GB for offline work. It describes a first download of about 10 GB for model weights plus 11 GB for a component that reads text.
 
 If you’re considering this for a live simulator, time how long you wait for the first visible change after steering. A smooth sequence once the frames begin arriving can still leave a noticeable delay after each turn.
+
+At 25.65 frames per second, the average interval between frames is about 39 milliseconds. The public streaming code sends groups of 12 frames. Even a system averaging that rate could deliver a group roughly every 468 milliseconds. This calculation illustrates the timing difference. The team used a different build for the headline result.
 
 ## Sources
 

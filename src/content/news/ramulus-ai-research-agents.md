@@ -41,7 +41,7 @@ A Delaunay triangulation connects points into triangles using a particular geome
 
 The stretch factor tells us how much longer a shortest route through these edges can be compared with going straight between two points. For many years, the worst possible stretch factor for planar Delaunay triangulations had not been pinned down to an exact value.
 
-The researchers report that Ramulus arrived at an exact value of roughly **1.5934986** and produced two different proofs. Before this work, the authors say known bounds were approximately 1.5932 and 1.5949.
+The researchers report that Ramulus arrived at a value that rounds to **1.5934986** and produced two different proofs. Before this work, the authors say known bounds were approximately 1.5932 and 1.5949.
 
 That means the result is around 59.35% longer than a straight-line distance in the limiting worst case, not an outcome that every random set of points reaches.
 
@@ -61,21 +61,15 @@ Not yet. The authors acknowledge that one successfully closed long-standing prob
 
 The results include posing research ideas and completing different pieces of research, but they do not demonstrate that Ramulus independently selected and solved the same entirely new problem from beginning to end without human input.
 
-It also used many agent tasks. The time, computing resources, cost and reliability matter if someone wants to use this method for other problems.
+## How would a second researcher check the proof?
 
-## Why should Indian students and developers care?
+A decimal answer gives a reviewer a target. The harder part is showing why a shorter route cannot exist. For a proposed geometric example, a reviewer could first reconstruct the points from the project files and check which pairs the rules allow them to connect.
 
-The useful lesson is not just the geometry result. It is the idea of storing AI work outside one conversation in a structured form.
+Next, calculate the shortest permitted route between the selected endpoints. Divide that length by the straight-line distance. A match with the reported number checks that example. Establishing an exact bound also needs an argument that covers every permitted case.
 
-Students working on long projects can keep a simple record of claims, references, tests and unanswered questions. Developers could apply the same principle to their own workflows: record what is verified, give an agent a focused task and require another check before accepting important conclusions.
+That distinction gives a practical use for the two proof campaigns. Compare which intermediate claims each uses. If both depend on the same helper program, a mistake in that program could survive both attempts. A reviewer can start by implementing that check separately.
 
-That does not require you to attempt the Ramulus mathematical experiments yourself. Begin with clear research questions, trustworthy sources and measurable test outcomes.
-
-## Quick recap
-
-- Ramulus coordinates existing AI agents and preserves research progress using an external program.
-- The authors report two new proofs of the same exact geometry result; an independent researcher also posted a proof.
-- The work is a preprint with human involvement and limited evidence of general success.
+Adding the two reported counts gives **210 agent tasks**. A task might cover a single intermediate step, so that sum tells us about the division of labour. Jurvix has not rerun the verification programs.
 
 ## Sources
 

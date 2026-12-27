@@ -34,11 +34,11 @@ Take a photograph of a closed drawer and another of an open drawer. The pictures
 
 The group plans to train two kinds of models from the beginning. One will use language to work as an agent. The other will learn how physical objects behave from real-world data. Sakana also wants AI agents to help researchers choose and run experiments.
 
-## What comes after selection?
+## A test on an unfamiliar surface
 
 The [research plan](https://www.nedo.go.jp/content/800078712.pdf) describes a staged approach. The team expects to evaluate small and medium-sized systems before increasing the scale. It also plans to communicate results through papers and benchmark tests.
 
-For a reader following the project, a useful result would show how predictions hold up in unfamiliar rooms. Watch for details of which objects the team used during training and which it kept aside for testing.
+The experiment to watch is a change in one condition at a time. If a model predicts how far a box slides on wood, keep the box and force fixed and change the surface. That isolates one source of error. Changing the camera, box and table together makes it hard to explain why the prediction failed.
 
 ## Sources
 

@@ -61,7 +61,9 @@ China accounted for 91% of global refined output of magnet rare earths in 2024, 
 
 The U.S. and China [confirmed an extension through July 10, 2027](https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061), according to the Associated Press. [China’s Commerce Ministry](https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_ea05399281f4491ca83e45098ee11663.html) also confirmed the new end date on December 24. The extension covers specified trade arrangements. China’s warning about the chip bill remains a separate matter.
 
-## What does it mean for India?
+A chip distributor following the bill has two dates to track. Presentation tells you when Congress sent the measure to the president. Enactment would start the timetable for new requirements. Using the earlier date to calculate a compliance deadline would start the clock before the legal trigger.
+
+## Which checks could affect an Indian buyer?
 
 India is outside the bill’s definition of a country of concern. The bill’s restrictions can still follow particular end users or parent companies, and a separate provision would cover certain chip shipments to foreign countries generally, including India.
 
@@ -77,13 +79,7 @@ In practice:
 - **Indian data centres and cloud firms.** If enacted, the bill could add verification and recordkeeping for some covered products and customers. Existing export rules still apply where relevant.
 - **Prices.** Any supply or price impact would depend on the rules that actually take effect.
 
-## Quick recap
-
-- Congress passed S. 6088. No signature or veto was confirmed as of December 24.
-- China warned of countermeasures. A new measure responding to the bill remained unconfirmed.
-- India is outside the bill’s list of countries of concern. Proposed checks on covered chips shipped abroad could still apply.
-
-Should chip makers have to prove where their AI chips end up? Tell us why. You can also read our explainer on [what Claude 5.6 blocks](https://jurvix.com/news/claude-5-6-what-is-blocked/).
+Related company policy: [Claude 5.6 restrictions](https://jurvix.com/news/claude-5-6-what-is-blocked/).
 
 ## Sources
 
@@ -94,4 +90,3 @@ Should chip makers have to prove where their AI chips end up? Tell us why. You c
 - [China Ministry of Commerce statement in Chinese](https://www.mofcom.gov.cn/syxwfb/art/2026/art_1a7ced8e0f584776bf1a671403cd6df6.html)
 - [Reuters reporting on proposed rare earth limits](https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036)
 - [Associated Press reporting on the trade truce extension](https://apnews.com/article/35c0c1d24eaae230333cc930de3d7061)
-
