@@ -48,6 +48,7 @@ const footer = [
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && article && <meta name="robots" content="max-image-preview:large" />}
     <meta property="og:type" content={article ? 'article' : 'website'} />
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content="en_US" />
