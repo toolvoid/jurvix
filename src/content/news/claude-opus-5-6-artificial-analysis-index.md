@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Artificial Analysis put Opus 5.6 first on its broad index and on a separate research test. Here’s how effort settings change the comparison."
 category: models
-image: /images/claude-opus-5-6-artificial-analysis-index-cover.png
-imageAlt: "Two distinct test tracks with a shared finish flag."
+image: /images/claude-opus-5-6-artificial-analysis-index-cover-v2.webp
+imageAlt: "Two independent performance-test paths lead toward a luminous abstract AI model, with separate evaluation gauges."
 draft: false
 ---
 
 Claude Opus 5.6 took first place in two December comparisons from Artificial Analysis. For a developer choosing a model, the useful detail is what happened when the evaluator turned down the amount of work Claude could do before replying.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 On December 21, 2026, [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) reported a score of **65** at maximum effort on its Intelligence Index. Fable 5.2 had scored 62 and Opus 5.5 scored 55.
 
@@ -40,6 +40,11 @@ The agents worked on research problems supplied by the evaluators. The experimen
 For a purchasing decision, try two effort settings on the same small set of your own tasks. Count the answers that pass review and divide the total spend by that count. A low price per attempt can still get expensive when work needs repeating.
 
 ## What the individual coding scores show
+
+<figure class="section-figure">
+  <img src="/images/claude-opus-5-6-artificial-analysis-index-explainer-v2.svg" alt="Benchmark panels compare Opus 5.6 low effort at index 59 and $1.42 per task against Opus 5.5 maximum effort at index 55 and $12.22 per task." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>These workload-specific evaluator costs are distinct from list price per token or a production quote. - Jurvix illustration.</figcaption>
+</figure>
 
 Artificial Analysis published separate figures for the three tests where Opus 5.6 led at maximum effort: 73% on Terminal-Bench 4.1, 51% on FrontierCode-AA 2.0 and 92% on AutomationBench-AA. These test different kinds of work, so the gap between the percentages is not a ranking of how difficult an individual developer's task will be.
 

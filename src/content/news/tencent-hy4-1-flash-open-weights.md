@@ -3,8 +3,8 @@ title: "Tencent Hy4.1 Flash: Open Weights, Big Hardware Needs"
 date: 2026-12-25T12:41:41+05:30
 summary: "Tencent's latest Hy4.1 Flash model offers image input, a million-token context and downloadable weights. Here is what the specs really mean."
 category: models
-image: /images/tencent-hy4-1-flash-open-weights-cover.png
-imageAlt: "Illustration of a model's 220 billion total parameters and about 12 billion active per token."
+image: /images/tencent-hy4-1-flash-open-weights-cover-v2.webp
+imageAlt: "Selected active paths glow within a larger multimodal model network."
 source: https://huggingface.co/tencent/Hy4.1-flash
 sourceName: "Tencent model card"
 draft: false
@@ -62,6 +62,11 @@ Second, running the model takes hardware, electricity and storage. Tencent's dep
 
 ## How much room would the weights need?
 
+<figure class="section-figure">
+  <img src="/images/tencent-hy4-1-flash-open-weights-explainer-v2.svg" alt="An arithmetic comparison shows 220 billion weights requiring 440 GB at two bytes or 110 GB at four bits alone. Two 48 GB cards fall 14 GB short of 110 GB, while two 80 GB cards leave nominal 50 GB." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>These are idealised decimal estimates from the article, not measured file sizes or evidence of supported deployment. - Jurvix illustration.</figcaption>
+</figure>
+
 For a first estimate, multiply 220 billion parameters by the bytes used to store each one. Two bytes per weight gives **440 GB**. At four bits, two weights fit in a byte, so the same count gives **110 GB**. These are decimal estimates for the numbers alone.
 
 A pair of 48 GB graphics cards offers 96 GB combined. Even the simple four-bit estimate exceeds that by 14 GB. Two 80 GB cards leave a theoretical 50 GB before the software sets aside memory for calculations, saved conversation data and details needed to unpack the weights.
@@ -69,6 +74,8 @@ A pair of 48 GB graphics cards offers 96 GB combined. Even the simple four-bit e
 The 12 billion active figure describes a step of computation. The next token can use different parts of the network. Keeping only the active portion in memory would require another way to bring in those other parts.
 
 For a short trial, compare a hosted endpoint with the cost of reserving the full machine. For a steady workload, measure requests completed per hour at your usual input length before deciding. Jurvix has not benchmarked either configuration.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

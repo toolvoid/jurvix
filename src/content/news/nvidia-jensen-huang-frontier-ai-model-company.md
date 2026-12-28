@@ -3,8 +3,8 @@ title: "NVIDIA Wants to Become a Frontier AI Model Company"
 date: 2026-12-25T12:41:41+05:30
 summary: "Jensen Huang’s No Priors interview outlines NVIDIA’s move beyond chips into powerful specialist AI models. Here is what has and has not changed."
 category: industry
-image: /images/nvidia-jensen-huang-frontier-ai-model-company-cover.png
-imageAlt: "An illustrated chip connected to a central AI model and three specialised application nodes."
+image: /images/nvidia-jensen-huang-frontier-ai-model-company-cover-v2.webp
+imageAlt: "Illustration of a green processor powering a luminous neural network connected to image, speech, code and video model modules."
 draft: false
 ---
 
@@ -47,11 +47,18 @@ The company reports performance improvements for some model products. Those are 
 
 ## Which part of the stack would a buyer be choosing?
 
+<figure class="section-figure">
+  <img src="/images/nvidia-jensen-huang-frontier-ai-model-company-explainer-v2.svg" alt="Two controlled comparison rows show switching models while holding the machine fixed, then switching the serving setup while holding the model fixed, using the same recorded warehouse scenes." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This is a suggested evaluation framework, not NVIDIA benchmark data or a product bundle announcement. - Jurvix illustration.</figcaption>
+</figure>
+
 Imagine a warehouse team deciding how to read labels and plan a robot’s next move. An offer could bundle the processor, the software that runs the model and the model itself. A buyer who changes only the model should be able to tell which services still require the same hardware.
 
 Ask the supplier for two demonstrations on the same recorded set of warehouse scenes. First keep the machine fixed and switch models. Then keep the model fixed and change the serving setup. Record missed labels, time to the first usable instruction and the cost of processing the full set.
 
 The first comparison shows how much the results change when the model changes on that hardware. The second exposes the cost of the surrounding software and hardware. That distinction is why Huang’s comments matter to a purchasing team even before the next announced model arrives.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

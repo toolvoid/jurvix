@@ -4,8 +4,8 @@ date: 2026-12-25T12:41:41+05:30
 summary: "Z.ai has released GLM-5.4 model weights. Here is what changes for developers, what the new licence allows and why a normal laptop is not enough."
 category: models
 draft: false
-image: /images/glm-5-4-open-weights-cover.png
-imageAlt: "Diagrammatic illustration of model weights and local server infrastructure."
+image: /images/glm-5-4-open-weights-cover-v2.webp
+imageAlt: "Large connected model-weight blocks sit beside a small laptop silhouette."
 ---
 
 Z.ai has published downloadable [GLM-5.4 weights](https://huggingface.co/zai-org/GLM-5.4) on Hugging Face. That happened on December 23, about a month after the model was first announced.
@@ -64,11 +64,18 @@ This is why the accurate description is **open weights under a custom licence**,
 
 ## The 140 GB gap on an eight-card server
 
+<figure class="section-figure">
+  <img src="/images/glm-5-4-open-weights-explainer-v2.svg" alt="Capacity bars compare eight 80 GB cards totaling 640 GB with eight 120 GB cards totaling 960 GB. A vertical marker at the 780 GB download size shows a 140 GB shortfall and 180 GB nominal remaining capacity respectively." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Idealised calculation assumes all files stay in GPU memory. Runtime overhead, rearrangement and device balance still need testing. - Jurvix illustration.</figcaption>
+</figure>
+
 A first capacity check uses the file sizes above. Eight cards with 80 GB each give **640 GB** in total. The 780 GB download exceeds that by 140 GB. Even a perfect split across those eight cards would put 97.5 GB of files on each card.
 
 With eight 120 GB cards, the same arithmetic leaves 180 GB across the machine. That is a budget for further checks. Your serving software may rearrange the weights, reserve working space and store a growing record of earlier tokens for each user. One full card can stop a deployment even when another has room.
 
 These estimates assume the whole download stays in graphics memory and use decimal GB. Moving parts to system memory changes the calculation and adds transfers. Before renting a machine, check the repository’s launch instructions for the exact format and how it distributes the work.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

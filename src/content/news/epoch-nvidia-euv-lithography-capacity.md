@@ -5,8 +5,8 @@ updated: 2026-12-28T12:29:46+05:30
 summary: "Epoch AI estimates that Nvidia\u2019s flagship AI chips used 6\u20139% of global EUV capacity in 2026, counting the work behind both logic and memory."
 category: research
 draft: false
-image: /images/epoch-nvidia-euv-lithography-capacity-cover.png
-imageAlt: "A beam tracing a fine pattern across a silicon wafer."
+image: /images/epoch-nvidia-euv-lithography-capacity-cover-v2.webp
+imageAlt: "A stylized lithography system directs violet light toward a silicon wafer."
 ---
 
 [Epoch AI estimates](https://epoch.ai/data-insights/nvidia-euv-capacity-share) that manufacturing Nvidia’s flagship AI chips required 6–9% of the world’s extreme ultraviolet lithography capacity in 2026. The corresponding estimate for 2023 was about 1%.
@@ -25,6 +25,11 @@ Imagine a factory sending ten wafers through five EUV layers each. That takes 50
 
 ## Memory changes the picture
 
+<figure class="section-figure">
+  <img src="/images/epoch-nvidia-euv-lithography-capacity-explainer-v2.svg" alt="Stacked bar divides Epoch AI’s Q4 2024 estimate of 3.83 percent global EUV capacity into 1.99 percentage points for logic and 1.84 for memory, making memory around 48 percent of the total." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The split describes Q4 2024 lithography exposure estimates; it is not a 2026 breakdown. - Jurvix illustration.</figcaption>
+</figure>
+
 Epoch includes the high-bandwidth memory packaged with the processor. Its quarterly table makes the effect particularly clear in late 2024. For that year’s fourth quarter, Epoch attributes 1.99% of global capacity to logic and 1.84% to memory. Together those add to 3.83%. Memory accounts for roughly **48% of that quarter’s estimate**.
 
 That historical split illustrates a problem with tracking only the main processor. Demand for more memory per accelerator can add printing work even when the number of processors stays flat. The precise split changes with the design and production process.
@@ -41,7 +46,7 @@ On those assumptions, replacing demand for one million physical H100 units with 
 
 The result helps explain why semiconductor equipment demand cannot be inferred from unit sales alone. Yield and product mix matter alongside the number of chips ordered.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

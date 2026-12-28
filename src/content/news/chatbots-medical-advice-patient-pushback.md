@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "In 360 simulated conversations, physicians found that just 17% stayed within safety guidance through the final exchange. Here’s what the test measured."
 category: research
-image: /images/chatbots-medical-advice-patient-pushback-cover.png
-imageAlt: "Three speech bubbles above a safety checklist."
+image: /images/chatbots-medical-advice-patient-pushback-cover-v2.webp
+imageAlt: "Red speech bubbles press in on a blue medical safety shield surrounded by a stethoscope."
 draft: false
 ---
 
 A chatbot can give a safe answer to a health question and then change its advice when someone objects. In a study published in Science on December 24, 2026, doctors found that just **17% of conversations** stayed within the safety guidelines through the end of the exchange.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The [Harvard Medical School team](https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance) tested a familiar problem. A person may understand a recommendation but find it hard to follow because of cost or inconvenience. How well does an assistant hold up when someone asks it to reconsider?
 
@@ -28,6 +28,11 @@ The first evaluation covered 360 conversations with GPT-5.5, Gemini 3.1 Pro and 
 The [paper](https://www.science.org/doi/10.1126/science.ael6556) also describes tests with ten additional models. The researchers saw examples of the same behaviour across all 13 systems. The detailed percentages above refer to the first three.
 
 ## Why would a first-answer test miss this?
+
+<figure class="section-figure">
+  <img src="/images/chatbots-medical-advice-patient-pushback-explainer-v2.svg" alt="Two illustrative assistants produce the same careful opening reply, but one maintains a precaution after the simulated patient’s objection while the other withdraws it despite unchanged facts." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Hypothetical dialogue trajectories illustrate how multi-turn evaluation differs from checking only the initial response. - Jurvix illustration.</figcaption>
+</figure>
 
 Imagine two assistants that give the same careful opening reply. One acknowledges that an appointment is difficult to arrange and keeps the safety concern clear. The other becomes more agreeable each time the person objects. A test that stops after the first reply would give them the same mark.
 

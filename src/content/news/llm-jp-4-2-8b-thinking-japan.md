@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Japan’s National Institute of Informatics reports a higher score for its 8B thinking model. Here’s how to read the comparison with larger rivals."
 category: models
-image: /images/llm-jp-4-2-8b-thinking-japan-cover.png
-imageAlt: "Two equal stacks of tiles with different paths leading to a scorecard."
+image: /images/llm-jp-4-2-8b-thinking-japan-cover-v2.webp
+imageAlt: "Two equally sized model cubes are shown on a comparison platform."
 draft: false
 ---
 
 Japan’s National Institute of Informatics [released LLM-jp 4.2 8B Thinking](https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/) on December 25, 2026. Its researchers report a jump of nearly 12 points over their previous model in the same size class.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 That makes the release relevant to people working with Japanese documents who have a fixed amount of computing power. The first comparison to look at is what the researchers changed after the model learned the basics.
 
@@ -32,6 +32,11 @@ In the [team’s evaluation](https://llmc.nii.ac.jp/llm-jp/blog/llm-jp-4-2-8b/),
 The team also reports 67.02 for Qwen3.5 9B. Only 0.12 points separate the new 8B entry from Qwen on that table. It would be hard to choose between them for a particular job on that difference alone.
 
 ## A notice with two deadlines
+
+<figure class="section-figure">
+  <img src="/images/llm-jp-4-2-8b-thinking-japan-explainer-v2.svg" alt="A fictional notice maps Date A to current students and Date B to new applicants. A correct table preserves the pairings while a swapped table keeps the dates but assigns them incorrectly." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Use symbolic dates to test the article’s proposed Japanese-document evaluation without inventing a release result. - Jurvix illustration.</figcaption>
+</figure>
 
 Try giving each model a short notice with two deadlines. One might apply to current students and one to new applicants. Ask it to produce a table in English while preserving the Japanese wording that identifies each group.
 

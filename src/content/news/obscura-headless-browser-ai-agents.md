@@ -3,8 +3,8 @@ title: "How the Obscura headless browser helps AI agents read sites"
 date: 2026-12-26T10:03:59.561+05:30
 summary: "Obscura lets an AI agent read a web page without opening Chrome. A sample deadline check shows how to spot mistakes before trusting the result."
 category: tools
-image: /images/obscura-headless-browser-ai-agents-cover.png
-imageAlt: "A small teal robot studies a floating calendar card through a magnifying glass."
+image: /images/obscura-headless-browser-ai-agents-cover-v2.webp
+imageAlt: "A robotic assistant inspecting translucent web-page sheets through a magnifying lens."
 draft: false
 ---
 
@@ -47,6 +47,11 @@ Obscura also advertises a managed cloud service and offers a demo booking. The l
 
 ## What does the 67.6% benchmark tell you?
 
+<figure class="section-figure">
+  <img src="/images/obscura-headless-browser-ai-agents-explainer-v2.svg" alt="Horizontal bars show the maintainer’s reported benchmark pass shares of 83.3 percent Core, 86.8 percent Relevant, and 67.6 percent across all subtests in a rendering-disabled earlier build." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>These scores count standards subtests, not the percentage of working websites. The test predates the December release. - Jurvix illustration.</figcaption>
+</figure>
+
 The [maintainer’s September 11, 2026 benchmark](https://github.com/h4ckf0r0day/obscura-benchmark) used Web Platform Tests, a collection of checks for how browsers handle web standards. The team ran an earlier build with rendering switched off. A single test file can contain many small checks, called subtests.
 
 The project reported **83.3%** passing in its Core group, which covers basics such as reading page elements and fetching data. The broader Relevant group scored **86.8%**. Across the full set of subtests in that run, **67.6%** passed.
@@ -58,6 +63,8 @@ Those percentages count checks, not websites. One missing feature could break th
 [Cloudflare credits Obscura](https://blog.cloudflare.com/kitesurf/) as an early inspiration for Kitesurf. Its team tried moving Obscura to Cloudflare Workers and got an early prototype working. Cloudflare [open-sourced Kitesurf on November 13, 2026](https://blog.cloudflare.com/kitesurf-open-source/). They are separate projects. If you’re choosing between them, try the same permitted task in each and compare the result with the page you can see.
 
 Record the selected course alongside the deadline. If the page still shows the first course, inspect the selection step. If it shows the second course with the correct date, trace how the assistant transferred that value into its answer.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

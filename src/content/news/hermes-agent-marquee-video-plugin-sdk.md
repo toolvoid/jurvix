@@ -3,14 +3,14 @@ title: "Hermes Agent 1.1 adds video tools and a Python plugin SDK"
 date: 2026-12-27T09:38:13+05:30
 summary: "Nous Research’s Hermes Agent 1.1 adds video controls and a beta Python SDK, with a follow-up mobile sign-in fix and an experimental December 26 build."
 category: tools
-image: /images/hermes-agent-marquee-video-plugin-sdk-cover.png
-imageAlt: "An illustrated film frame and camera controls linked to a glowing AI agent hub."
+image: /images/hermes-agent-marquee-video-plugin-sdk-cover-v2.webp
+imageAlt: "Film frames connect a camera to a conceptual coding plug-in module."
 draft: false
 ---
 
 Nous Research released [Hermes Agent 1.1.0](https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0) on December 23, 2026, naming it the Marquee Release. The update adds tools for creating and editing video, a Python toolkit for developers and changes to how the assistant operates a computer.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 A stable patch arrived the next day, followed by an experimental build on December 26. If you use AI video tools or want to build your own agent extensions, here is what is actually available.
 
@@ -29,6 +29,11 @@ The release notes say the video tools require either a paid Nous subscription or
 *Diagram by Jurvix. Simplified workflow based on the Hermes release notes.*
 
 ## A six-shot storyboard you can check before rendering
+
+<figure class="section-figure">
+  <img src="/images/hermes-agent-marquee-video-plugin-sdk-explainer-v2.svg" alt="A six-panel proposed shot list for a library return video: entrance, return sign, slot, book goes in, confirmation, and exit." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A planning exercise from the article, not a generated video or a paid rendering result. - Jurvix illustration.</figcaption>
+</figure>
 
 Here’s a proposed workflow based on the release notes. Imagine a library needs a short guide to returning a book. Use footage you own and make a list of six shots. Show the entrance, the return sign, the slot, the book going in, the confirmation and the exit.
 

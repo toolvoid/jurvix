@@ -3,8 +3,8 @@ title: "India's AI Regulation Draft: What Changes Could Come?"
 date: 2026-12-25T12:41:41+05:30
 summary: "MeitY is asking for public feedback on AI safety, hiring, privacy and powerful agents. Here's what the December consultation could mean for you."
 category: industry
-image: /images/india-ai-regulation-consultation-cover.png
-imageAlt: "Original illustration of a document, Indian tricolour accents and a shield representing AI regulation."
+image: /images/india-ai-regulation-consultation-cover-v2.webp
+imageAlt: "A civic roundtable and abstract safeguards symbolize AI regulation discussions."
 source: https://innovateindia.mygov.in/ai-consultation/
 sourceName: "MyGov AI consultation"
 draft: false
@@ -44,6 +44,11 @@ The draft considers limited and revocable permissions, records of activity, acco
 
 ## Who can reverse an automated decision?
 
+<figure class="section-figure">
+  <img src="/images/india-ai-regulation-consultation-explainer-v2.svg" alt="A hypothetical student application is rejected by an AI without explanation. A possible challenge path leads to evidence, human review and potential reversal." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Illustrates questions in the consultation, not an enacted Indian AI law or an actual admissions decision. - Jurvix illustration.</figcaption>
+</figure>
+
 A small business making an AI assistant would need to understand which future obligations apply to its role. The company using an AI model is not always the same company that trained it.
 
 Consider a college using AI to sort internship applications. What if the software unfairly rejects a student and gives no reason? The draft raises questions about how consequential AI decisions can be explained and challenged, and whether human review should be available. It also asks how tests could reflect Indian languages and local conditions.
@@ -57,6 +62,8 @@ Yes. The [MyGov portal](https://innovateindia.mygov.in/ai-consultation/) and the
 The portal says responses can identify the relevant question or section and be sent through MyGov or to the official consultation mailbox. Students, developers, researchers, businesses and ordinary members of the public are invited to share evidence and suggestions.
 
 A useful submission can fit in a paragraph. Identify the section you want changed, describe a decision an assistant might make and name the person who should be able to reverse it. For example, a customer might approve an initial purchase while wanting a separate choice about future renewals. That gives officials a specific boundary to consider.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

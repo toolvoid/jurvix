@@ -3,8 +3,8 @@ title: "EGNIUM challenge puts CPU-only AI training to the test"
 date: 2026-12-27T09:38:13+05:30
 summary: "VIDRAFT says its EGNIUM system can train a fresh language model on a CPU. Here is what its December challenge measures and what it does not prove."
 category: research
-image: /images/egnium-cpu-training-challenge-cover.png
-imageAlt: "An illustrated processor powering a small network of glowing interconnected learning nodes."
+image: /images/egnium-cpu-training-challenge-cover-v2.webp
+imageAlt: "A processor die is shown with an abstract learning network."
 draft: false
 ---
 
@@ -12,7 +12,7 @@ On December 26, 2026, VIDRAFT published its [Backpropagation-Free Challenge anno
 
 The competition began December 25 and runs until March 31, 2027. The organisers report promising training speeds, but the figures need to be read as results of their own experiments, not a conclusion about how all AI models should be trained.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## What is backpropagation-free training?
 
@@ -39,6 +39,11 @@ There is a separate result involving 10 million tokens, about 30 MB of text: the
 These are not runs on frontier-scale models such as ChatGPT. The challenge announcement does not establish that the test result will transfer to different models, tasks or much larger training runs. We could not find an independently reproduced technical evaluation in the announced materials. The organisers intend to turn season results into a research paper later.
 
 ## How to read the CPU result against eight GPUs
+
+<figure class="section-figure">
+  <img src="/images/egnium-cpu-training-challenge-explainer-v2.svg" alt="Two panels separate reported elapsed time of the CPU and baseline from correct-answer scores 959 and 933. The score difference of 26 on 4096 questions is about 0.63 percentage points." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The organisers’ own reported run compares different hardware and methods; energy measurements would be needed separately. - Jurvix illustration.</figcaption>
+</figure>
 
 The slowest CPU time in the table, 139 seconds, beats the fastest baseline time of 169 seconds by 30 seconds. But the 11-second run on a single H200 used EGNIUM too. That run lets you ask a different question about hardware while keeping the training method fixed.
 

@@ -5,8 +5,8 @@ updated: 2026-12-28T12:29:46+05:30
 summary: "The developer of zLLM reports a shorter calculation inside a local inference engine. How much time could that save on a complete request?"
 category: tools
 draft: false
-image: /images/zllm-local-inference-kernel-benchmarks-cover.png
-imageAlt: "A stopwatch over a row of processor operations."
+image: /images/zllm-local-inference-kernel-benchmarks-cover-v2.webp
+imageAlt: "A glowing processor and shortened data path visualize faster inference operations."
 ---
 
 [zLLM](https://github.com/MuhammadSadiyev/zllm), a local inference project written in C, combines model execution with a way to reuse document information stored on an SSD. The developer created the repository on December 26 and [updated its CUDA implementation](https://github.com/MuhammadSadiyev/zllm/commit/c055709a8d88a20b29ab4bc9bcd4a33dce2245fa) on December 27. One number in its performance tables is especially easy to take out of context.
@@ -25,6 +25,11 @@ The earlier implementation took 12.172 milliseconds per step. The Tensor Core ve
 
 ## The rest of a request still takes time
 
+<figure class="section-figure">
+  <img src="/images/zllm-local-inference-kernel-benchmarks-explainer-v2.svg" alt="Stacked comparison: before 12.172 milliseconds of measured work plus assumed 20 milliseconds equals 32.172; after 3.430 plus 20 equals 23.430, around 27 percent less total time." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Example of why a 3.55-fold component speedup does not imply a 3.55-fold whole-request speedup. - Jurvix illustration.</figcaption>
+</figure>
+
 Suppose the rest of a step takes another 20 milliseconds, unchanged in both runs. On that illustrative budget, total time falls from 32.172 to 23.430 milliseconds. That is about 27% less waiting time. The 20 milliseconds are an assumption for this example. The project did not report those totals.
 
 There is a second reason to keep the numbers separate. A reader asking ten questions about one long manual can reuse work from the first question. Someone opening ten different manuals may pay the cost of preparing a document ten times.
@@ -39,7 +44,7 @@ For example, imagine that a document question takes 12 seconds the first time it
 
 The two workloads would lead to very different purchasing decisions for an SSD-based inference system. Keep separate records for cold-start time, first-token delay and sustained generation rate. The developer's [benchmark table](https://github.com/MuhammadSadiyev/zllm/blob/main/docs/BENCHMARKS.md) is evidence of measured component performance in its stated configuration, not evidence of a universal speedup on laptops or other GPU generations.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

@@ -3,8 +3,8 @@ title: "Brahma AI Receives First $65 Million of Funding Round"
 date: 2026-12-27T09:38:13+05:30
 summary: "Prime Focus confirmed that $65 million was funded on December 23. The remaining $85 million of Brahma AI’s earlier round is due by January 31."
 category: industry
-image: /images/brahma-ai-65-million-funding-first-tranche-cover.png
-imageAlt: "An original illustration of two funding streams moving towards a digital film and sound production workspace."
+image: /images/brahma-ai-65-million-funding-first-tranche-cover-v2.webp
+imageAlt: "A film-production set and two groups of investment blocks symbolize staged funding."
 source: https://nsearchives.nseindia.com/corporate/PFOCUS_24122026121457_PFLReg30Multiples24122026.pdf
 sourceName: "Prime Focus stock exchange filing"
 draft: false
@@ -14,7 +14,7 @@ Brahma AI has received the first $65 million of its previously announced $150 mi
 
 The money is intended to help the enterprise audio and video AI company develop its products, expand internationally and reach more business customers. This is not a second, separate $150 million raise.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## What happened to Brahma AI’s funding?
 
@@ -31,6 +31,11 @@ The balance of $85 million is due at a second closing on or before January 31, 2
 *Diagram by Jurvix, based on the December 24 filing. Outstanding funds are not depicted as received.*
 
 ## What the first $65 million changes
+
+<figure class="section-figure">
+  <img src="/images/brahma-ai-65-million-funding-first-tranche-explainer-v2.svg" alt="Two separate panels distinguish projected 65.67 percent economic interest for Double Negative Holdings from projected 24.99 percent voting interest for Prime Focus Limited." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Projected at transaction completion, not confirmation of the final ownership arrangement. - Jurvix illustration.</figcaption>
+</figure>
 
 The first payment accounts for **43.3%** of the announced round ($65 million divided by $150 million). That leaves 56.7% outstanding. The September announcement and the December receipt describe the same round. Adding them together would count the first payment twice.
 

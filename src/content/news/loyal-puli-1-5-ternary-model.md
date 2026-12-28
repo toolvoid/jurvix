@@ -4,8 +4,8 @@ date: 2026-12-25T12:41:41+05:30
 summary: "Loyal packs a text-only 30B-class AI model into a 6.98 GB download, but its license shuts out Anthropic and limits Claude integrations."
 category: models
 draft: false
-image: /images/loyal-puli-1-5-ternary-model-cover.png
-imageAlt: "Illustration of a large matrix of values compressed into a smaller matrix."
+image: /images/loyal-puli-1-5-ternary-model-cover-v2.webp
+imageAlt: "A stack of model data becomes a compact set of compressed blocks."
 ---
 
 Loyal AI announced [Loyal Puli 1.5](https://loyal.ai/puli1.5) on December 24: a text-only AI model you can download, with 27.85 billion parameters in a file set of about 6.98 GB. It matters if you want to run AI on your own hardware. Read the license first, because it names Anthropic, the company behind Claude.
@@ -54,6 +54,11 @@ Loyal reports that the first Puli scored 64/100 on the multiple-call test, so 91
 
 ## Matching the download to the runtime
 
+<figure class="section-figure">
+  <img src="/images/loyal-puli-1-5-ternary-model-explainer-v2.svg" alt="Four format rows list the packed Loyal runner at 6.98 GB, ternary GGUF at 7.6 GB needing a llama.cpp patch, standard GGUF at 16.9–29.6 GB, and vLLM needing around 56 GB extra disk for unpacking." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The vLLM figure measures extra disk rather than a downloadable file size; all routes have separate working-memory requirements. - Jurvix illustration.</figcaption>
+</figure>
+
 The formats are not interchangeable:
 
 - **Loyal's packed files (about 6.98 GB):** need Loyal's own runner. Launch materials describe Apple silicon and Nvidia GPU options.
@@ -92,6 +97,8 @@ You do not have to repeat the credit in exported text just because the model wro
 Because of these limits, "open weights with a restricted license" is a safer description than "open source". This is our plain-language reading, not legal advice.
 
 The download shrinks by **48.76 GB** when you move from 55.74 GB to 6.98 GB. That saves roughly 87.5% of the original file size. To measure the trade-off, compare answers to the same prompts with the same software settings. A storage saving alone gives you no accuracy figure.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

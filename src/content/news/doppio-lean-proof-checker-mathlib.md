@@ -5,8 +5,8 @@ updated: 2026-12-28T12:29:46+05:30
 summary: "Doppio used 99.1 billion instructions to check Mathlib. Its proof explains what an acceptance guarantees and why a missing verdict needs care."
 category: research
 draft: false
-image: /images/doppio-lean-proof-checker-mathlib-cover.png
-imageAlt: "A proof sheet with a check mark beside a reference copy."
+image: /images/doppio-lean-proof-checker-mathlib-cover-v2.webp
+imageAlt: "An abstract mathematical proof lattice converges into a verified result."
 ---
 
 A team working on [Doppio](https://leanprover.github.io/doppio/) reduced the number of processor instructions needed to check a fixed export of [Mathlib](https://github.com/leanprover-community/mathlib4) by about 44% in two days. The December 24 report describes how AI agents wrote the checker in x86-64 assembly and supplied proofs for the optimisations.
@@ -27,6 +27,11 @@ A valid file can use a feature outside the supported set and leave Doppio unable
 
 ## Where the 44% comes from
 
+<figure class="section-figure">
+  <img src="/images/doppio-lean-proof-checker-mathlib-explainer-v2.svg" alt="Horizontal bars comparing 176.5 billion user-space instructions on December 22 to 99.1 billion on December 24, a 43.9 percent reduction on the fixed Lean 4.38 export." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Source-reported instruction counts, rounded for readability. This measures work on one fixed input. - Jurvix illustration.</figcaption>
+</figure>
+
 The first December 22 build in the project’s comparison used 176,502,901,985 user-space instructions on the Lean 4.38 export. The December 24 release used 99,098,323,919. The difference of roughly 77.4 billion amounts to a **43.9% reduction** against the first build.
 
 The team separately reports 55.76 seconds on one virtual CPU and peak memory of 10.65 GiB for the release. Instruction count gives a way to compare the two builds on the same input. A person provisioning a machine also needs the memory figure, even if a minute of checking time fits comfortably into the schedule.
@@ -41,7 +46,7 @@ A machine-checked soundness argument helps establish that accepted declarations 
 
 That is why the reported instruction saving is interesting outside mathematical software: the agents were optimising an implementation with an independently checkable acceptance requirement. For a program without a formal specification, passing a benchmark would provide a much narrower kind of evidence. The authors' research preview is an example of that workflow, not a general guarantee about AI-written assembly.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

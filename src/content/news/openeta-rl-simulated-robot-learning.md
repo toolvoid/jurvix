@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "OpenMOSS reports a 76% success rate on 50 unfamiliar simulation tasks. A smaller robot experiment shows what the team has checked on physical hardware."
 category: research
-image: /images/openeta-rl-simulated-robot-learning-cover.png
-imageAlt: "A robotic gripper transfers a blue cube from a virtual grid to a real table."
+image: /images/openeta-rl-simulated-robot-learning-cover-v2.webp
+imageAlt: "A conceptual robot gripper practices arranging colored blocks."
 draft: false
 ---
 
 The [OpenMOSS team](https://github.com/OpenMOSS) has released OpenETA-RL, a research project that teaches software to control robots by rewarding successful attempts in simulation. The team reports a 76% success rate on one set of 50 unfamiliar virtual tasks.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The [December 25, 2026 project log](https://github.com/OpenMOSS/OpenETA) points to a separate release for the learning system. Its physical robot tests cover a much smaller set of jobs. That difference matters if you’re wondering how close the software is to handling a kitchen full of unfamiliar objects.
 
@@ -34,6 +34,11 @@ On VLABench the team reports 76% on 50 unfamiliar tasks. In a separate evaluatio
 You can’t read the larger percentage as a six-point improvement from one version to the next. The tasks and scoring conditions changed between the tests.
 
 ## Did the researchers use a physical robot?
+
+<figure class="section-figure">
+  <img src="/images/openeta-rl-simulated-robot-learning-explainer-v2.svg" alt="Three rows of ten trial markers show 10 successes for table clearing, 10 for plate stacking, and 6 for insertion, totaling 26 successes out of 30." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Reported lab runs; insertion’s four misses matter even when the overall average looks high. - Jurvix illustration.</figcaption>
+</figure>
 
 Yes. The authors report testing a Franka Research 3 on three jobs with ten attempts each. It completed every table-clearing and plate-stacking trial. It succeeded on six of the ten attempts to put an object into a slot.
 

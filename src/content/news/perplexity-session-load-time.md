@@ -3,8 +3,8 @@ title: "Perplexity session load time fell 37% when switching chats"
 date: 2026-12-25T22:35:45+05:30
 summary: "Perplexity says switching chats on the web took 315 milliseconds less at the median. Here’s what it measured and why answer speed is a separate question."
 category: tools
-image: /images/perplexity-session-load-time-cover.png
-imageAlt: "A magnifying glass hovers over a stack of conversation cards beside a stopwatch."
+image: /images/perplexity-session-load-time-cover-v2.webp
+imageAlt: "Abstract chat panels flip between sessions beside a clock."
 draft: false
 ---
 
@@ -36,6 +36,11 @@ The team also gave the browser a head start. Rest your pointer over a chat in th
 
 ## Who checks the fixes?
 
+<figure class="section-figure">
+  <img src="/images/perplexity-session-load-time-explainer-v2.svg" alt="Bars compare median browser blocking of 560 milliseconds with 100 history entries on the first page and 198 milliseconds with 20 entries, based on a controlled fake-history test." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The reported comparison used six fresh loads for each setting; it does not predict the wait on your own machine. - Jurvix illustration.</figcaption>
+</figure>
+
 Perplexity uses [Teammates](https://www.perplexity.ai/en-GB/hub/academy/how-to-set-up-a-teammate), AI agents that can repeat a task. An engineer picks what to measure. An agent recreates a slow session, tries one change at a time and checks that the output stays the same. Engineers review and merge fixes. They can switch a change on for one group and compare results with another group still using the earlier version. An agent watches for slowdowns after rollout.
 
 In one **controlled browser test**, Perplexity built a fake history of 1,000 entries. Showing 20 entries on the first page instead of 100 cut median blocking from 560 to 198 milliseconds over six fresh loads per setting. Those figures come from the lab. They describe one test setup, so they can’t predict the wait on your laptop.
@@ -43,6 +48,8 @@ In one **controlled browser test**, Perplexity built a fake history of 1,000 ent
 ## Will a new answer arrive sooner?
 
 The report doesn’t measure that. To see the difference yourself, open an old chat and watch for the first line you can read. Then send a new question and watch for the first word of the reply. The second clock measures how long you wait for a fresh response to start.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

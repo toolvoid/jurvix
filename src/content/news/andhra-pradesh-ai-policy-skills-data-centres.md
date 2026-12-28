@@ -3,8 +3,8 @@ title: "Andhra Pradesh AI Policy Targets 50 Lakh Learners"
 date: 2026-12-27T09:38:13+05:30
 summary: "Andhra Pradesh's cabinet approved a 50-lakh-person AI education target and proposed 1,800 MW data centre campuses. Here is what remains to be decided."
 category: industry
-image: /images/andhra-pradesh-ai-policy-skills-data-centres-cover.png
-imageAlt: "An original illustration of an open study book and a pair of server campuses connected by glowing paths."
+image: /images/andhra-pradesh-ai-policy-skills-data-centres-cover-v2.webp
+imageAlt: "An illustrated educational campus sits beside a modern data-centre complex."
 source: https://airtrunk.com/airtrunk-signs-mou-for-proposed-data-centre-campuses-in-andhra-pradesh/
 sourceName: "AirTrunk campus proposal"
 draft: false
@@ -14,7 +14,7 @@ Andhra Pradesh's cabinet approved an AI education and skills policy on December 
 
 The same meeting also approved proposals for large data centre campuses in Anakapalli district. Together, the decisions touch two different parts of building an AI economy: teaching people to use the technology and providing the computing infrastructure.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Who is the AI education policy for?
 
@@ -43,6 +43,11 @@ AirTrunk says the projects could create more than 3,100 direct operating jobs an
 A cabinet approval and an earlier memorandum of understanding do not mean that construction is complete, the entire investment has been spent or the servers are now operating.
 
 ## Can students enrol right now?
+
+<figure class="section-figure">
+  <img src="/images/andhra-pradesh-ai-policy-skills-data-centres-explainer-v2.svg" alt="One student attending three workshops creates three attendance records, but represents only one person for a learner target." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Hypothetical reporting example; the 50 lakh figure is a target, not confirmed enrolment or completion. - Jurvix illustration.</figcaption>
+</figure>
 
 The state set a target of 50 lakh people. An enrolment notice would need to identify a course, the provider and who qualifies. Jurvix has not located the full policy text or implementation notices specifying individual course dates, fees or enrolment routes. Although the cabinet briefing is publicly listed, its transcript was not available for this review; policy details above are attributed to the named news reports.
 

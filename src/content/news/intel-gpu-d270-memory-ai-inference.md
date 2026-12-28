@@ -4,8 +4,8 @@ date: 2026-12-27T14:33:12.423Z
 updated: 2026-12-28T12:29:46+05:30
 summary: "Intel’s upcoming D270 has a 350-watt power envelope. Here’s which card Intel actually tested and why the advertised capacity needs context."
 category: industry
-image: /images/intel-gpu-d270-memory-ai-inference-cover.png
-imageAlt: "A large accelerator board with rows of memory chips and a cooling fan."
+image: /images/intel-gpu-d270-memory-ai-inference-cover-v2.webp
+imageAlt: "A conceptual accelerator board is shown with large stacked memory modules."
 draft: false
 ---
 
@@ -27,6 +27,11 @@ Intel describes the Xe3P design as an air-cooled PCIe card, meaning it slots int
 
 ## Why leave room after loading the model?
 
+<figure class="section-figure">
+  <img src="/images/intel-gpu-d270-memory-ai-inference-explainer-v2.svg" alt="Conceptual accelerator memory diagram with model weights, multiple key-value cache blocks and runtime overhead. Intel’s top setting of 64 simultaneous requests times 8192 input tokens equals 524288 input tokens." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Schematic layout; the actual cache allocation depends on the model and runtime. Blocks are not proportional. - Jurvix illustration.</figcaption>
+</figure>
+
 Imagine reserving a large shelf for a handbook and a smaller space for each reader’s notes. A model’s learned values are like the handbook. Each ongoing chat also needs space for earlier calculations, known as a key and value cache. More readers and longer documents increase that second demand.
 
 Intel’s Qwen4-35B-A3B setup used 8,192 input tokens and 1,024 output tokens. A token is a small piece of text. The team varied the number of simultaneous requests from one to 64. At the top setting those requests represent 524,288 input tokens in total.
@@ -44,6 +49,8 @@ Intel also describes running Meta's Muse Glimmer 1.5, a 30-billion-parameter mod
 The announcement is useful evidence of software development, but it does not establish a shipping date or guarantee any particular application can run unchanged. A buyer should separate support for a model family from availability of the accelerator, driver and exact weight format.
 
 An image service can also need different resources from a text-only service. For example, processing a queue of images adds work before text output begins. If the desired response is only a short category label, most waiting time might be outside the text-generation stage. Ask for a measurement covering that actual input rather than applying the Qwen text benchmark to a multimodal workload.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

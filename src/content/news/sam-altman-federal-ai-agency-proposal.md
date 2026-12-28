@@ -3,8 +3,8 @@ title: "Sam Altman Wants a New US Federal AI Agency"
 date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI’s CEO is calling for a regulator to oversee the most capable AI models. Here is the proposal, why it matters and what is not law."
 category: industry
-image: /images/sam-altman-federal-ai-agency-proposal-cover.png
-imageAlt: "An abstract regulator shield checkpoint between AI research nodes and a group of people."
+image: /images/sam-altman-federal-ai-agency-proposal-cover-v2.webp
+imageAlt: "A civic building and scale symbolize public oversight of advanced AI."
 draft: false
 ---
 
@@ -46,6 +46,11 @@ The proposal could also start a discussion about how smaller AI companies would 
 
 ## What can a regulator already do?
 
+<figure class="section-figure">
+  <img src="/images/sam-altman-federal-ai-agency-proposal-explainer-v2.svg" alt="Separate evidence folders illustrate existing consumer-claim questions under FTC authority and capability/control evidence that a proposed pre-development checkpoint might require." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Hypothetical comparison of distinct regulatory questions, not legal advice or a declaration of existing new regulatory powers. - Jurvix illustration.</figcaption>
+</figure>
+
 Take a hypothetical AI service that advertises a reliability guarantee to consumers. Under [Section 5 of the Federal Trade Commission Act](https://www.ftc.gov/legal-library/browse/statutes/federal-trade-commission-act), the FTC can act against unfair or deceptive practices within its jurisdiction. One question is whether the company’s evidence supports what it tells customers.
 
 OpenAI’s proposed checkpoint asks a different question. Before a lab advances beyond a specified capability, what would it need to show an outside authority about its ability to control the system? A developer could face that question before anyone sees an advertisement.
@@ -57,6 +62,8 @@ A company could therefore have two different files to prepare. One documents the
 The US Congress and government would have to decide whether to establish such an agency and define its powers. There is no established launch date or final set of capability limits in OpenAI's proposal.
 
 Watch for a bill, its official text, and any eventual agency rules. A company's public statement is not equivalent to any of those steps.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

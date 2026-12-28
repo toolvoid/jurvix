@@ -4,8 +4,8 @@ date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI sound in ChatGPT and Codex makes effects, ambience, instrumental music and speech on paid plans, but not songs."
 category: tools
 draft: false
-image: /images/openai-sound-chatgpt-codex-cover.png
-imageAlt: "Original illustration of a multicoloured audio waveform and the words Text in, Sound out."
+image: /images/openai-sound-chatgpt-codex-cover-v2.webp
+imageAlt: "Illustration of a glass chamber displaying a glowing audio waveform, with a microphone, speaker and symbols for voice, ambience and sound effects."
 ---
 
 OpenAI has added sound generation to [ChatGPT](https://chatgpt.com/) and [Codex](https://openai.com/codex/). If you use a paid plan, you can now describe a sound in words and get new audio for your video, game or animation.
@@ -50,6 +50,11 @@ Claims circulating about a blanket ban on every way to compose music in Codex ha
 
 ## One original sound, two ways to use it
 
+<figure class="section-figure">
+  <img src="/images/openai-sound-chatgpt-codex-explainer-v2.svg" alt="A silent diagram of the proposed timer alert shows a wooden tap, softer click and trailing silence, plus a recommendation to test the alert at low volume and with the visual/mute settings." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Conceptual original sound brief, not a waveform from actual generated audio or a recorded clip. - Jurvix illustration.</figcaption>
+</figure>
+
 Imagine a timer that needs a clear signal when a break ends. In ChatGPT, try this original brief.
 
 > Make a short, dry wooden tap followed by a softer click. Leave a little silence at the end. No voice or music.
@@ -67,6 +72,8 @@ These are suggested steps based on the documented tools. Jurvix hasn’t generat
 OpenAI says every clip from this model carries a [digital watermark](https://deploymentsafety.openai.com/sound/sound.pdf#page=5) made with Google DeepMind's [SynthID](https://deepmind.google/models/synthid/). It can be harder to detect in very short clips or when mixed with other sounds. You can check a file with OpenAI's [verification tool](https://openai.com/research/verify/).
 
 Keep the prompt and the final export together so a client can trace which sound you generated and which you recorded.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

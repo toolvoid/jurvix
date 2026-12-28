@@ -3,14 +3,14 @@ title: "Pixelart.studio: an open-source AI pixel game engine"
 date: 2026-12-25T20:41:27+05:30
 summary: "Pixelart.studio lets your existing AI write Lua games, preview pixel art and export to desktop or web, with a community originality check."
 category: tools
-image: /images/pixelart-studio-open-source-ai-game-engine-cover.png
-imageAlt: "An illustrated pixel robot jumps between floating platforms as a code panel turns into glowing blocks."
+image: /images/pixelart-studio-open-source-ai-game-engine-cover-v2.webp
+imageAlt: "A colorful miniature pixel game world emerges from game-development tiles."
 draft: false
 ---
 
 An open-source game engine called pixelart.studio was shared on Hacker News on December 25. It connects to an AI coding assistant so you can describe a pixel-art game, preview what the assistant builds and keep changing it. For students and indie developers, the interesting part is not another new AI model. It is a set of tools that lets the model you already use work with a real game engine.
 
-*Cover illustration: AI-generated.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The [project website](https://pixelart.studio/) describes a Rust engine, Lua game logic, reusable visual recipes, and a way to publish games. The [public source repository](https://github.com/LegoFighter/pixelart-studio-engine) confirms the engine is open source and explains supported exports.
 
@@ -33,6 +33,11 @@ Open [Lightning Herder](https://pixelart.studio/games/lightning-herder) and clic
 The game lists WASD or the arrow keys for movement, Space, Z or a click to place or pull rods, Shift, X or right-click to dash, and R to restart. The check confirmed live gameplay and the pause control. It was a brief look, not a full playthrough, a benchmark or a test of generating the game with AI.
 
 ## How to make your first game with Pixelart.studio
+
+<figure class="section-figure">
+  <img src="/images/pixelart-studio-open-source-ai-game-engine-explainer-v2.svg" alt="An original schematic game scene depicts a courier crossing three stepping stones, with one stone dark. The test list is movement, losing, scoring and restarting." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Concept art for the article’s untested Lantern Crossing prompt; not a screenshot or reproduction of Lightning Herder. - Jurvix illustration.</figcaption>
+</figure>
 
 1. **Pick a workspace.** Open the [browser editor](https://pixelart.studio/app) with a free account, or get the [desktop engine](https://pixelart.studio/engine/download) to work locally without a pixelart.studio account. Create a new game and keep that project open.
 2. **Connect your coding assistant.** For the browser editor, use the hosted connector instructions below. For desktop, click **Connect your AI** in the game and follow the [README](https://github.com/LegoFighter/pixelart-studio-engine) for your client. The local MCP connection reaches only the active local game.

@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Diffuspace reports faster document edits with Clover on one H100. Its December update explains why free-form writing saw little change."
 category: tools
-image: /images/clover-preview-sglang-document-edits-cover.png
-imageAlt: "Two sheets of text with a single highlighted edit."
+image: /images/clover-preview-sglang-document-edits-cover-v2.webp
+imageAlt: "A stack of documents with selected lines lit for editing while an abstract GPU board processes the changes."
 draft: false
 ---
 
 Updating one paragraph in a contract could be a better use of [Clover](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview) than writing the first draft. In its [December 25, 2026 deployment report](https://huggingface.co/blog/Diffuspace/clover-local-deployment-update), Diffuspace says document edits ran 3.2 to 4.3 times as fast in one setup. The team reported little change for free writing or summaries.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The update covers several ways to run the existing Preview model. Jurvix hasn’t independently repeated the team’s measurements.
 
@@ -40,6 +40,11 @@ Take a document where only two fields should change. Compare completion times an
 The project lists Apache 2.0 on its model card. Check the [available files](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview/tree/main) against your hardware before choosing a build.
 
 ## Choosing a deployment: first decide whether output parity matters
+
+<figure class="section-figure">
+  <img src="/images/clover-preview-sglang-document-edits-explainer-v2.svg" alt="Side-by-side rows identify SGLang as merged but without guaranteed identical tokens, Basalt as proposed with matched tokens in the reported comparison, and Strata as a separate fork." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Conditions reflect the December report; output parity and deployment maturity are different selection criteria. - Jurvix illustration.</figcaption>
+</figure>
 
 Diffuspace's Basalt result is especially useful for a small workstation. Its December report gives 175.3 tokens per second on structured output and 114.1 on mixed prompts on DGX Spark with its proposed runtime change. The team says the generated tokens matched its ordinary decoding path in that comparison. The SGLang path has a different caveat: its exact setting does not yet guarantee identical output tokens.
 

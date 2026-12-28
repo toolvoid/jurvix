@@ -3,8 +3,8 @@ title: "Leo developer reports 120.6 tokens/s on two Mac Studios"
 date: 2026-12-26T10:11:25.969+05:30
 summary: "Leo’s developer reports 120.6 tokens a second on two M5 Ultra Macs. Here’s how the test worked and why the download size differs from memory use."
 category: tools
-image: /images/leo-deepseek-flash-two-mac-studios-cover.png
-imageAlt: "Two small computers connected by a cable share a grid of model weights."
+image: /images/leo-deepseek-flash-two-mac-studios-cover-v2.webp
+imageAlt: "Two compact silver desktop computers connected by a luminous data stream."
 draft: false
 ---
 
@@ -21,6 +21,11 @@ Each Mac Studio had an M5 Ultra chip with 64 graphics cores and 256 GB of memory
 ![Each of two Macs holds about 160 GB of model weights. Both work together to produce a single response.](/images/leo-deepseek-flash-two-mac-studios-guide.svg)
 
 ## What does 120.6 tokens per second measure?
+
+<figure class="section-figure">
+  <img src="/images/leo-deepseek-flash-two-mac-studios-explainer-v2.svg" alt="A response timeline separates the unreported prompt-reading wait from an illustrative 3.7-second generation time for 448 tokens at 120.6 tokens per second. Aggregate 281 tokens per second across eight streams is shown separately." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Arithmetic using the independent developer’s stated decoding rate; actual end-to-end response time is not established. - Jurvix illustration.</figcaption>
+</figure>
 
 The developer used 40 prompts, from short inputs to roughly 16,600 tokens. The developer enabled the model’s thinking mode and set the temperature, a control for randomness, to 1.0. Each run generated 448 tokens. The reported rate covers the part where the system writes the reply. It includes speculative decoding, where the software proposes several possible next tokens and checks which ones it can keep.
 
@@ -39,6 +44,8 @@ The project also budgets roughly 33 GB of extra memory per machine beyond the we
 The project documents this specific pair of Macs and requires building the software from source. If you have a different Mac, the published numbers give you no reliable way to predict its speed.
 
 Leo’s own code is available under either [Apache 2.0](https://github.com/cr0sh/leo-public/blob/main/LICENSE-APACHE) or [MIT](https://github.com/cr0sh/leo-public/blob/main/LICENSE-MIT). DeepSeek distributes the model weights separately under MIT. The December test is an independent developer’s work. DeepSeek’s model card covers the model itself.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

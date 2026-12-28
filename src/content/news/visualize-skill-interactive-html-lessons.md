@@ -3,8 +3,8 @@ title: "How the Visualize skill turns a prompt into an HTML lesson"
 date: 2026-12-26T10:03:59.561+05:30
 summary: "The open-source Visualize skill lets a coding assistant make interactive lessons. A two-slot memory puzzle shows how to check what it teaches."
 category: tools
-image: /images/visualize-skill-interactive-html-lessons-cover.png
-imageAlt: "Three colourful letter tiles compete for two slots in an illustrated memory tray."
+image: /images/visualize-skill-interactive-html-lessons-cover-v2.webp
+imageAlt: "Colorful puzzle blocks moving between two memory trays in front of a glass panel."
 draft: false
 ---
 
@@ -21,6 +21,11 @@ A skill is a set of instructions and supporting files that an AI assistant can u
 The project offers different views for different questions. Its [jet engine example](https://aaryan1524.github.io/Visualize/lessons/turbofan-studio.html) lets a reader explore a machine in three dimensions. For a rule about memory, a few tiles that move after each choice can tell you more than a detailed picture of a computer.
 
 ## Try predicting the next step
+
+<figure class="section-figure">
+  <img src="/images/visualize-skill-interactive-html-lessons-explainer-v2.svg" alt="Two cache sequences compare A,B,A,C where B is evicted and A remains, versus A,B,B,C where A is evicted and B remains." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Worked rule comparison from the article; not evidence that a generated lesson was run. - Jurvix illustration.</figcaption>
+</figure>
 
 A **cache** is a small space that keeps things handy so you can get them back quickly. One way to make room is to remove whatever you used least recently. Developers call this rule LRU, short for least recently used.
 
@@ -41,6 +46,8 @@ This is a worked example of the rule. Jurvix hasn’t run the prompt or tested t
 You can explore the public examples in a browser. To make your own, the [project’s setup guide](https://github.com/Aaryan1524/Visualize#install) lists [Node.js 24 or later](https://nodejs.org/en/download) and a compatible coding assistant such as Claude Code or Codex. It recommends Chrome or Chromium for browser checks.
 
 The project uses the MIT licence. Your assistant may have its own usage charges. If you’re preparing a lesson for class, check the explanation against your course material and try a case where you already know the answer.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

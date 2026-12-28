@@ -3,8 +3,8 @@ title: "Meta Muse on WhatsApp: India's CCI complaint explained"
 date: 2026-12-24T22:55:49+05:30
 summary: "An Indian nonprofit wants WhatsApp reopened to rival AI assistants. The complaint asks for a temporary restriction on Muse if rivals remain excluded."
 category: industry
-image: /images/meta-muse-whatsapp-india-cci-complaint-cover.png
-imageAlt: "One assistant inside a WhatsApp-style chat window and three rivals across a dashed line."
+image: /images/meta-muse-whatsapp-india-cci-complaint-cover-v2.webp
+imageAlt: "Chat bubbles at a gate sit beside a scale symbolizing competition concerns."
 source: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
 sourceName: TechCrunch
 draft: false
@@ -37,6 +37,11 @@ A shop can use AI to answer “Where’s my order?” as an incidental part of s
 ![In India, a third-party general assistant faces restrictions. A shop using AI for order support may qualify.](/images/meta-muse-whatsapp-india-cci-complaint-rule.svg)
 
 ## Why could this be a competition problem?
+
+<figure class="section-figure">
+  <img src="/images/meta-muse-whatsapp-india-cci-complaint-explainer-v2.svg" alt="The reported reach of more than 500 million WhatsApp users in India is distinguished from the separate competition questions of market definition, dominance and possible abuse of restrictions." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Illustrative questions from the article’s competition-law explanation, not a finding that Meta violated Indian law. - Jurvix illustration.</figcaption>
+</figure>
 
 WhatsApp has more than 500 million users in India, according to [Reuters](https://www.straitstimes.com/asia/south-asia/whatsapp-hit-with-india-antitrust-scrutiny-over-its-blocking-of-rival-ai-agents). That figure measures WhatsApp’s reach. We could verify neither a count of Indian Muse users nor search demand for Muse.
 
@@ -85,3 +90,4 @@ The page lists no India rate or access date. In Brazil, the table describes Meta
 
 *AI assistance disclosure: this article was researched and drafted with AI help and checked against the sources linked here. The illustration was created with AI assistance. The filing is confidential. The account here relies on Reuters and TechCrunch reporting.*
 
+*Cover: AI-generated editorial illustration by Jurvix.*

@@ -5,8 +5,8 @@ updated: 2026-12-27
 summary: "Moonshot's Kimi K3.2 Flash is now listed on Vercel AI Gateway, with lower token prices and a one-million-token context window."
 category: models
 draft: false
-image: /images/kimi-k3-2-flash-cover.png
-imageAlt: "Illustration of an efficient AI model balancing work and cost."
+image: /images/kimi-k3-2-flash-cover-v2.webp
+imageAlt: "A luminous comet-like stream crosses a digital conversation network."
 ---
 
 Moonshot AI announced Kimi K3.2 Flash on December 22. The new model is designed for everyday tasks where speed and cost matter more than squeezing out the strongest possible answer.
@@ -43,6 +43,11 @@ At the same rates, adding 1,000 billable output tokens to every response adds $0
 
 ## How much could nine cache hits save?
 
+<figure class="section-figure">
+  <img src="/images/kimi-k3-2-flash-explainer-v2.svg" alt="Stacked cost bars compare ten fully uncached handbook runs totaling 42 cents with one uncached run and nine fully cached repeat inputs totaling 15.54 cents. Output cost stays at 12 cents." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Illustrative best-case arithmetic using published gateway rates; actual cache eligibility and billing must be checked. - Jurvix illustration.</figcaption>
+</figure>
+
 Take a hypothetical app that processes the same 100,000-token handbook ten times and generates 10,000 output tokens on each run. At the announced Gateway rates, each uncached run costs $0.030 for input plus $0.012 for output. Ten runs come to **$0.42**.
 
 If the first input is uncached and the next nine qualify in full for the cached rate, each repeat costs $0.0006 for input and $0.012 for output. The total falls to **$0.1554**. The $0.2646 difference comes entirely from input reuse.
@@ -65,6 +70,8 @@ Independent testing by [Artificial Analysis](https://artificialanalysis.ai/model
 The official post warns that Flash can use too many words, spend too long thinking on maximum effort, and sometimes explore files outside the intended task. Moonshot recommends Low or High reasoning effort for ordinary work, reserving the maximum setting for difficult tasks.
 
 Moonshot has promised downloadable weights in the coming weeks without specifying a firm date. The Gateway prices above apply to hosted use.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

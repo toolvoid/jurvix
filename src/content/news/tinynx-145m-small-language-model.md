@@ -3,8 +3,8 @@ title: "TinyNX 145M is a small AI model built on 59B tokens"
 date: 2026-12-27T09:38:13+05:30
 summary: "TinyNX Labs released a 145-million-parameter base model on December 24. Its model card reveals how it was trained and what local users need to know."
 category: models
-image: /images/tinynx-145m-small-language-model-cover.png
-imageAlt: "A tiny illustrated model chip sits in front of three stacks of training data under a soft spotlight."
+image: /images/tinynx-145m-small-language-model-cover-v2.webp
+imageAlt: "A miniature neural-network core sits inside a compact computing device."
 draft: false
 ---
 
@@ -12,7 +12,7 @@ TinyNX Labs has released TinyNX 1.0 145M, a small language model with around 145
 
 The developer says that the model consumed **59 billion tokens** during four days of training on one NVIDIA RTX PRO 6000 graphics card with 96 GB of memory. The point for local AI developers is not that large models have become obsolete. It is that a very small model is available to experiment with for narrow tasks.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## What does 145 million parameters mean?
 
@@ -39,6 +39,11 @@ The developer reports a mean score of 48.48 across five tests, including HellaSw
 The [release post](https://huggingface.co/posts/Enderchef/730316182330183) compares TinyNX with several other compact models, but those comparisons are developer-reported. Jurvix has not independently benchmarked the model.
 
 ## Local use and code permissions
+
+<figure class="section-figure">
+  <img src="/images/tinynx-145m-small-language-model-explainer-v2.svg" alt="Two five-test hypothetical score charts show model A scoring 50 on every test and model B scoring 90, 10, 50, 50 and 50. Both have a mean of 50." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This example illustrates why a benchmark mean can conceal weaknesses important to a narrow application. - Jurvix illustration.</figcaption>
+</figure>
 
 TinyNX is a **base model**, trained to predict the next piece of text. It is not an instruction-tuned chatbot trained to follow requests reliably. It may make up facts, repeat text and lose track of its context.
 

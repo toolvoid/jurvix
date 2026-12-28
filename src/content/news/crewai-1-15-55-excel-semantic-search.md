@@ -5,8 +5,8 @@ updated: 2026-12-28T12:29:46+05:30
 summary: "CrewAI 1.15.55 adds semantic search across Excel files. A returns log shows when a search by meaning helps and when the workbook still matters."
 category: tools
 draft: false
-image: /images/crewai-1-15-55-excel-semantic-search-cover.png
-imageAlt: "A magnifier over highlighted cells in a spreadsheet."
+image: /images/crewai-1-15-55-excel-semantic-search-cover-v2.webp
+imageAlt: "A magnifying lens highlights related rows in an illustrated spreadsheet."
 ---
 
 [CrewAI 1.15.55](https://github.com/crewAIInc/crewAI/releases/tag/1.15.55) adds a tool for finding information in Excel files by meaning. That could help a support team find complaints that describe the same fault in different words, especially when nobody assigned consistent issue codes.
@@ -37,13 +37,18 @@ For a monthly total, use the complete set of qualifying records and recalculate 
 
 ## What the tool needs to read a workbook
 
+<figure class="section-figure">
+  <img src="/images/crewai-1-15-55-excel-semantic-search-explainer-v2.svg" alt="A workbook on a local computer flows into a configured retrieval tool, which can use embedding and summarisation services and a vector database outside the workbook itself." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Local storage and processing architecture are different questions; default and configured provider choices matter. - Jurvix illustration.</figcaption>
+</figure>
+
 The [versioned documentation](https://github.com/crewAIInc/crewAI/blob/1.15.55/docs/edge/en/tools/file-document/xlsxsearchtool.mdx) describes two ways to initialise it: attach a particular workbook at setup, or supply the workbook when the agent calls the tool. For a department that processes a fixed returns report, the first option avoids having to choose a file for each question.
 
 There is another detail worth checking before connecting company records. The documented default uses OpenAI services for embeddings and summarisation; the embedding provider and vector database can be configured. Local storage of the original file does not by itself establish that its contents remain on the computer during indexing and search.
 
 A useful deployment decision is therefore whether the workbook contains information that may be sent to the configured provider. A test workbook with fabricated customer details is a better starting point than a genuine customer database. Confirm the access controls and retention terms for the actual configuration, and keep exact arithmetic in spreadsheet formulas or a database query where the input set can be audited.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

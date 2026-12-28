@@ -3,8 +3,8 @@ title: "ChatGPT for Financial Services gets GPT-6.3 Astra"
 date: 2026-12-24T22:55:49+05:30
 summary: "OpenAI upgraded its finance product on December 22. Here is what is new, what the test scores show and who can actually get it."
 category: tools
-image: /images/chatgpt-financial-services-gpt-6-3-astra-cover.png
-imageAlt: "Finance AI: check the evidence. A magnifying glass connects source documents to a checked report."
+image: /images/chatgpt-financial-services-gpt-6-3-astra-cover-v2.webp
+imageAlt: "A magnifying lens inspects financial evidence and spreadsheet-like records."
 source: https://openai.com/index/chatgpt-financial-services-updates/
 sourceName: OpenAI
 draft: false
@@ -33,6 +33,11 @@ The new pieces:
 Ready-made specialist methods, such as discounted cash flow or pitch-deck skills, are [not bundled](https://help.openai.com/en/articles/20001613-setting-up-and-using-chatgpt-for-financial-services). Teams have to set up and test their own.
 
 ## Why financial search is the interesting part
+
+<figure class="section-figure">
+  <img src="/images/chatgpt-financial-services-gpt-6-3-astra-explainer-v2.svg" alt="Two bars compare 120,000 prior-year paid shipments with 132,000 current shipments including 12,000 free samples. Excluding those samples yields 120,000 paid current shipments." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This fictional footnote exercise illustrates consistent financial definitions; it is not investment analysis or an Astra benchmark. - Jurvix illustration.</figcaption>
+</figure>
 
 OpenAI says its models spend more time processing and summarising financial documents before anyone searches them. The new index uses the infrastructure behind ChatGPT web search. OpenAI also trained Astra to reconcile evidence across documents.
 
@@ -90,3 +95,4 @@ For a team reviewing a draft workbook, practical checks include recording the so
 
 *AI assistance disclosure: AI tools helped draft and edit this article and check the linked sources. This review used published materials without hands-on access to the plan or independent benchmark runs. The shipment example is fictional. This article provides product information and does not offer investment advice.*
 
+*Cover: AI-generated editorial illustration by Jurvix.*

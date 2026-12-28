@@ -3,8 +3,8 @@ title: "DeClaude Boycott: Who Gets Access to Claude’s Research Tools?"
 date: 2026-12-24T22:55:49+05:30
 summary: "Some researchers say they cancelled Claude subscriptions. The DeClaude debate centres on who gets research access, when users get a warning and who keeps the data."
 category: industry
-image: /images/declaude-boycott-claude-research-limits-cover.png
-imageAlt: "A chip routes a signal along two paths beside the words #DeClaude and Why some developers are walking away."
+image: /images/declaude-boycott-claude-research-limits-cover-v2.webp
+imageAlt: "An open research notebook and a locked document symbolize differing access."
 source: https://www.anthropic.com/news/expanding-safeguards-ai-research
 sourceName: Anthropic’s December 18 research policy
 draft: false
@@ -72,6 +72,11 @@ Anthropic [says it excludes commercial inputs and outputs from model training by
 
 ## Preserving the conditions of a research project
 
+<figure class="section-figure">
+  <img src="/images/declaude-boycott-claude-research-limits-explainer-v2.svg" alt="Two hypothetical work items, chart editing and feedback on a training method, are tested individually with non-sensitive material. Each record keeps the task and model that answers." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A comparison design from the article, not advice to bypass model safeguards or a test of the service. - Jurvix illustration.</figcaption>
+</figure>
+
 The published announcement describes restrictions by research task and model. It identifies no India-specific pretraining rule.
 
 India’s [December 22 government review](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353332&lang=2&reg=48) reports that nine startups had put 15 foundation models on [AIKosh](https://aikosh.indiaai.gov.in/). A team building a new language model has a different stake in this policy from a student using Claude to build a website. Anthropic says ordinary coding falls outside the intended scope of the pretraining filter, though mistakes are possible.
@@ -79,3 +84,5 @@ India’s [December 22 government review](https://www.pib.gov.in/PressReleasePag
 Before renewing a subscription, a research group can test a representative task using non-sensitive material and record which model answered. A team handling client data can ask its administrator to confirm the retention terms for the workspace it will actually use. Those checks give both teams a concrete basis for deciding whether to stay.
 
 Take two colleagues working on the same paper. One needs help cleaning up a chart. The other wants feedback on a new training method. Record those tasks separately when comparing model access. A successful chart edit says little about whether the group can still complete the research step at the centre of the dispute.
+
+*Cover: AI-generated editorial illustration by Jurvix.*

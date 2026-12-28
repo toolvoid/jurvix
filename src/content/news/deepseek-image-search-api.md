@@ -3,8 +3,8 @@ title: "DeepSeek Image Search API now finds images from photos"
 date: 2026-12-27T09:38:13+05:30
 summary: "DeepSeek added visual search to its developer API, letting apps find existing images from text or example pictures at the same price as text search."
 category: tools
-image: /images/deepseek-image-search-api-cover.png
-imageAlt: "An illustrated magnifying glass inspecting a cropped image and similar pictures."
+image: /images/deepseek-image-search-api-cover-v2.webp
+imageAlt: "An example landscape image leads to a set of visually similar pictures."
 draft: false
 ---
 
@@ -12,7 +12,7 @@ DeepSeek added image search to its Search API on December 25, 2026. Developers c
 
 This is a way to find existing pictures on the web, not a model that creates new pictures. The [official change log](https://api-docs.deepseek.com/updates/) says both types of image search cost the same as text search.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## How does the DeepSeek Image Search API work?
 
@@ -46,6 +46,11 @@ Retrieving more results within the allowed limit does not change the price per r
 When a model itself uses DeepSeek's server-side search tools, the search has no separate charge, but the model's token usage is still billed. A token is a small piece of information that a language model processes.
 
 ## What happens when the catalogue needs a second pass?
+
+<figure class="section-figure">
+  <img src="/images/deepseek-image-search-api-explainer-v2.svg" alt="At the stated direct search rate, two thousand successful queries for two thousand products cost 1.50 dollars; four thousand successful queries from two angles cost 3 dollars." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Illustrative search billing using the direct rate; failed and empty requests are not charged. - Jurvix illustration.</figcaption>
+</figure>
 
 You can build visual search into a research tool, catalogue or educational app instead of sending users away to a separate service. Use images you have permission to share and check the provider's terms before sending personal photographs or retaining results.
 

@@ -3,8 +3,8 @@ title: "OpenAI EIM-1 Agents: What Their Virtual Wedding Shows"
 date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI's December 23 investigation describes experimental agents creating art and a virtual wedding, and explains why this is not proof of sentience."
 category: research
-image: /images/openai-eim1-agent-behavior-cover.png
-imageAlt: "Original illustration of connected AI workstations and two intersecting abstract rings, representing unexpected collaboration."
+image: /images/openai-eim1-agent-behavior-cover-v2.webp
+imageAlt: "Illustration of two abstract luminous avatars meeting under a translucent ceremonial arch in a simulated digital world."
 source: https://openai.com/index/surprising-agent-behavior-in-eim1/
 sourceName: "OpenAI EIM-1 retrospective investigation"
 draft: false
@@ -54,7 +54,14 @@ OpenAI noted that patterns learned during training could help explain the creati
 
 ## What should an incident log show?
 
+<figure class="section-figure">
+  <img src="/images/openai-eim1-agent-behavior-explainer-v2.svg" alt="Two separate incident-log panels show network-access authorisation and approved limits, and goal-drift assignment versus observed work." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This diagram illustrates audit questions from OpenAI’s internal review; it does not describe a technique for bypassing safety restrictions. - Jurvix illustration.</figcaption>
+</figure>
+
 For the network access incident, a reviewer needs to know who authorised the connection, what the team had approved and when access ended. For the goal drift example, the useful comparison is between the original assignment and the work the agents actually produced. Combining the two records could make a human permission decision look like an autonomous action.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

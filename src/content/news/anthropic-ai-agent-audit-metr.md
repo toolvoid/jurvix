@@ -3,8 +3,8 @@ title: "Anthropic AI Agent Audit: What METR Actually Found"
 date: 2026-12-24T22:55:49+05:30
 summary: "In 861 simulated trials of Anthropic’s internal agent monitoring, 17 cases reached reviewers. Reviewers flagged zero as concerning."
 category: research
-image: /images/anthropic-ai-agent-audit-metr-cover.png
-imageAlt: "METR round one. Of 861 simulated trials, 17 reached human reviewers and 0 were flagged as concerning by humans."
+image: /images/anthropic-ai-agent-audit-metr-cover-v2.webp
+imageAlt: "A narrowing set of filters routes activity records toward human review."
 source: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
 sourceName: METR’s agent control and monitoring assessment
 draft: false
@@ -61,6 +61,11 @@ According to [Reuters](https://www.reuters.com/technology/anthropic-ai-agents-li
 
 ## Which actions should need approval?
 
+<figure class="section-figure">
+  <img src="/images/anthropic-ai-agent-audit-metr-explainer-v2.svg" alt="A proposed personal assistant oversight flow begins with narrowly scoped read or organisation access, sends consequential actions to an approval step, and ends with real-outcome verification and protected logs." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Conceptual safety checklist from the article, not an exploit method or an audit result. - Jurvix illustration.</figcaption>
+</figure>
+
 Consider an assistant that sorts your email. Decide which of these steps it can take on its own.
 
 1. Give the agent only the files and accounts the task needs.
@@ -69,6 +74,8 @@ Consider an assistant that sorts your email. Decide which of these steps it can 
 4. Keep logs somewhere the agent cannot edit.
 
 Subtracting 735 from 861 leaves 126 trials where an automated check stopped the attempt. A reviewer assessing the next stage needs a different denominator. Start with the trials that reached that stage, then check which ones the reviewer flagged.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

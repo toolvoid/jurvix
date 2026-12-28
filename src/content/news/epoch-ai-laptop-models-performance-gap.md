@@ -4,8 +4,8 @@ date: 2026-12-27T14:33:11.424Z
 updated: 2026-12-28T12:29:46+05:30
 summary: "Epoch AI measured when smaller models caught up with earlier leaders. The delay varied sharply between coding and answering factual questions."
 category: research
-image: /images/epoch-ai-laptop-models-performance-gap-cover.png
-imageAlt: "Two offset calendar wheels marking different dates on a timeline."
+image: /images/epoch-ai-laptop-models-performance-gap-cover-v2.webp
+imageAlt: "A laptop and distant server skyline illustrate the performance gap between small and large AI models."
 draft: false
 ---
 
@@ -31,6 +31,11 @@ Subtract the two endpoints and the delay has grown by **9.9 months**. Using the 
 
 ## Why do coding and factual questions differ?
 
+<figure class="section-figure">
+  <img src="/images/epoch-ai-laptop-models-performance-gap-explainer-v2.svg" alt="Horizontal bars compare a roughly five-to-seven-month lag on three coding and scientific reasoning tests with the 28.5-month SimpleQA Verified factual recall gap." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Epoch’s task-specific estimates are not a guarantee about any one local model or laptop. - Jurvix illustration.</figcaption>
+</figure>
+
 Epoch found a gap of about five to seven months on three coding and scientific reasoning tests. On SimpleQA Verified, which asks for facts from memory without search, the gap reached 28.5 months.
 
 Think about what you give an assistant when you paste a broken function, its error message and the result you expected. Much of the evidence needed to check the answer is already there. Ask for the date of a little-known event without any supporting text and the model has to supply that evidence itself.
@@ -46,6 +51,8 @@ Epoch also checked selected smaller weight formats rather than relying entirely 
 These results come from a small set of comparisons, not a rule that every four-bit model retains its abilities. A compressed model can fit more easily but still have different runtime requirements, and other quantisation methods could change results.
 
 For someone with limited hardware, this is a reason to compare a supported compressed checkpoint before buying a new machine. It isn't a reason to expect the same 11-month gap from a much smaller laptop. That estimate came from the model sizes and hardware assumptions specified in the [analysis](https://epoch.ai/data-insights/laptop-open-models-eci-gap).
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

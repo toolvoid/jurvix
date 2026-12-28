@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Dify’s new beta connects coding assistants to a workspace. Here’s how approvals work and why teams upgrading their own servers need to check paused jobs."
 category: tools
-image: /images/dify-1-21-1-claude-code-codex-cover.png
-imageAlt: "A pointer moves a block between two steps on a canvas."
+image: /images/dify-1-21-1-claude-code-codex-cover-v2.webp
+imageAlt: "Two conceptual coding assistants work on a draft application awaiting review."
 draft: false
 ---
 
 Dify’s [December 25, 2026 release](https://github.com/langgenius/dify/releases/tag/1.21.1) lets developers use Claude Code or Codex to build and test an app inside a connected workspace. People can review changes in a draft before approving publication.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 For teams running [Dify](https://github.com/langgenius/dify) on their own servers, version 1.21.1 also changes how the system saves unfinished work. The order in which you update machines matters.
 
@@ -34,6 +34,11 @@ Then supply a phone number but no order number. If the workflow mistakes one for
 Another feature called Point and Talk lets you point to a part of the canvas and describe an edit by voice or text.
 
 ## Why does upgrade order matter?
+
+<figure class="section-figure">
+  <img src="/images/dify-1-21-1-claude-code-codex-explainer-v2.svg" alt="Diagram shows an upgraded 1.21.1 worker writing a version 4 pause record that an old 1.21.0 worker cannot resume, with the documented drain-old-work recommendation." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The checkpoint compatibility issue affects paused workflows, regardless of whether the AI assistant integration is used. - Jurvix illustration.</figcaption>
+</figure>
 
 A workflow waiting for a reply saves its place in a record called a checkpoint. A background program called a worker picks up the job when the reply arrives.
 

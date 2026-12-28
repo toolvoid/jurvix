@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Minico M1.1 comes in browser and desktop builds. Here’s what the smallest download leaves out and how to judge whether the model fits your device."
 category: models
-image: /images/minico-m1-1-gguf-onnx-browser-cover.png
-imageAlt: "A small memory chip resting inside a browser window with four storage bars."
+image: /images/minico-m1-1-gguf-onnx-browser-cover-v2.webp
+imageAlt: "A small abstract model chip fits within two compact computing devices."
 draft: false
 ---
 
 The smallest [Minico M1.1 desktop file](https://huggingface.co/Mincofficial/Minico-M1.1-GGUF) weighs just **229 MB**. If you want to open the model in a browser, the developer recommends a different download that’s more than twice as large.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The first [GGUF](https://huggingface.co/Mincofficial/Minico-M1.1-GGUF/commits/main) and [ONNX](https://huggingface.co/Mincofficial/Minico-M1.1-ONNX/commits/main) uploads appeared shortly after 3:10 am in India on December 26, 2026. The repositories record December 25 in UTC. Both offer versions of a 350-million-parameter language model based on Liquid AI’s LFM2.5-350M.
 
@@ -44,6 +44,11 @@ Read the LFM Open License terms linked from the [model repository](https://huggi
 The 379 MB Q8_0 file takes 150 MB more than the 229 MB Q4_K_M file. Keeping both for comparison requires 608 MB of storage before you count the program itself. On a phone, check the free space again after the first download.
 
 ## Read the agreement test before choosing the smallest file
+
+<figure class="section-figure">
+  <img src="/images/minico-m1-1-gguf-onnx-browser-explainer-v2.svg" alt="Panels compare browser-oriented q8 ONNX download size 510 MB and next-token agreement 97.2 percent with q4 size 294 MB and agreement 90.6 percent." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Reported agreement with the PyTorch reference is not a test of factual correctness or real browser speed. - Jurvix illustration.</figcaption>
+</figure>
 
 The ONNX card's comparison used six prompts and 705 output tokens with ONNX Runtime on a CPU. It checked whether the selected token matched the PyTorch reference. Even the full-precision ONNX file achieved 97.2% agreement, rather than 100%, in that test.
 

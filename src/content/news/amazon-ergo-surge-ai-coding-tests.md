@@ -4,8 +4,8 @@ date: 2026-12-27T14:33:14.421Z
 updated: 2026-12-28T12:29:46+05:30
 summary: "Surge AI found a different result when it changed the coding task. Here’s how to compare a fix that passes tests with one a team would keep."
 category: models
-image: /images/amazon-ergo-surge-ai-coding-tests-cover.png
-imageAlt: "Two coding scorecards with arrows pointing in opposite directions."
+image: /images/amazon-ergo-surge-ai-coding-tests-cover-v2.webp
+imageAlt: "Two abstract code-review workspaces illustrate automated tests and practical review."
 draft: false
 ---
 
@@ -35,6 +35,11 @@ Amazon lists 1.1 trillion parameters in all, with 55 billion active at a time. T
 
 ## What would you pay per accepted patch?
 
+<figure class="section-figure">
+  <img src="/images/amazon-ergo-surge-ai-coding-tests-explainer-v2.svg" alt="Historic closed issues are tested by an assistant, then evaluated for passing tests and whether the reviewer’s prior concern was avoided. Cost is total spend divided by accepted patches." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The proposed evaluation measures the cost of usable work, not simply task-completion rate. - Jurvix illustration.</figcaption>
+</figure>
+
 Start with three closed issues where a reviewer asked for a second attempt. Give each assistant the original issue and code from before the fix. Hold the reviewer’s comments back.
 
 Count the working fixes first. Then check which ones also avoided the problem the reviewer spotted. Divide total spend by the number that passed both checks. You now have a cost for work the team could accept. Jurvix hasn’t run this comparison.
@@ -48,6 +53,8 @@ Do not average the two percentages. They describe results under distinct evaluat
 There is an infrastructure consideration in Amazon's numbers as well. Active parameters are only one part of a mixture-of-experts model's deployment budget; the weights of experts not selected for a particular token still need to be available to the serving system. A low active-parameter count can reduce per-token computation without making the whole model small enough to run on an ordinary laptop.
 
 For a team choosing a coding assistant, the useful question is not which model wins the largest number of leaderboards. It is which combination of correctness, review effort, latency and price applies to the team's own work.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

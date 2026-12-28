@@ -3,8 +3,8 @@ title: "AirDrop Security Flaw: Update Your iPhone and Mac"
 date: 2026-12-25T12:41:41+05:30
 summary: "Researchers showed AirDrop could be abused without a tap. Apple patched a related security flaw; here's how to update and reduce your exposure."
 category: tools
-image: /images/apple-airdrop-security-update-cover.png
-imageAlt: "Original generic phone, laptop and shield illustration representing security updates, not a real Apple product screenshot."
+image: /images/apple-airdrop-security-update-cover-v2.webp
+imageAlt: "Generic devices exchange nearby signals behind a protective shield."
 source: https://support.apple.com/en-us/150281
 sourceName: "Apple iOS and iPadOS security advisory"
 draft: false
@@ -30,6 +30,11 @@ Apple credits researchers from Substrate, OpenAI Codex Security, Anthropic Resea
 
 ## Has Apple fixed the issue?
 
+<figure class="section-figure">
+  <img src="/images/apple-airdrop-security-update-explainer-v2.svg" alt="Two defensive panels distinguish updating the receiving device to address the known flaw from an incident review requiring trusted support if prior compromise is suspected." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This is general defensive guidance derived from the article; it contains no exploit details or guarantee of device integrity. - Jurvix illustration.</figcaption>
+</figure>
+
 Apple's iOS and iPadOS 27.3.1 update addresses that underlying certificate-validation flaw; a [macOS Golden Gate 27.3.1 advisory](https://support.apple.com/en-us/150285) also lists it.
 
 Do not interpret one fix as a promise that every related security risk is gone. Calif separately reported that devices that were already compromised could still pose risks to other devices tied to the same account. Updating is essential, but it is not a complete incident-response plan if you think a device has already been compromised.
@@ -51,6 +56,8 @@ The researchers tested Contacts Only in their demonstration. That detail matters
 5. If you have a reason to suspect actual compromise, seek help from Apple or a trusted IT security professional. An update fixes known flaws but does not prove a previously affected device is clean.
 
 See Apple's [official iPhone update instructions](https://support.apple.com/en-in/118575) for the full process.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

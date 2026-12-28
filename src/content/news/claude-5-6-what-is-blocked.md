@@ -3,8 +3,8 @@ title: "Claude 5.6: What Is Blocked and Should You Care?"
 date: 2026-12-24T09:33:55+05:30
 summary: "Claude Opus 5.6 and Sonnet 5.6 are out with new limits. Here is what gets blocked and whether students and app builders are affected."
 category: models
-image: /images/claude-5-6-what-is-blocked-cover.webp
-imageAlt: "Claude 5.6: What gets blocked? Labels read Allowed and Switched."
+image: /images/claude-5-6-what-is-blocked-cover-v2.webp
+imageAlt: "A selective access gate separates different paths toward an abstract AI core."
 draft: false
 ---
 
@@ -118,9 +118,16 @@ Sonnet 5.6 is available on the free plan. Opus 5.6 requires a paid plan. In Anth
 
 ## How to report a mistaken refusal
 
+<figure class="section-figure">
+  <img src="/images/claude-5-6-what-is-blocked-explainer-v2.svg" alt="Two logging panels distinguish a declined request, which needs the responding model and displayed reason, from a wrong answer, which needs the input, expected output and actual result." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A safe comparison and reporting checklist; it does not suggest circumvention of any safeguard. - Jurvix illustration.</figcaption>
+</figure>
+
 If the assistant declines a request, record which model handled it and the reason shown on screen. If it answers but gets a calculation wrong, keep the input and expected result for comparison. Mixing those two outcomes into a single failure count makes it harder to tell whether a policy change affected the work.
 
 Anthropic offers verification programmes for security and life science teams. A team reporting a mistaken block can describe its legitimate goal without including private research material.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

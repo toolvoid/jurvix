@@ -4,8 +4,8 @@ date: 2026-12-27T14:33:09.425Z
 updated: 2026-12-28T12:29:46+05:30
 summary: "A 140-million-parameter model tags words in mixed Indian chats. New examples show where Hindi written in Latin letters can confuse it."
 category: models
-image: /images/indic-chat-wordlid-hinglish-language-tags-cover.png
-imageAlt: "Three word tiles with a coloured marker below each word."
+image: /images/indic-chat-wordlid-hinglish-language-tags-cover-v2.webp
+imageAlt: "Colourful segmented speech bubbles and a pattern-recognition prism evoke identifying different languages within a chat."
 draft: false
 ---
 
@@ -41,11 +41,18 @@ The model card lists Apache 2.0. The speech example illustrates a possible use o
 
 ## A smaller download has a language-specific trade-off
 
+<figure class="section-figure">
+  <img src="/images/indic-chat-wordlid-hinglish-language-tags-explainer-v2.svg" alt="The ONNX file goes from 563 MB to 142 MB. Reported word accuracy for full and eight-bit precision is 94.7 and 94.4 percent on chat mix, and 90.8 and 87.1 percent on COMI-LINGUA." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The developer’s two 1,000-example samples show different accuracy changes; this is not a pronunciation test. - Jurvix illustration.</figcaption>
+</figure>
+
 The [model card](https://huggingface.co/altslate/indic-chat-wordlid-small) offers two ONNX files. Its full-precision file is 563 MB; the eight-bit version is 142 MB. That is 421 MB less to download, a reduction of about 75%.
 
 The developer's comparison on the first 1,000 test-mix chat messages reports word accuracy of 94.7% for full precision and 94.4% for eight-bit. On a separate first-1,000-sentence sample of COMI-LINGUA, where Devanagari news text is common, the corresponding figures are 90.8% and 87.1%. That is a 3.7 percentage point difference on the latter sample.
 
 For a lightweight Hinglish messaging app, the smaller file may be worth evaluating first. A news or education app reading Devanagari has more reason to test the larger version. Those are distinct workloads, and the reported comparison cannot establish pronunciation quality in either; it measures the tags before a speech system uses them.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

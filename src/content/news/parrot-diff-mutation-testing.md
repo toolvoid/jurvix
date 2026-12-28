@@ -4,8 +4,8 @@ date: 2026-12-27T14:33:07.426Z
 updated: 2026-12-28T12:29:46+05:30
 summary: "Parrot 0.7.0 looks at changes in a pull request. A five-line local example shows why two green tests can still miss an error at a boundary."
 category: tools
-image: /images/parrot-diff-mutation-testing-cover.png
-imageAlt: "A green tick and a small bug sit on either side of a code change."
+image: /images/parrot-diff-mutation-testing-cover-v2.webp
+imageAlt: "Two passing test tokens sit beside a magnified altered block in an abstract code ribbon."
 draft: false
 ---
 
@@ -42,11 +42,18 @@ The [runner documentation](https://github.com/ghassan-gaidi/parrot/blob/main/doc
 
 ## What a surviving mutation can and cannot prove
 
+<figure class="section-figure">
+  <img src="/images/parrot-diff-mutation-testing-explainer-v2.svg" alt="Two hypothetical delivery fee objects with numeric values 10 and 0 both contain a fee field. A test checking only the field passes both; a test checking the expected value catches the changed result." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Fictional values show why a property assertion can detect an error that a structural assertion misses. - Jurvix illustration.</figcaption>
+</figure>
+
 A test suite can execute a line of code without checking the right property. Suppose a shop calculates the delivery charge and a test only checks that the returned object contains a field named fee. Returning the wrong amount still satisfies that assertion. A mutation that changes the amount can expose the missing check.
 
 There are other explanations for a surviving mutation. Two expressions may be equivalent over the inputs an application permits, or a test runner may not exercise the file targeted by the tool. Reviewers need to inspect the surviving change before treating it as a bug.
 
 Parrot's focus on changes in a pull request also has a practical trade-off: a smaller review scope can make this analysis more manageable in a large repository, but an unchanged test elsewhere can still be weak. The [project repository](https://github.com/ghassan-gaidi/parrot) includes case studies covering Rust, Python and TypeScript pull requests. The strongest reason to evaluate it is whether its findings lead to worthwhile assertions in a team's real tests. The simple comparison above demonstrates the underlying principle, not the tool's detection rate.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

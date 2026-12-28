@@ -5,8 +5,8 @@ updated: 2026-12-28T12:29:46+05:30
 summary: "SenseNova\u2019s two GGUF downloads share a vision file. Counting it once changes the storage budget for comparing both versions of the decision model."
 category: models
 draft: false
-image: /images/sensenova-decision-4b-gguf-q4-q8-cover.png
-imageAlt: "Two blocks of different widths sharing a vision module."
+image: /images/sensenova-decision-4b-gguf-q4-q8-cover-v2.webp
+imageAlt: "Two differently sized model-storage blocks share a single vision lens."
 ---
 
 [SenseNova released Decision 4B](https://huggingface.co/sensenova/SenseNova-Decision-4B) on December 23 and followed with two compressed GGUF versions on December 24. Anyone planning to compare both on a local machine can save about 672 MB of disk space by keeping a single copy of the shared vision file.
@@ -31,6 +31,11 @@ The smaller pair saves about a third of the larger pair’s storage. Those are f
 
 ## What would justify the extra 1.74 GB?
 
+<figure class="section-figure">
+  <img src="/images/sensenova-decision-4b-gguf-q4-q8-explainer-v2.svg" alt="A library shelf photograph and identical question are given to Q4 and Q8 checkpoints. Their decisions are compared and photographs with disagreements are inspected against the label." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A suggested local validation workflow, not a measured accuracy comparison. - Jurvix illustration.</figcaption>
+</figure>
+
 Imagine sorting photographs of library shelves into three groups, “label visible”, “label missing” and “unclear”. The last option lets the application deal with a photograph taken at an awkward angle.
 
 For a comparison, keep the same images, wording and option order. Record where the two versions disagree and check those photographs against the actual shelf labels. A change from “unclear” to a confident wrong answer matters more to a librarian than a small difference in probability that leaves the decision unchanged.
@@ -45,7 +50,7 @@ For someone running local AI on a laptop, the exact file size is a useful starti
 
 The two quantisations store numerical parameters at different levels of precision. A smaller file can reduce the storage and memory burden, but it does not establish equivalent accuracy. Conversely, Q8 is not automatically worth the extra memory if the application gets the same decisions on representative inputs. The publisher's [GGUF model cards](https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF-Q4) are the place to check supported runtimes and the intended input format, rather than assuming every GGUF-capable chat app understands the specialised output.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

@@ -4,8 +4,8 @@ date: 2026-12-25T12:41:41+05:30
 summary: "A new Ramulus preprint describes a team of AI agents reaching an exact geometry result and shows why persistent research memory and verification matter."
 category: research
 draft: false
-image: /images/ramulus-ai-research-agents-cover.png
-imageAlt: "Illustration of connected research claims branching into alternative paths."
+image: /images/ramulus-ai-research-agents-cover-v2.webp
+imageAlt: "Several abstract researcher nodes explore and verify a geometric problem."
 ---
 
 A research team has published a preprint about an AI system called Ramulus. Instead of asking one AI chatbot to solve a hard problem from start to finish, Ramulus lets different agents work on parts of the same research question over time.
@@ -36,6 +36,11 @@ If a line of reasoning fails, another agent can return to an earlier point and t
 *Diagram: Jurvix illustration of the concept, not an actual research-tree screenshot.*
 
 ## What mathematical problem did it study?
+
+<figure class="section-figure">
+  <img src="/images/ramulus-ai-research-agents-explainer-v2.svg" alt="Normalized length bars show a straight-line distance of one unit and the reported limiting worst-case Delaunay route of about 1.5935 units." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This illustrates the numerical stretch factor reported by the authors, not a solved or reconstructed geometric instance. - Jurvix illustration.</figcaption>
+</figure>
 
 A Delaunay triangulation connects points into triangles using a particular geometric rule. Imagine a map made from points that are joined by straight edges.
 
@@ -70,6 +75,8 @@ Next, calculate the shortest permitted route between the selected endpoints. Div
 That distinction gives a practical use for the two proof campaigns. Compare which intermediate claims each uses. If both depend on the same helper program, a mistake in that program could survive both attempts. A reviewer can start by implementing that check separately.
 
 Adding the two reported counts gives **210 agent tasks**. A task might cover a single intermediate step, so that sum tells us about the division of labour. Jurvix has not rerun the verification programs.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

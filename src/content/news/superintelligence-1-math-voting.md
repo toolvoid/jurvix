@@ -4,8 +4,8 @@ date: 2026-12-27T14:33:08.426Z
 updated: 2026-12-28T12:29:46+05:30
 summary: "The small model’s score rose to 23.58% with eight attempts and a vote. Its December update helps explain what one answer can tell a learner."
 category: models
-image: /images/superintelligence-1-math-voting-cover.png
-imageAlt: "Eight answer slips funnel into a single ballot box."
+image: /images/superintelligence-1-math-voting-cover-v2.webp
+imageAlt: "Eight illustrated answer slips gather around a ballot box and a geometric maths puzzle."
 draft: false
 ---
 
@@ -39,11 +39,18 @@ The [training repository](https://github.com/CyberTofue/Superintelligence-1) giv
 
 ## Small weights do not make repeated reasoning free
 
+<figure class="section-figure">
+  <img src="/images/superintelligence-1-math-voting-explainer-v2.svg" alt="A 100-question illustrative comparison shows 100 total attempts yielding around 19 correct answers, versus 800 attempts yielding around 24 correct with voting." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Approximation from reported 18.95% and 23.58% scores; no measured per-question latency is implied. - Jurvix illustration.</figcaption>
+</figure>
+
 A model with 72.9 million parameters would ideally require about 146 MB for 16-bit weights, before any software or conversation memory. Eight separate attempts can use the same loaded weights, but producing eight responses still requires additional processing. At equal response lengths, the generation work would be approximately eight times the single-attempt work, even if parallel execution changes the observed waiting time.
 
 The developer's results also imply an illustrative efficiency comparison: for 100 questions, about 19 would be correct in one attempt and about 24 with voting, based on the published percentages. That is roughly five additional correct answers for hundreds of extra attempts, assuming every question receives all eight.
 
 A researcher with a compact-model benchmark can decide whether this trade is worthwhile. A learner seeking reliable answers should not use the model name or small download as a substitute for evaluation and independent checking.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

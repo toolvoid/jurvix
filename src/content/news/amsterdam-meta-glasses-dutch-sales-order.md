@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "A Dutch interim ruling restricts sales of Meta glasses and the use of recordings for AI training. A daily penalty could apply from January 18."
 category: industry
-image: /images/amsterdam-meta-glasses-dutch-sales-order-cover.png
-imageAlt: "A camera lens embedded in a pair of glasses beside a privacy shield."
+image: /images/amsterdam-meta-glasses-dutch-sales-order-cover-v2.webp
+imageAlt: "Generic smart glasses beside a judicial gavel and a privacy shield on a desk, with a Dutch canal city behind."
 draft: false
 ---
 
 An Amsterdam judge barred sales of Meta’s camera glasses in the Netherlands on December 24, 2026. The [court’s announcement](https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden) also restricts how Meta can process recordings of people who live in the country for training AI models.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The two interim rulings matter for someone walking past a camera as much as for the person wearing it. A bystander may never have opened a Meta account or seen the choices the buyer made when setting up the glasses.
 
@@ -34,6 +34,11 @@ The sale restriction concerns the Dutch market. The training restriction concern
 For buyers abroad, this decision by itself creates no Europe-wide sales ban. The court describes the outcome as provisional. The parties can still pursue a full hearing.
 
 ## Has Meta already been fined €10 million?
+
+<figure class="section-figure">
+  <img src="/images/amsterdam-meta-glasses-dutch-sales-order-explainer-v2.svg" alt="A two-step diagram distinguishes the conditional 100,000-euro daily non-compliance payment starting January 18, 2027 from the maximum accumulation of 10 million euros." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The court summary sets out possible penalties; these amounts are not confirmation of an existing fine. - Jurvix illustration.</figcaption>
+</figure>
 
 No. The court says that from **January 18, 2027**, Meta faces a payment of €100,000 for each day it fails to comply, capped at €10 million. The maximum describes what could accumulate over time.
 

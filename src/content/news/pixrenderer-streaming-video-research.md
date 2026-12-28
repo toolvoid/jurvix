@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "PixRenderer turns rough scene guides into video. The team reports 46% lower memory use and explains which parts of its speed test are public."
 category: research
-image: /images/pixrenderer-streaming-video-research-cover.png
-imageAlt: "A wireframe coastal road turns into a coloured landscape inside layered frames."
+image: /images/pixrenderer-streaming-video-research-cover-v2.webp
+imageAlt: "Rough scene geometry becomes a series of detailed video frames."
 draft: false
 ---
 
 A game engine can draw a rough road and mark where the cars belong. [PixRenderer](https://enderfga.cn/PixRenderer) takes that outline and generates the appearance of a finished scene. Its authors say a change in how they handle frames cut memory use by **46%** in a comparison with their own earlier design.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The [research preprint](https://arxiv.org/abs/2612.41443) arrived on December 24, 2026 at 18:59 UTC. In India it was already 12:29 am on December 25. Developers looking at the public code should check which version produced the fastest demo before downloading anything.
 
@@ -32,6 +32,11 @@ Many video systems first squeeze frames into a compact representation and later 
 PixRenderer skips this component when generating video. It learns the structure from the reference and turns its internal calculations into pixels directly. The [project repository](https://github.com/Enderfga/PixRenderer) says the streaming setup ran 2.1 times as fast and used 46% less memory than the corresponding model with that component.
 
 ## Which version reached 25.65 frames per second?
+
+<figure class="section-figure">
+  <img src="/images/pixrenderer-streaming-video-research-explainer-v2.svg" alt="A row of twelve schematic frames illustrates about 39 milliseconds per frame at 25.65 fps, or about 468 milliseconds of frames per group." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Illustration combines a reported headline frame rate with the public grouping size to clarify timing; it is not a measured group-delivery delay. - Jurvix illustration.</figcaption>
+</figure>
 
 The paper reports that speed on two workstation graphics processors. The team says the eight-bit version behind that figure is missing from the current public package. A developer downloading the available files has a different setup.
 

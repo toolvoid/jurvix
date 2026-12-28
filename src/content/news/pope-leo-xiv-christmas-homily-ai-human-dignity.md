@@ -3,8 +3,8 @@ title: "Pope Leo XIV puts human dignity at the centre of AI debate"
 date: 2026-12-26T10:11:25.973+05:30
 summary: "In his December 25 Christmas Mass homily, Pope Leo XIV spoke about AI and asked listeners to consider the value of people who depend on others."
 category: industry
-image: /images/pope-leo-xiv-christmas-homily-ai-human-dignity-cover.png
-imageAlt: "A gold star shines over a small cradle framed by dark blue arches."
+image: /images/pope-leo-xiv-christmas-homily-ai-human-dignity-cover-v2.webp
+imageAlt: "Hands shelter a small human silhouette beside abstract technology patterns."
 draft: false
 ---
 
@@ -24,6 +24,11 @@ His example was a child too young to earn money, finish a task or demonstrate an
 
 ## What would that mean for someone using an AI service?
 
+<figure class="section-figure">
+  <img src="/images/pope-leo-xiv-christmas-homily-ai-human-dignity-explainer-v2.svg" alt="Diagram follows a hypothetical applicant with a name mismatch through an AI help desk repeating routine instructions to a proposed escalation for human review." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>This is Jurvix’s admissions example applying an ethical idea, not a specific Vatican rule or technical recommendation. - Jurvix illustration.</figcaption>
+</figure>
+
 Imagine a college using an automated help desk during admissions. It answers hundreds of routine questions quickly. One applicant needs help because a document lists a different spelling of their name. The system keeps sending the same instructions and marks the conversation complete.
 
 A manager checking response times might see a fast service. The applicant still needs someone to read the document and decide how to correct the record. A second question would reveal the difference. Could the student reach a person before the deadline?
@@ -35,6 +40,8 @@ That example is Jurvix’s way of applying the homily to an everyday situation. 
 The December 25 text offers an ethical argument. It names no AI company and sets no technical standard or compliance deadline. The Pope went on to connect disregard for human dignity with war, poverty and violence.
 
 For a reader assessing an AI tool, one practical question follows. When an unusual case takes longer than expected, who will take the time to hear it?
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

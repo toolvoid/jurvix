@@ -3,8 +3,8 @@ title: "NVIDIA Nano Code2Video builds films from editable code"
 date: 2026-12-27T09:38:13+05:30
 summary: "NVIDIA Research has shared a system that uses AI coding agents to build and render 3D films, including a 40-second rally demo with a real cost breakdown."
 category: tools
-image: /images/nvidia-nano-code2video-cover.png
-imageAlt: "An illustrated teal wireframe rally car turning into a rendered car inside a cinematic scene."
+image: /images/nvidia-nano-code2video-cover-v2.webp
+imageAlt: "A miniature rally scene emerges from editable wireframe geometry."
 draft: false
 ---
 
@@ -12,7 +12,7 @@ What if an AI-generated film came with the code used to build every scene? NVIDI
 
 The project was added to the public nanolize repository on December 24, 2026, in UTC. A documentation update on December 26 explains the harness and identifies GPT-6.3 Astra in the Rally in the Rain demonstration.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## How does NVIDIA Nano Code2Video work?
 
@@ -29,6 +29,11 @@ The [harness documentation](https://github.com/NVlabs/nanolize/blob/main/nano-co
 *Diagram by Jurvix, based on the NVIDIA Research workflow.*
 
 ## Why did a 40-second rally cost $4,518.60?
+
+<figure class="section-figure">
+  <img src="/images/nvidia-nano-code2video-explainer-v2.svg" alt="Four figures for the 40-second rally production: 515 recorded AI sessions, 6.281 billion model tokens, 731.30 allocated GPU hours, and 4,518.60 dollars estimated model usage charges." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Reported production accounting is specific to this example. The estimate does not include GPU charges. - Jurvix illustration.</figcaption>
+</figure>
 
 The [project's production table](https://github.com/NVlabs/nanolize#-nano-code2video) lists its Rally in the Rain example as a 40-second film, with 515 recorded AI sessions, about 6.281 billion model tokens and 731.30 allocated GPU hours.
 

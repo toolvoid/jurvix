@@ -3,8 +3,8 @@ title: "Claude 5.6 JSON Failures Can Still Cost You Money"
 date: 2026-12-25T12:41:41+05:30
 summary: "Claude 5.6 can return incomplete structured JSON and still bill developers. Learn how to catch the error before it reaches your app."
 category: tools
-image: /images/claude-5-6-json-billing-cover.png
-imageAlt: "Illustration of a JSON document and a billing warning."
+image: /images/claude-5-6-json-billing-cover-v2.webp
+imageAlt: "An incomplete structured-data document sits beside a symbolic billing coin."
 source: https://claude.com/changelog/structured-outputs-v2
 sourceName: "Anthropic structured outputs changelog"
 draft: false
@@ -62,9 +62,16 @@ Do not run tool calls from a failed response. Strict tool use is another way an 
 
 ## The missing currency in a receipt
 
+<figure class="section-figure">
+  <img src="/images/claude-5-6-json-billing-explainer-v2.svg" alt="A fictional receipt is converted into an extracted object containing a total but missing currency. The diagram routes the incomplete record to source review rather than assuming a currency or automatically posting a charge." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A business-rule validation example, not a measured rate of Claude schema failures. - Jurvix illustration.</figcaption>
+</figure>
+
 This is most relevant if you connect Claude to your software through the API. Ordinary users chatting for homework or writing do not have to change how they use the app because of this developer-facing schema change.
 
 Suppose a receipt reader gets a valid response containing a total but no currency. A program that fills in its usual currency could silently enter the wrong amount. Keep the original receipt and send the incomplete record for checking before posting a charge. An automatic retry adds another billable request and may return the same gap.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

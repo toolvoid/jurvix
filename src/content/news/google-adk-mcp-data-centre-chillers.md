@@ -4,8 +4,8 @@ date: 2026-12-26T10:11:25.970+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Google says its internal supply chain tool spotted a chiller shortage when delivered units still appeared available for a future data centre."
 category: tools
-image: /images/google-adk-mcp-data-centre-chillers-cover.png
-imageAlt: "A cooling fan and two inventory cards connected by a dotted line."
+image: /images/google-adk-mcp-data-centre-chillers-cover-v2.webp
+imageAlt: "A data-centre cooling plant with pipes and a glowing outline marking an absent chiller."
 draft: false
 ---
 
@@ -31,6 +31,11 @@ The distinction matters when a word like “available” has two meanings. A sup
 
 ## Who gets to change an order?
 
+<figure class="section-figure">
+  <img src="/images/google-adk-mcp-data-centre-chillers-explainer-v2.svg" alt="A simplified warehouse example starts with ten pumps, four assigned and six remaining. After one of the remaining pumps is delivered elsewhere, the available count must drop to five." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Hypothetical example of reconciliation and staff review, not Google’s actual pump or chiller inventory. - Jurvix illustration.</figcaption>
+</figure>
+
 Google says its internal system checks records and flags differences for people to review. It leaves the decision to change a plan with staff. The team also describes using AI to read messy notes and contracts while conventional code handles exact sums.
 
 Here’s a way to check a similar tool at work. Imagine a sheet with ten pumps, four already assigned. Ask for the six remaining units by serial number. Then mark one as delivered to another building. If the tool still offers six, you have a specific record to investigate.
@@ -44,6 +49,8 @@ Google says its planning data spans more than 100 sources across over a dozen sy
 Its technical account describes a shared catalogue that specifies authoritative tables, required filters and the order in which sources take precedence. Queries against structured records are checked before reaching BigQuery or Spanner. A separate path retrieves relevant contracts and extracts information into structured fields, which ordinary code can then aggregate.
 
 A smaller company does not need Google's infrastructure to apply the underlying principle. A warehouse with two tracking systems can define one rule for when a product counts as allocated, retain the unique serial number, and record the date of each data snapshot. A useful reconciliation report must show the records that disagree, not just an AI-generated total.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

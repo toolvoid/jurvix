@@ -3,8 +3,8 @@ title: "OpenAI's Three Review Agents: What Developers Get"
 date: 2026-12-25T12:41:41+05:30
 summary: "OpenAI's Agents API beta has three ready-made GitHub reviewers for code, test failures and security checks. Here is where each one fits."
 category: tools
-image: /images/openai-prebuilt-review-agents-cover.png
-imageAlt: "Three illustrated code, test and security review cards point to a human-checked report."
+image: /images/openai-prebuilt-review-agents-cover-v2.webp
+imageAlt: "Illustration of a code-review assembly line with a magnifying glass, test checklist and security shield."
 source: https://developers.openai.com/api/docs/guides/agents-api/configuration
 sourceName: "OpenAI Agents API configuration guide"
 draft: false
@@ -54,6 +54,11 @@ The templates are adjustable. Replacing instructions or tools can change the rev
 
 ## A read-only review with a known answer
 
+<figure class="section-figure">
+  <img src="/images/openai-prebuilt-review-agents-explainer-v2.svg" alt="The fictional shipping policy pays a delivery fee for orders 499 and lower and gives free delivery from 500. The changed rule incorrectly charges a fee at exactly 500, while results for 499 and 501 stay unchanged." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A local comparison of two rules using the article’s sample orders, not a measured OpenAI agent result. - Jurvix illustration.</figcaption>
+</figure>
+
 Consider a fictional shop repository. Its shipping policy gives free delivery on orders of ₹500 or more. A proposed edit changes the condition from `total >= 500` to `total > 500`. Existing tests check ₹499 and ₹501. Both still pass.
 
 | Order | Before the edit | After the edit |
@@ -69,6 +74,8 @@ The table follows from a local Node.js check of the two comparisons at ₹499, �
 ## How OpenAI bills a review
 
 Prebuilt agents still consume model tokens when they review code. API charges depend on the selected model and tools used. A large review that requires reading many files may generate more usage than a small change. Review [OpenAI's API pricing](https://developers.openai.com/api/docs/pricing) and set a budget before connecting an automated workflow.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

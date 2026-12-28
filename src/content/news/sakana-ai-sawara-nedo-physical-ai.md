@@ -4,14 +4,14 @@ date: 2026-12-26T22:00:00+05:30
 updated: 2026-12-28T12:29:46+05:30
 summary: "Sakana AI plans to study how agents predict what happens after an action. Japan’s NEDO selection outlines the work and what the team aims to evaluate."
 category: industry
-image: /images/sakana-ai-sawara-nedo-physical-ai-cover.png
-imageAlt: "A robotic arm considers two positions for a small block."
+image: /images/sakana-ai-sawara-nedo-physical-ai-cover-v2.webp
+imageAlt: "A robot arm observes an object and several projected future positions."
 draft: false
 ---
 
 [Sakana AI](https://sakana.ai/nedo-sawara/) announced on December 25, 2026 that Japan had selected its proposal to study physical AI. The researchers want to investigate how a machine can predict the consequences of an action before it moves.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 The [selection notice](https://www.nedo.go.jp/koubo/CD3_100447.html) comes from NEDO, Japan’s public technology development agency. The announcement describes research plans. It gives developers no new robot model to download.
 
@@ -36,6 +36,11 @@ Take a photograph of a closed drawer and another of an open drawer. The pictures
 The group plans to train two kinds of models from the beginning. One will use language to work as an agent. The other will learn how physical objects behave from real-world data. Sakana also wants AI agents to help researchers choose and run experiments.
 
 ## A test on an unfamiliar surface
+
+<figure class="section-figure">
+  <img src="/images/sakana-ai-sawara-nedo-physical-ai-explainer-v2.svg" alt="Two conceptual tabletop scenes keep the same box and push arrow, while switching the surface. The test would compare predicted and observed motion on the changed surface." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>No motion result is shown; this illustrates the controlled evaluation proposed in the article. - Jurvix illustration.</figcaption>
+</figure>
 
 The [research plan](https://www.nedo.go.jp/content/800078712.pdf) describes a staged approach. The team expects to evaluate small and medium-sized systems before increasing the scale. It also plans to communicate results through papers and benchmark tests.
 

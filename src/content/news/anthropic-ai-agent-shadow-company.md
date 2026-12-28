@@ -4,8 +4,8 @@ date: 2026-12-25T12:41:41+05:30
 summary: "An Anthropic lead compared its AI agents to a company ten times bigger than its staff. Here is what that number does and does not mean."
 category: industry
 draft: false
-image: /images/anthropic-ai-agent-shadow-company-cover.png
-imageAlt: "Illustration of a small group of people overseeing a much larger network of connected AI agents"
+image: /images/anthropic-ai-agent-shadow-company-cover-v2.webp
+imageAlt: "A symbolic office illustrates human workers and many digital agents."
 ---
 
 [Anthropic](https://www.anthropic.com/)'s Samuel Marks says the company now has a "shadow company" of AI agents about 10 times larger than its human staff. That does not mean 10 times more employees, or that people have been replaced. It is a picture of how much work now runs through software, and why someone still has to manage it.
@@ -36,6 +36,11 @@ The same report says about three-quarters of agents worked in teams of 10 or mor
 
 ## Are humans still in charge of the work?
 
+<figure class="section-figure">
+  <img src="/images/anthropic-ai-agent-shadow-company-explainer-v2.svg" alt="Bars show Anthropic’s reported October estimates of around 75 percent for analysis and building tasks at automation level 4 or above compared with 14 percent for deciding tasks." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Company estimates are approximate and have not been checked against human raters; task categories are not employee replacement counts. - Jurvix illustration.</figcaption>
+</figure>
+
 Anthropic's [December 21 research](https://www.anthropic.com/research/ai-changing-ai-research) looks at its AI research and development, not every job in the company.
 
 > **What is Automation Level 4?** A person gives the goal, AI completes most of the task, and the person supervises, corrects and approves. It uses a [scale defined by Epoch AI](https://epochai.substack.com/p/toward-an-onet-for-ai-r-and-d).
@@ -53,6 +58,8 @@ These are Anthropic's own estimates. The company calls the work-trace analysis a
 The independent evaluator METR published assessments on December 22 that found serious gaps in Anthropic's oversight. We covered that separately in our [METR audit explainer](https://jurvix.com/news/anthropic-ai-agent-audit-metr/).
 
 The October figures give about **8.1 concurrent agents per employee** (43,000 divided by 5,300). With that same workforce, a ten-to-one ratio would require 53,000 concurrent agents. The difference helps explain why it matters which platform and time period the speaker meant.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

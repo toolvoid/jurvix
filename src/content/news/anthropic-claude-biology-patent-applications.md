@@ -3,8 +3,8 @@ title: "Anthropic’s 8 Biology Patent Applications Explained"
 date: 2026-12-25T12:41:41+05:30
 summary: "Anthropic’s AI biology programme has disclosed patent applications tied to eight ideas. Here is what that means for researchers and open science."
 category: research
-image: /images/anthropic-claude-biology-patent-applications-cover.png
-imageAlt: "Eight highlighted dots among 270 research catalogue entries."
+image: /images/anthropic-claude-biology-patent-applications-cover-v2.webp
+imageAlt: "A microscope, molecular model and patent documents sit on an illustrated research desk."
 draft: false
 ---
 
@@ -37,6 +37,11 @@ An application is a request, not an approval. Jurvix has not verified the partic
 
 ## How far does the grant stretch?
 
+<figure class="section-figure">
+  <img src="/images/anthropic-claude-biology-patent-applications-explainer-v2.svg" alt="The programme’s 120,000-dollar cash grant is split into a hypothetical 100,000 for direct costs and the full 20,000 permitted indirect costs. A separate 100,000 in Claude usage credits is not cash." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>An illustrative budget at the indirect-cost cap; the rights and grant conditions require separate institutional review. - Jurvix illustration.</figcaption>
+</figure>
+
 The [programme terms](https://conjectures.claude.com/grant-terms) describe grants for selected projects: $120,000 in cash, including up to $20,000 in indirect costs, and $100,000 in Claude usage credits.
 
 Cash and usage credits are different. The latter cannot pay a researcher’s salary or buy laboratory supplies.
@@ -52,6 +57,8 @@ Suppose a university team wants to test one listed idea with a technique it has 
 The technology transfer office has a different question. Which part of the proposed experiment did the lab already own, and which part might overlap with a pending claim? Give the office the catalogue entry, a dated description of the lab’s existing method and the grant terms. Ask for a decision on publication and licensing before agreeing to a commercial partner’s exclusive rights request.
 
 The share in Nature’s review is about **3%** (8 divided by 270). That percentage measures ideas in the review, not the likelihood of approval. The lab still has to compare its chosen technique with the scope of any relevant application.
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

@@ -3,8 +3,8 @@ title: "US AI Chip Export Bill: Is It Law Yet? China Warns"
 date: 2026-12-24T22:55:49+05:30
 summary: "Congress passed S. 6088. As of December 24, no signature or veto was confirmed. China warned of countermeasures, and proposed chip checks could reach India."
 category: industry
-image: /images/us-ai-chip-export-bill-china-cover.webp
-imageAlt: "US and China beside an AI chip. Congress passed S. 6088. No signature or veto confirmed as of December 24."
+image: /images/us-ai-chip-export-bill-china-cover-v2.webp
+imageAlt: "Semiconductor shipments pass through a symbolic customs checkpoint."
 source: https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/xhtml/BILLS-119s6088enr.html
 sourceName: Enrolled text of S. 6088
 draft: false
@@ -45,6 +45,11 @@ Under [Article I, Section 7 of the U.S. Constitution](https://www.archives.gov/f
 
 ## What rules are already in effect?
 
+<figure class="section-figure">
+  <img src="/images/us-ai-chip-export-bill-china-explainer-v2.svg" alt="Two panels contrast the Remote Access Rule in effect from November 19, 2026 with S. 6088 presented December 21, whose enactment had not been confirmed at the article’s cutoff." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Status illustration based on the article’s stated cutoff, not a new current-law determination or legal compliance advice. - Jurvix illustration.</figcaption>
+</figure>
+
 The Commerce Department’s [Remote Access Rule](https://www.govinfo.gov/content/pkg/FR-2026-11-19/pdf/2026-23529.pdf) took effect on November 19, 2026. It already requires U.S. authorisation for some remote access to advanced compute and operates alongside existing controls on physical shipments. The provisions of S. 6088 described here are prospective. A future law and its implementing rules would determine what changes.
 
 ## How has China responded?
@@ -80,6 +85,8 @@ In practice:
 - **Prices.** Any supply or price impact would depend on the rules that actually take effect.
 
 Related company policy: [Claude 5.6 restrictions](https://jurvix.com/news/claude-5-6-what-is-blocked/).
+
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## Sources
 

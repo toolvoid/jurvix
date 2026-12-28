@@ -3,8 +3,8 @@ title: "Nature study estimates 128,193 fake citations in 2025"
 date: 2026-12-27T09:38:13+05:30
 summary: "A December 23 study found signs of AI-generated references spreading across research papers. Here is how the authors estimated their number."
 category: research
-image: /images/ai-hallucinated-citations-nature-study-cover.png
-imageAlt: "An illustrated research manuscript and magnifying glass expose a missing link among connected reference pages."
+image: /images/ai-hallucinated-citations-nature-study-cover-v2.webp
+imageAlt: "A magnifying lens inspects reference entries on illustrated research papers."
 draft: false
 ---
 
@@ -12,9 +12,14 @@ A paper can look convincing even when some of its references point to research t
 
 For students writing assignments or research papers with an AI assistant, the study is a reminder that a polished reference list is not evidence by itself.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 ## How did researchers estimate fake citations?
+
+<figure class="section-figure">
+  <img src="/images/ai-hallucinated-citations-nature-study-explainer-v2.svg" alt="A workflow shows researchers examining 111 million references, comparing titles and using the earlier unmatched-reference baseline to estimate the 128,193 rise in hallucinated citations in 2025." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The estimate is a population-level method rather than a list of proven AI-assisted manuscripts. - Jurvix illustration.</figcaption>
+</figure>
 
 A citation identifies an earlier work that a writer refers to, such as an academic study or a book. A hallucinated citation is a reference to a work that cannot be verified as real, rather than merely a badly formatted reference.
 

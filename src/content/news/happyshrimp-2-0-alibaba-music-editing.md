@@ -3,14 +3,14 @@ title: "HappyShrimp 2.0 adds music editing in Alibaba Cloud"
 date: 2026-12-26T22:00:00+05:30
 summary: "Alibaba Cloud lists HappyShrimp 2.0 in Beijing. Here’s how reference clips work, what files the model accepts and what to check before uploading."
 category: models
-image: /images/happyshrimp-2-0-alibaba-music-editing-cover.png
-imageAlt: "Three coloured sound waves meet at a mixing dial."
+image: /images/happyshrimp-2-0-alibaba-music-editing-cover-v2.webp
+imageAlt: "A reference waveform is transformed into a revised waveform in an illustrated music workspace."
 draft: false
 ---
 
 Alibaba Cloud added HappyShrimp 2.0 to its [Beijing region model list](https://help.aliyun.com/en/model-studio/newly-released-models) on December 25, 2026. You can describe a new piece of music, give the system examples or ask it to edit a recording.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Which option you choose affects what you need to upload. For a student film with original music, it’s worth deciding how much of the existing work you want to keep.
 
@@ -33,6 +33,11 @@ Alibaba accepts MP3 or WAV reference clips lasting ten seconds to ten minutes ea
 The guide lists stereo output at 44.1 kHz, meaning each of the two audio channels has 44,100 samples per second. You can get MP3 or WAV output. The format won’t tell you how the track fits the scene. Listen closely to the transition where the dialogue begins.
 
 ## Can you use it from India?
+
+<figure class="section-figure">
+  <img src="/images/happyshrimp-2-0-alibaba-music-editing-explainer-v2.svg" alt="Two schematic waveforms of a 30-second original instrumental cue mark a requested edit and the dialogue start, with unchanged areas retained for comparison." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A visual checklist from the article for comparing an owned source recording with an edited version, not an actual audio result. - Jurvix illustration.</figcaption>
+</figure>
 
 Alibaba lists China’s Beijing region for this service. The guide requires access and an API key there. A key lets software identify your account when it sends a request. This listing alone doesn’t establish that an Indian account can activate the service or use a nearby server.
 
