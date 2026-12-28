@@ -1,6 +1,7 @@
 ---
 title: "Dify 1.21.1 lets Claude Code and Codex edit draft apps"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Dify’s new beta connects coding assistants to a workspace. Here’s how approvals work and why teams upgrading their own servers need to check paused jobs."
 category: tools
 image: /images/dify-1-21-1-claude-code-codex-cover.png
@@ -39,6 +40,14 @@ A workflow waiting for a reply saves its place in a record called a checkpoint. 
 The new software writes version 4 checkpoints when a task pauses. Workers still running 1.21.0 can’t read them. During a gradual upgrade an old worker could pick up a new job and fail to resume it.
 
 Dify’s [upgrade instructions](https://github.com/langgenius/dify/releases/tag/1.21.1) say to let old workers finish their work before upgraded components can save a pause. If your app waits for human approval, include a pause and restart in your release checks.
+
+## Editing rights are not publishing rights
+
+An assistant connecting to a workflow builder can change more than the text of its prompts. It may modify the branch a customer follows, the model assigned to a task or the fields sent to another service. Those changes need a different review from a spelling correction.
+
+Keep a dated copy of the published workflow and use test messages in the draft. A useful record for an approval contains the changed nodes, the results of the same inputs on the old and new drafts, and any external systems affected. The person approving the release can then distinguish a better answer from a new side effect.
+
+The release's beta integration should also be considered separate from the background-worker compatibility change. A self-hosted team that does not want to connect a coding assistant still needs to read the checkpoint migration instructions. Upgrading the server and enrolling a new client are two different decisions.
 
 ## Sources
 

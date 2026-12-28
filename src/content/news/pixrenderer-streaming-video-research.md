@@ -1,6 +1,7 @@
 ---
 title: "PixRenderer cuts memory use in a streaming video test"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "PixRenderer turns rough scene guides into video. The team reports 46% lower memory use and explains which parts of its speed test are public."
 category: research
 image: /images/pixrenderer-streaming-video-research-cover.png
@@ -39,6 +40,14 @@ The repository lists a CUDA graphics processor with 24 GB of memory for streamin
 If you’re considering this for a live simulator, time how long you wait for the first visible change after steering. A smooth sequence once the frames begin arriving can still leave a noticeable delay after each turn.
 
 At 25.65 frames per second, the average interval between frames is about 39 milliseconds. The public streaming code sends groups of 12 frames. Even a system averaging that rate could deliver a group roughly every 468 milliseconds. This calculation illustrates the timing difference. The team used a different build for the headline result.
+
+## A reference gives artists more control, not a guarantee
+
+A useful distinction for an animator is between drawing the intended geometry and generating the appearance. With a reference-driven renderer, an artist can keep the layout of a scene in a separate asset and ask the generator to fill in the visuals. That can help when the path of an object matters more than its surface texture.
+
+For example, a five-second animation at 24 frames per second contains 120 frames. If the reference controls a moving object, compare the object's visible outline against that reference at several points rather than selecting the most attractive frame. A short animation can contain a convincing still image and still drift away from the planned movement.
+
+The project's available streaming package and its faster experimental demonstration are distinct. Anyone planning a production pipeline should measure latency and memory on the exact release they intend to use, including the text encoder and reference inputs, rather than treating the research headline as a hardware recommendation.
 
 ## Sources
 

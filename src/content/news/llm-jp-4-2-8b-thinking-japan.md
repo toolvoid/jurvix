@@ -1,6 +1,7 @@
 ---
 title: "Japan’s LLM-jp 4.2 improves scores at the same 8B size"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Japan’s National Institute of Informatics reports a higher score for its 8B thinking model. Here’s how to read the comparison with larger rivals."
 category: models
 image: /images/llm-jp-4-2-8b-thinking-japan-cover.png
@@ -41,6 +42,14 @@ A reviewer who reads Japanese can then check whether the dates stayed with the c
 The institute provides [downloadable weights](https://huggingface.co/llm-jp/llm-jp-4.2-8b-thinking/tree/main) under Apache 2.0. Before downloading, check the exact file format supported by your software and allow memory for the input as well as the model.
 
 For the two-deadline example, score four fields separately. Check both dates and both groups. A fluent answer that swaps the two groups can preserve every numeral while giving both applicants the wrong instructions.
+
+## The model family and its tokenizer
+
+The model card lists a 65,536-token context, 32 layers and 8,590,200,832 learned parameters for the dense 8B design. The commonly used 16-bit representation alone would require about 17.2 GB for its parameters, before the conversation and runtime overhead. A compressed edition could change that budget, but the figure is not proof that a particular quantised download exists.
+
+There is another compatibility detail: NII describes a chat format designed to work with the OpenAI Harmony response format, but the vocabulary is different from the one assumed by the openai-harmony library. The model card directs users to its own tokenizer. A tokenizer converts text into the numerical units the model expects.
+
+For a Japanese document application, using the wrong tokenizer or conversation format could invalidate a comparison before the model has even tried answering. Start with the supplied model files and template, then evaluate a real Japanese request instead of applying the combined leaderboard score to every language.
 
 ## Sources
 

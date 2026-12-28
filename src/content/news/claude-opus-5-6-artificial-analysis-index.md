@@ -1,6 +1,7 @@
 ---
 title: "Claude Opus 5.6 leads two different AI tests in December"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Artificial Analysis put Opus 5.6 first on its broad index and on a separate research test. Here’s how effort settings change the comparison."
 category: models
 image: /images/claude-opus-5-6-artificial-analysis-index-cover.png
@@ -37,6 +38,14 @@ Across 13 tasks, Opus 5.6 at maximum effort scored 1,987 on the benchmark’s El
 The agents worked on research problems supplied by the evaluators. The experiment gives no evidence that a deployed model can independently redesign and replace itself.
 
 For a purchasing decision, try two effort settings on the same small set of your own tasks. Count the answers that pass review and divide the total spend by that count. A low price per attempt can still get expensive when work needs repeating.
+
+## What the individual coding scores show
+
+Artificial Analysis published separate figures for the three tests where Opus 5.6 led at maximum effort: 73% on Terminal-Bench 4.1, 51% on FrontierCode-AA 2.0 and 92% on AutomationBench-AA. These test different kinds of work, so the gap between the percentages is not a ranking of how difficult an individual developer's task will be.
+
+The comparison also reports that Opus 5.6 at low effort scored 59 on the combined index, versus 55 for Opus 5.5 at maximum effort. The evaluator's cost per task was $1.42 and $12.22 respectively. For 100 tasks averaging those respective costs, the arithmetic would be $142 versus $1,222. This is an illustration based on the benchmark's workloads, not an estimate for a particular API customer.
+
+The report notes that list prices remained unchanged and attributes the cost difference to using fewer tokens per task. That makes workload and reasoning settings as relevant as the price per million tokens.
 
 ## Sources
 

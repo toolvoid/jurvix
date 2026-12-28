@@ -1,6 +1,7 @@
 ---
 title: "WorldFlow plans video movement before drawing the scene"
 date: 2026-12-27T14:33:06.427Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "WorldFlow uses one model for how a scene changes and another to render its appearance. The paper’s examples let readers compare several views of one event."
 category: research
 image: /images/worldflow-video-motion-before-detail-cover.png
@@ -37,6 +38,14 @@ The second stage turns those numbers into pictures using a compact image format 
 The [public code](https://github.com/KlingAIResearch/WorldFlow) describes a five-second video at 768 by 448 pixels and 24 frames per second. That makes 120 frames to inspect. The project calls for a CUDA graphics processor with support for BF16, a way of storing numbers in 16 bits.
 
 The [researchers’ evaluation](https://arxiv.org/html/2612.35523v1) measures generated clips. Two views can agree with one another and still describe an impossible movement. To assess physical accuracy, you’d need a separate record of how an object actually moved. Jurvix hasn’t run the video pipeline.
+
+## A second source of information for video evaluation
+
+A conventional colour video alone can conceal inconsistency. A glossy floor looks convincing in a single frame, but a depth sequence may reveal that it shifts relative to a stationary table as the camera moves. Optical flow is another form of evidence: it represents the apparent direction and amount of motion between frames.
+
+WorldFlow's intermediate world representations offer a way to derive those views alongside the visible video. The authors' paper explains why the representation and the compressed picture format serve different purposes: the former concentrates on scene structure while the latter carries the information needed to reconstruct appearance.
+
+For an animation workflow, it may be useful to examine the structural output before spending time polishing the finished frames. For a robotics or simulation research workflow, independently observed geometry and movement remain important comparison targets. The generated depth and motion views are model outputs, not measurements of a physical scene. A set of internally consistent predictions is not by itself a verified simulation.
 
 ## Sources
 

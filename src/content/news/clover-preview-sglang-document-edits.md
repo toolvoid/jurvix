@@ -1,6 +1,7 @@
 ---
 title: "Clover speeds up document edits in Diffuspace tests"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Diffuspace reports faster document edits with Clover on one H100. Its December update explains why free-form writing saw little change."
 category: tools
 image: /images/clover-preview-sglang-document-edits-cover.png
@@ -37,6 +38,14 @@ For Basalt the team published a compressed package of 19.77 GiB and described a 
 Take a document where only two fields should change. Compare completion times and check every other line for unintended changes. A quick answer loses much of its appeal if you need to proofread every line afterwards.
 
 The project lists Apache 2.0 on its model card. Check the [available files](https://huggingface.co/Diffuspace/Clover-35B-A3B-Preview/tree/main) against your hardware before choosing a build.
+
+## Choosing a deployment: first decide whether output parity matters
+
+Diffuspace's Basalt result is especially useful for a small workstation. Its December report gives 175.3 tokens per second on structured output and 114.1 on mixed prompts on DGX Spark with its proposed runtime change. The team says the generated tokens matched its ordinary decoding path in that comparison. The SGLang path has a different caveat: its exact setting does not yet guarantee identical output tokens.
+
+This matters for a document pipeline that compares a new answer with a reference. A speed-only test might favour an implementation that introduces small changes to text. A pipeline relying on exact output should record those differences as well.
+
+The choice is also affected by project maturity. SGLang support had been merged, while the Basalt change was still proposed and the Strata integration was in a separate fork at the time of the report. The fastest example in the article may require more maintenance than the easiest supported installation.
 
 ## Sources
 

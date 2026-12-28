@@ -1,6 +1,7 @@
 ---
 title: "Apollo projects a 5.7-fold rise in US AI compute work"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Apollo projects 74 million H100-equivalent years of cumulative US AI compute by 2028. Its estimate for installed capacity grows more slowly."
 category: industry
 draft: false
@@ -8,7 +9,7 @@ image: /images/apollo-us-ai-data-centre-compute-2028-cover.png
 imageAlt: "Two rows of server towers under a rising curve."
 ---
 
-Large US AI data centres could deliver 74 million H100-equivalent years of cumulative computing work by 2028, according to [Apollo’s December 26 forecast](https://www.apollo.com/institutional/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028). Its 2026 starting figure is 13 million. The difference is 61 million equivalent years of work.
+Large US AI data centres could deliver 74 million H100-equivalent years of cumulative computing work by 2028, according to [Apollo’s December 27 forecast](https://www.apollo.com/institutional/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028). Its 2026 starting figure is 13 million. The difference is 61 million equivalent years of work.
 
 That headline leaves a puzzle for anyone estimating future equipment orders. The same chart shows installed capacity rising from about 17 million H100 equivalents to 58 million. Why are the growth rates so different?
 
@@ -29,6 +30,14 @@ Dividing Apollo’s rounded endpoints gives **5.69 times** the cumulative work a
 Apollo uses data as of December 14 and relies on [Epoch AI](https://epoch.ai/data/gpu-clusters) projections for when facilities become operational in 2027 and 2028. Suppose a site rated at a million H100 equivalents starts three months later than planned but still opens before year end. At full rated output, that delay alone removes a quarter of a million equivalent years from the period, even if December capacity ends up exactly as forecast.
 
 For someone following construction schedules, the opening date can therefore change the work estimate well before it changes the year-end equipment count.
+
+## A forecast with several moving parts
+
+The two endpoints are estimates, not an inventory of individual Nvidia cards. Apollo's chart relies on [Epoch's data centre tracking](https://epoch.ai/data/gpu-clusters), and the equivalent unit allows unlike hardware to be grouped. That is useful because counting physical accelerators alone would treat an older chip and a newer, faster one as identical.
+
+There is still a distinction between technical capacity and valuable output. A facility has to be connected to power and equipped with cooling, networking and working software. Its chips may also spend time idle or be dedicated to jobs that use them at less than rated performance.
+
+Consider a buyer reserving cloud infrastructure. A projected increase in US capacity might suggest more choices in the future, but does not tell the buyer the price or availability of a particular GPU in a particular region. Competition among providers, existing reservations and the type of hardware installed all matter. Likewise, a forecast about aggregate compute cannot be converted directly into chip-revenue growth. The chart is most useful as a scenario for infrastructure demand, conditional on the facilities being built and commissioned.
 
 *Cover illustration by Jurvix.*
 

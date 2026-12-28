@@ -1,6 +1,7 @@
 ---
 title: "Intel details 480 GB D270 GPU and its early AI tests"
 date: 2026-12-27T14:33:12.423Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "Intel’s upcoming D270 has a 350-watt power envelope. Here’s which card Intel actually tested and why the advertised capacity needs context."
 category: industry
 image: /images/intel-gpu-d270-memory-ai-inference-cover.png
@@ -35,6 +36,14 @@ Intel’s Qwen4-35B-A3B setup used 8,192 input tokens and 1,024 output tokens. A
 Intel used [AIPerf](https://github.com/ai-dynamo/aiperf) to send streaming requests and describes tests using [vLLM](https://github.com/vllm-project/vllm) and [SGLang](https://github.com/sgl-project/sglang). Its combined output rate adds up work across the active conversations. A person asking one question experiences only one of those streams.
 
 Ask for the wait before the first word and the time between words at the number of people you expect to serve. The December figures describe Intel’s engineering setup. Jurvix hasn’t tested the card.
+
+## What does readiness mean for a multimodal model?
+
+Intel also describes running Meta's Muse Glimmer 1.5, a 30-billion-parameter model that handles text, images and video, on a single D270. The company says it enabled loading its INT4 and MXFP4 weight formats and developed hardware-specific calculation support. It states that D270 support will ship with the card's software stack.
+
+The announcement is useful evidence of software development, but it does not establish a shipping date or guarantee any particular application can run unchanged. A buyer should separate support for a model family from availability of the accelerator, driver and exact weight format.
+
+An image service can also need different resources from a text-only service. For example, processing a queue of images adds work before text output begins. If the desired response is only a short category label, most waiting time might be outside the text-generation stage. Ask for a measurement covering that actual input rather than applying the Qwen text benchmark to a multimodal workload.
 
 ## Sources
 

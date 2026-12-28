@@ -1,6 +1,7 @@
 ---
 title: "How much EUV capacity goes into Nvidia\u2019s AI chips?"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Epoch AI estimates that Nvidia\u2019s flagship AI chips used 6\u20139% of global EUV capacity in 2026, counting the work behind both logic and memory."
 category: research
 draft: false
@@ -29,6 +30,16 @@ Epoch includes the high-bandwidth memory packaged with the processor. Its quarte
 That historical split illustrates a problem with tracking only the main processor. Demand for more memory per accelerator can add printing work even when the number of processors stays flat. The precise split changes with the design and production process.
 
 Epoch assigns the work to the quarter when it estimates the wafers were exposed. For readers comparing the chart with sales reports, the relevant date is when patterns went onto silicon, which can precede the sale of the finished hardware.
+
+## Why the estimate has a range
+
+Epoch estimates exposure requirements from product designs, wafer yields and manufacturing assumptions rather than reading a single global machine counter. Its [methodology](https://epoch.ai/data-insights/nvidia-euv-capacity-share) allows for repeat exposures after failed inspection and uses a simulation with 20,000 draws to account for uncertain inputs.
+
+The study estimates 0.31 EUV exposures per H100 after improvements in production yield, compared with about 1.20 for a B200 after yield improvements and 2.64 for a Rubin. These are estimated shares of wafer-level printing effort attributed to an individual finished accelerator, not literal fractional passes through a machine.
+
+On those assumptions, replacing demand for one million physical H100 units with one million Rubins would change the attributable exposure estimate from roughly 310,000 to 2.64 million, even before any change in the count of accelerators. This is a comparison of chip quantities, not equal computing capability.
+
+The result helps explain why semiconductor equipment demand cannot be inferred from unit sales alone. Yield and product mix matter alongside the number of chips ordered.
 
 *Cover illustration by Jurvix.*
 

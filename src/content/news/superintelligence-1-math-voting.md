@@ -1,6 +1,7 @@
 ---
 title: "Superintelligence 1 gets 18.95% in a single maths try"
 date: 2026-12-27T14:33:08.426Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "The small model’s score rose to 23.58% with eight attempts and a vote. Its December update helps explain what one answer can tell a learner."
 category: models
 image: /images/superintelligence-1-math-voting-cover.png
@@ -35,6 +36,14 @@ The project also reports 4% on MATH-500 in one try. Comparisons against larger m
 ## Where could a small lab use it?
 
 The [training repository](https://github.com/CyberTofue/Superintelligence-1) gives researchers a way to examine how changing the number of attempts affects the answer. The code comes with an [Apache 2.0 licence](https://github.com/CyberTofue/Superintelligence-1/blob/master/LICENSE). A useful follow-up would count how often the correct answer appeared at least once but lost the vote. The published percentage alone can’t recover that count. Jurvix hasn’t repeated the evaluations.
+
+## Small weights do not make repeated reasoning free
+
+A model with 72.9 million parameters would ideally require about 146 MB for 16-bit weights, before any software or conversation memory. Eight separate attempts can use the same loaded weights, but producing eight responses still requires additional processing. At equal response lengths, the generation work would be approximately eight times the single-attempt work, even if parallel execution changes the observed waiting time.
+
+The developer's results also imply an illustrative efficiency comparison: for 100 questions, about 19 would be correct in one attempt and about 24 with voting, based on the published percentages. That is roughly five additional correct answers for hundreds of extra attempts, assuming every question receives all eight.
+
+A researcher with a compact-model benchmark can decide whether this trade is worthwhile. A learner seeking reliable answers should not use the model name or small download as a substitute for evaluation and independent checking.
 
 ## Sources
 

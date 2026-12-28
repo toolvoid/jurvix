@@ -1,6 +1,7 @@
 ---
 title: "Epoch AI finds an 11-month gap for laptop-sized models"
 date: 2026-12-27T14:33:11.424Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "Epoch AI measured when smaller models caught up with earlier leaders. The delay varied sharply between coding and answering factual questions."
 category: research
 image: /images/epoch-ai-laptop-models-performance-gap-cover.png
@@ -37,6 +38,14 @@ Think about what you give an assistant when you paste a broken function, its err
 ## Will it work on a smaller machine?
 
 Epoch used a specific 48 GB laptop to examine which models would fit. Someone with 16 GB has a different shortlist. Try the longest document you need with your normal apps open. Check the time until the first useful answer as well as whether the files load.
+
+## What happened when the researchers compressed weights?
+
+Epoch also checked selected smaller weight formats rather than relying entirely on full-precision scores. On its Capabilities Index, Gemma 4 31B fell from 145.9 to 145.4 using Google's four-bit quantisation-aware weights. Epoch found no consistent loss across five sampled tests for a four-bit Qwen3.8 27B GGUF build; it did not report a single ECI score for that third-party version.
+
+These results come from a small set of comparisons, not a rule that every four-bit model retains its abilities. A compressed model can fit more easily but still have different runtime requirements, and other quantisation methods could change results.
+
+For someone with limited hardware, this is a reason to compare a supported compressed checkpoint before buying a new machine. It isn't a reason to expect the same 11-month gap from a much smaller laptop. That estimate came from the model sizes and hardware assumptions specified in the [analysis](https://epoch.ai/data-insights/laptop-open-models-eci-gap).
 
 ## Sources
 

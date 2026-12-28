@@ -1,6 +1,7 @@
 ---
 title: "SenseNova Decision 4B: How much space do Q4 and Q8 need?"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "SenseNova\u2019s two GGUF downloads share a vision file. Counting it once changes the storage budget for comparing both versions of the decision model."
 category: models
 draft: false
@@ -35,6 +36,14 @@ Imagine sorting photographs of library shelves into three groups, “label visib
 For a comparison, keep the same images, wording and option order. Record where the two versions disagree and check those photographs against the actual shelf labels. A change from “unclear” to a confident wrong answer matters more to a librarian than a small difference in probability that leaves the decision unchanged.
 
 That exercise would let the library put a value on the extra storage. The file listings alone cannot tell it how many photographs would need another look.
+
+## It is a decision model, not a general assistant
+
+The [original model card](https://huggingface.co/sensenova/SenseNova-Decision-4B) identifies the project as a specialised multimodal decision model with an Apache 2.0 licence. A classification application supplies possible answers and interprets the returned structured decision. That differs from asking a chat model to write a prose response and then searching it for a category name.
+
+For someone running local AI on a laptop, the exact file size is a useful starting point, but a 3.435 GB download does not mean a machine with four gigabytes of free memory is sufficient. The image or video input, intermediate buffers and inference software also occupy memory; an integrated GPU may share system RAM rather than adding a separate memory pool.
+
+The two quantisations store numerical parameters at different levels of precision. A smaller file can reduce the storage and memory burden, but it does not establish equivalent accuracy. Conversely, Q8 is not automatically worth the extra memory if the application gets the same decisions on representative inputs. The publisher's [GGUF model cards](https://huggingface.co/sensenova/SenseNova-Decision-4B-GGUF-Q4) are the place to check supported runtimes and the intended input format, rather than assuming every GGUF-capable chat app understands the specialised output.
 
 *Cover illustration by Jurvix.*
 

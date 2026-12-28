@@ -1,6 +1,7 @@
 ---
 title: "Doppio cuts the work of checking Lean\u2019s Mathlib by 44%"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Doppio used 99.1 billion instructions to check Mathlib. Its proof explains what an acceptance guarantees and why a missing verdict needs care."
 category: research
 draft: false
@@ -31,6 +32,14 @@ The first December 22 build in the project’s comparison used 176,502,901,985 u
 The team separately reports 55.76 seconds on one virtual CPU and peak memory of 10.65 GiB for the release. Instruction count gives a way to compare the two builds on the same input. A person provisioning a machine also needs the memory figure, even if a minute of checking time fits comfortably into the schedule.
 
 The researchers describe Doppio as an experimental preview. A project considering it for automated checks would need to decide how to handle files left without a verdict before relying on that timing.
+
+## Why passing a library benchmark is not the same as soundness
+
+The authors' comparison points to the [Lean Kernel Arena](https://arena.lean-lang.org/), which tests proof checkers with valid and invalid examples as well as Mathlib. In its December 24 snapshot, eleven entries recorded at least one wrong verdict. A fast checker that accepts everything would pass the library exercise and be useless at detecting errors.
+
+A machine-checked soundness argument helps establish that accepted declarations satisfy the reference rules beyond those finite examples. It does not promise that Doppio supports every declaration format or that it will accept every valid proof.
+
+That is why the reported instruction saving is interesting outside mathematical software: the agents were optimising an implementation with an independently checkable acceptance requirement. For a program without a formal specification, passing a benchmark would provide a much narrower kind of evidence. The authors' research preview is an example of that workflow, not a general guarantee about AI-written assembly.
 
 *Cover illustration by Jurvix.*
 

@@ -1,6 +1,7 @@
 ---
 title: "Indic Chat WordLID spots language changes within a line"
 date: 2026-12-27T14:33:09.425Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "A 140-million-parameter model tags words in mixed Indian chats. New examples show where Hindi written in Latin letters can confuse it."
 category: models
 image: /images/indic-chat-wordlid-hinglish-language-tags-cover.png
@@ -37,6 +38,14 @@ The reported score across Hindi and English rose from 0.899 to 0.905. Accuracy o
 Try the same sentence twice, once in Roman letters and once with the Hindi words in Devanagari. Listen for unwanted voice changes at the boundaries. A mistaken tag on a name could be more distracting than several disagreements on words that sound alike in both languages.
 
 The model card lists Apache 2.0. The speech example illustrates a possible use of the tags.
+
+## A smaller download has a language-specific trade-off
+
+The [model card](https://huggingface.co/altslate/indic-chat-wordlid-small) offers two ONNX files. Its full-precision file is 563 MB; the eight-bit version is 142 MB. That is 421 MB less to download, a reduction of about 75%.
+
+The developer's comparison on the first 1,000 test-mix chat messages reports word accuracy of 94.7% for full precision and 94.4% for eight-bit. On a separate first-1,000-sentence sample of COMI-LINGUA, where Devanagari news text is common, the corresponding figures are 90.8% and 87.1%. That is a 3.7 percentage point difference on the latter sample.
+
+For a lightweight Hinglish messaging app, the smaller file may be worth evaluating first. A news or education app reading Devanagari has more reason to test the larger version. Those are distinct workloads, and the reported comparison cannot establish pronunciation quality in either; it measures the tags before a speech system uses them.
 
 ## Sources
 

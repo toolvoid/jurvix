@@ -1,6 +1,7 @@
 ---
 title: "vLLM 0.36 adds Qwen4 and Ergo support, drops Render"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "The vLLM 0.36.0 release expands hardware options for Qwen4 MoE and Amazon Ergo. Two removals deserve a check before a server upgrade."
 category: tools
 draft: false
@@ -29,6 +30,14 @@ Imagine a service running a short classification request and a much longer docum
 Then repeat under the usual mix of simultaneous requests. A batch of long documents can occupy memory while short jobs wait. Recording the wait for the first token separately from the time to finish the document shows which users would experience a slowdown.
 
 That gives a team two separate decisions. It can assess compatibility with its existing deployment before spending time comparing the newly supported hardware.
+
+## The release also changes the installation choice
+
+The release publishes platform-specific packages for CUDA 13.2, ROCm 10.1, Intel XPU and CPU deployments. There is no single accelerator package that automatically provides every model and every optimisation. For teams already using containers, the versioned platform-specific images offer a way to keep the runtime stable while assessing the upgrade. Check the matching driver and model requirements before choosing one.
+
+The release notes also identify new support for Molmo3 multimodal models, Cohere Transcribe 2.0 and Sirocco-ASR-v1 audio transcription, and SigLIP2 NaFlex embeddings. The point is wider support for workloads that process more than text, rather than a promise that every new model runs on every supported accelerator.
+
+A support desk operating both transcription and document generation might see very different memory and latency characteristics in the two services. Compare peak memory, failures and request completion times separately. An improvement measured on a text-generation model does not establish that audio transcription is faster. Keeping the container tag, model version and hardware recorded makes these comparisons reproducible and provides a straightforward rollback if a migration goes badly.
 
 *Cover illustration by Jurvix.*
 

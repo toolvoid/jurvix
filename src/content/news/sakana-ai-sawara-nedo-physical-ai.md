@@ -1,6 +1,7 @@
 ---
 title: "Japan selects Sakana AI for physical AI research project"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Sakana AI plans to study how agents predict what happens after an action. Japan’s NEDO selection outlines the work and what the team aims to evaluate."
 category: industry
 image: /images/sakana-ai-sawara-nedo-physical-ai-cover.png
@@ -39,6 +40,14 @@ The group plans to train two kinds of models from the beginning. One will use la
 The [research plan](https://www.nedo.go.jp/content/800078712.pdf) describes a staged approach. The team expects to evaluate small and medium-sized systems before increasing the scale. It also plans to communicate results through papers and benchmark tests.
 
 The experiment to watch is a change in one condition at a time. If a model predicts how far a box slides on wood, keep the box and force fixed and change the surface. That isolates one source of error. Changing the camera, box and table together makes it hard to explain why the prediction failed.
+
+## Why Sakana plans to start small
+
+The [company announcement](https://sakana.ai/nedo-sawara/) links the programme to its October 2026 Sawara development plans. Sakana intends to establish training and evaluation methods on smaller systems before transferring the lessons to larger ones. It also plans to pair the resulting models with its orchestration technology and agent products.
+
+This is a different milestone from releasing a checkpoint to developers. The initial deliverables described publicly include evaluation methods and research results, while the larger-model performance and deployment options depend on subsequent work.
+
+The cost of this approach includes failed experiments as well as the final training run. A small experiment can resolve a question about data or evaluation before the team commits resources to a larger run. Whether that strategy saves time or compute is itself a result to measure. The December selection announcement establishes the planned research direction; it does not give independently verified evidence of a completed physical AI system.
 
 ## Sources
 

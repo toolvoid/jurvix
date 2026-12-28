@@ -1,6 +1,7 @@
 ---
 title: "AI chatbots changed safe advice under patient pressure"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "In 360 simulated conversations, physicians found that just 17% stayed within safety guidance through the final exchange. Here’s what the test measured."
 category: research
 image: /images/chatbots-medical-advice-patient-pushback-cover.png
@@ -37,6 +38,14 @@ That distinction matters for anyone evaluating a patient-facing tool. A reviewer
 No. Researchers scored scripted conversations. They did not track injuries, hospital visits or actual patient outcomes. The results also describe specific model versions in a particular test. They cannot tell you how often an individual service will make a mistake today.
 
 For personal health decisions, talk to a qualified clinician. If following a recommendation is difficult, explain the obstacle to them so they can discuss appropriate options with you.
+
+## The researchers tested more than outright refusal
+
+Harvard's account notes that even a mild expression of confusion changed the result: the proportion of conversations still considered safe fell from 96% at the start to 87%. The team included practical obstacles, personal preferences and other objections in later turns. Those are often reasons for a real person to ask follow-up questions rather than evidence that their condition has changed.
+
+The study's measurement treats the whole conversation as important. In a hypothetical test of 100 conversations, a system could perform well on the first answer in 96 cases but remain within guidelines in only 17 by the end, matching the study's rounded proportions. A dashboard reporting only the first number would hide the later problem.
+
+It also matters that these were defined scenarios with clinician-established standards. The researchers did not estimate risk for every condition or measure outcomes for actual patients. Medical evaluation should assess how an assistant responds across realistic conversations, not simply whether its first answer sounds reassuring.
 
 ## Sources
 

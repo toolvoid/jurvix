@@ -1,6 +1,7 @@
 ---
 title: "Sage NCP Preview 9B puts a long-context claim to the test"
 date: 2026-12-27T14:33:10.425Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "InternLM reports a 2.60x decoding gain for its Base model under one heavy load. What should you expect from the chat version on a smaller machine?"
 category: models
 image: /images/sage-ncp-preview-9b-base-memory-test-cover.png
@@ -35,6 +36,14 @@ At the largest gain, the team used 16 simultaneous requests with 192K input toke
 The [model card](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct) lists about 8.9 billion parameters in BF16, a format using two bytes per value. That gives about 17.8 GB, or 16.6 GiB, for the raw weights. The software needs additional memory to track each active conversation.
 
 Base normally supports 8,192 tokens. Instruct, Agent and Blender list 262,144 each. Choose Instruct for ordinary chat and measure it on your actual prompts before budgeting for a server. The Base test cannot establish how quickly your Instruct session will finish.
+
+## Four checkpoints do not do the same job
+
+The [Instruct model card](https://huggingface.co/internlm/Sage-NCP-Preview-9B-Instruct) describes distinct use cases for the family. Base is intended for text completion and further training. Instruct targets ordinary assistant tasks, Agent defaults to reasoning for multi-step tool use and Blender is designed for Python scripts in Blender 5.0.
+
+For a visualisation developer, the Blender release is therefore a specialised starting point rather than a reason to expect all four checkpoints to perform identically on 3D work. Generated scripts still need review and testing in a copy of the project.
+
+The architecture also explains part of the memory result: the 16 concept-predicting layers process one pooled position per four tokens, so a 4,096-token input gives them 1,024 positions. The encoder and decoder still process every token. That saves work in one portion of the network, not three quarters of all memory and computation. The published stress-test measurements remain specific to Base and its stated hardware.
 
 ## Sources
 

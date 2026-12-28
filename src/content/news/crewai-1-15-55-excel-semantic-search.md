@@ -1,6 +1,7 @@
 ---
 title: "CrewAI adds Excel search for questions about text"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "CrewAI 1.15.55 adds semantic search across Excel files. A returns log shows when a search by meaning helps and when the workbook still matters."
 category: tools
 draft: false
@@ -33,6 +34,14 @@ Here the reviewer would keep A17 and A18. Their refunds total **₹1,550**. Incl
 Keep the order identifiers alongside the text so each result can be traced back to the workbook. Include at least one example where a customer mentions the same object in a different context, as A19 does. That tests whether the search can separate an incoming return from an outgoing delivery.
 
 For a monthly total, use the complete set of qualifying records and recalculate the figures in the spreadsheet. The [CrewAI](https://github.com/crewAIInc/crewAI) release describes semantic search and makes no promise that this tool refreshes formulas or retrieves every matching row.
+
+## What the tool needs to read a workbook
+
+The [versioned documentation](https://github.com/crewAIInc/crewAI/blob/1.15.55/docs/edge/en/tools/file-document/xlsxsearchtool.mdx) describes two ways to initialise it: attach a particular workbook at setup, or supply the workbook when the agent calls the tool. For a department that processes a fixed returns report, the first option avoids having to choose a file for each question.
+
+There is another detail worth checking before connecting company records. The documented default uses OpenAI services for embeddings and summarisation; the embedding provider and vector database can be configured. Local storage of the original file does not by itself establish that its contents remain on the computer during indexing and search.
+
+A useful deployment decision is therefore whether the workbook contains information that may be sent to the configured provider. A test workbook with fabricated customer details is a better starting point than a genuine customer database. Confirm the access controls and retention terms for the actual configuration, and keep exact arithmetic in spreadsheet formulas or a database query where the input set can be audited.
 
 *Cover illustration by Jurvix.*
 

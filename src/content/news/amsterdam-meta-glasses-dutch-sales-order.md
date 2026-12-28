@@ -1,6 +1,7 @@
 ---
 title: "Amsterdam court bars Meta glasses sales in Dutch market"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "A Dutch interim ruling restricts sales of Meta glasses and the use of recordings for AI training. A daily penalty could apply from January 18."
 category: industry
 image: /images/amsterdam-meta-glasses-dutch-sales-order-cover.png
@@ -37,6 +38,14 @@ For buyers abroad, this decision by itself creates no Europe-wide sales ban. The
 No. The court says that from **January 18, 2027**, Meta faces a payment of €100,000 for each day it fails to comply, capped at €10 million. The maximum describes what could accumulate over time.
 
 For anyone following the case, the next useful evidence would be a compliance update or a further court decision. The December announcement alone cannot tell us what Meta will have to pay.
+
+## A warning light was not enough for the court
+
+The published court summary specifically discusses the glasses' discreet design and the limited effectiveness of the recording indicator. It also distinguishes the user's responsibility for unlawful recording from the seller's responsibility for supplying a device with effective privacy protections.
+
+That distinction is important for any wearable camera manufacturer. A buyer's acceptance of the terms cannot establish that everyone recorded by that buyer agreed to the handling of their personal information. The court said Meta had not sufficiently accounted for its data processing or demonstrated another legal basis for it in these circumstances.
+
+A design change and a data-processing change would address separate problems. A visible notification concerns whether someone nearby recognises a recording; rules about storage, training and deletion concern what happens afterwards. The Dutch orders address this particular product and its processing practices, rather than establishing a new EU-wide rule for every camera.
 
 ## Sources
 

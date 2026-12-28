@@ -1,6 +1,7 @@
 ---
 title: "Buncha.ai lets a team share spare AI server capacity"
 date: 2026-12-27T14:33:05.428Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "Buncha.ai gives owners priority when colleagues borrow a model server. An example with three requests shows exactly where the waiting time remains."
 category: tools
 image: /images/buncha-ai-shared-inference-queue-cover.png
@@ -39,6 +40,14 @@ The author advertises gains of up to six times for certain workflows with severa
 To check whether sharing helps, record the longest wait for an owner alongside the total jobs completed during a busy hour. A team can finish more jobs while the person at the keyboard still waits too long.
 
 The repository lists the [AGPL version 3](https://github.com/boristsr/buncha.ai/blob/main/LICENSE). Jurvix reviewed the documentation and hasn’t deployed the router.
+
+## Sharing compute instead of duplicating model copies
+
+The router does not make a single model inherently faster. Its value is coordinating jobs among existing model-serving backends. Consider two workstations, each with one free slot and an identical model, and six equal-length jobs taking 20 seconds each. Running all six sequentially on one machine takes 120 seconds. Splitting them evenly can finish in 60 seconds, assuming no overhead and both machines remain free. The individual job still requires 20 seconds.
+
+That is an idealised capacity calculation, not a measured Buncha result. Real queues may include different model sizes, loaded checkpoints and requests that finish at very different times. A slot on a machine lacking the requested model cannot necessarily serve it immediately.
+
+For an office, the owner-priority rule is also a scheduling policy, not a guarantee of a fixed response time. When the owner joins an occupied queue, the remaining duration of the current job matters. That trade-off is important before consolidating everyone's assistant traffic into one shared endpoint.
 
 ## Sources
 

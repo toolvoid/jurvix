@@ -1,6 +1,7 @@
 ---
 title: "Google sets out new cryptanalysis limits for Gemini"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Google DeepMind says its Gemini safeguards cover attempts to weaken widely used encryption while keeping defensive work and teaching available."
 category: industry
 draft: false
@@ -27,6 +28,14 @@ Consider a software team planning a routine library update. Its release checklis
 For an instructor, a useful measure would be how often a previously supported classroom exercise gets blocked. A maintainer might care more about how often a routine upgrade review can be completed without interruption. An overall refusal count would mix those experiences together.
 
 The distinction matters when reading the announcement. Google describes its intended policy and names the models involved. It gives no independent measurement of mistaken refusals across those settings. A single refusal tells a developer what happened in that conversation, while a change in reliability would take repeated observations across comparable tasks.
+
+## Why the timing matters
+
+DeepMind connects the announcement to a December 2 advisory from US cybersecurity and national security agencies, which called for faster adoption of post-quantum protection. The policy announcement is part of a broader effort to protect systems that depend on existing cryptographic standards, rather than an announcement that every encrypted service is compromised.
+
+Post-quantum migration is especially important when data must remain confidential for a long time. A hospital may have to protect medical records long after today's application is replaced. Updating a library does not automatically migrate archived files, backups or the software used to open them.
+
+The distinction between a model's policy and a system's security deserves attention. A refusal may limit assistance with a harmful request, but it is not evidence that the underlying encryption is sound. Organisations still need normal security maintenance, established cryptographic standards and independent review. The public announcement does not establish a rollout schedule beyond the named Gemini models, or quantify the protection's effectiveness. It is best understood as a change to the assistance the service intends to provide.
 
 *Cover illustration by Jurvix.*
 

@@ -1,6 +1,7 @@
 ---
 title: "Minico M1.1 offers a 229 MB download for local AI use"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Minico M1.1 comes in browser and desktop builds. Here’s what the smallest download leaves out and how to judge whether the model fits your device."
 category: models
 image: /images/minico-m1-1-gguf-onnx-browser-cover.png
@@ -41,6 +42,14 @@ Try a short paragraph with two names and ask the model to match each person to a
 Read the LFM Open License terms linked from the [model repository](https://huggingface.co/Mincofficial/Minico-M1.1-GGUF/tree/main). Commercial eligibility depends in part on organisational revenue. Anyone planning to bundle a file should check the terms for their organisation and the specific version they use.
 
 The 379 MB Q8_0 file takes 150 MB more than the 229 MB Q4_K_M file. Keeping both for comparison requires 608 MB of storage before you count the program itself. On a phone, check the free space again after the first download.
+
+## Read the agreement test before choosing the smallest file
+
+The ONNX card's comparison used six prompts and 705 output tokens with ONNX Runtime on a CPU. It checked whether the selected token matched the PyTorch reference. Even the full-precision ONNX file achieved 97.2% agreement, rather than 100%, in that test.
+
+The q4 browser download is about 42% smaller than the q8 one (294 MB versus 510 MB). The reported difference in agreement is 6.6 percentage points. Neither calculation measures how often a browser app will give factually correct answers.
+
+If a developer wants to distribute an offline educational assistant, the smaller initial download may matter on a slow connection. For tasks with strict output formats, a difference in one generated token can also make a response unusable. Compare both checkpoints against a known answer set using the actual browser and hardware that the intended audience will have.
 
 ## Sources
 

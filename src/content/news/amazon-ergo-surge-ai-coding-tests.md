@@ -1,6 +1,7 @@
 ---
 title: "Amazon Ergo wins on DeepSWE but ranks 26th in Surge test"
 date: 2026-12-27T14:33:14.421Z
+updated: 2026-12-28T12:29:46+05:30
 summary: "Surge AI found a different result when it changed the coding task. Here’s how to compare a fix that passes tests with one a team would keep."
 category: models
 image: /images/amazon-ergo-surge-ai-coding-tests-cover.png
@@ -37,6 +38,16 @@ Amazon lists 1.1 trillion parameters in all, with 55 billion active at a time. T
 Start with three closed issues where a reviewer asked for a second attempt. Give each assistant the original issue and code from before the fix. Hold the reviewer’s comments back.
 
 Count the working fixes first. Then check which ones also avoided the problem the reviewer spotted. Divide total spend by the number that passed both checks. You now have a cost for work the team could accept. Jurvix hasn’t run this comparison.
+
+## A model ranking is also a choice of scoring rule
+
+The [Surge comparison](https://surgehq.ai/blog/amazon-ergo-coding-benchmarks) reports a second reversal: Amazon gives Ergo 74.2% and Inkling 2 Small 67.3% on DeepSWE, whereas Surge reports 9.7% and 14.1% respectively on sudo L7. The difference on one score is 6.9 percentage points in Ergo's favour; on the other it is 4.4 points in Inkling's favour.
+
+Do not average the two percentages. They describe results under distinct evaluations and have different task definitions. A 9.7% score does not mean Ergo fails 90.3% of every software task, just as 74.2% does not imply three quarters of production changes will be ready to merge.
+
+There is an infrastructure consideration in Amazon's numbers as well. Active parameters are only one part of a mixture-of-experts model's deployment budget; the weights of experts not selected for a particular token still need to be available to the serving system. A low active-parameter count can reduce per-token computation without making the whole model small enough to run on an ordinary laptop.
+
+For a team choosing a coding assistant, the useful question is not which model wins the largest number of leaderboards. It is which combination of correctness, review effort, latency and price applies to the team's own work.
 
 ## Sources
 

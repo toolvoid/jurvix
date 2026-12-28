@@ -1,6 +1,7 @@
 ---
 title: "Drex Max v2.5 ties for first on a decision benchmark"
 date: 2026-12-28T08:19:07+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "Nace reports 80.7 on the Artificial Analysis Decision Index. The new version keeps the previous input price, but the size of each case matters."
 category: models
 draft: false
@@ -29,6 +30,14 @@ The published price for both versions is $0.035 per million input tokens. Suppos
 Images count towards the limit of 262,144 tokens for the whole request, alongside shared information, questions and decision markers. A team budgeting from the length of its questions alone could overlook the documents attached to each one.
 
 A more consequential cost may be routing a disputed invoice for automatic processing. In a trial, separate those errors from unnecessary referrals to a person. An improvement in an overall index leaves open which of those two mistakes became less frequent for your documents.
+
+## Probabilities can move even when the API stays the same
+
+Nace's [upgrade documentation](https://console.nace.ai/docs/drex/guides/drex-max) says versions 2 and 2.5 accept the same request format and return the same answer structure. It warns that the probability values themselves may change, and that the token counts for the same request can differ between the two versions.
+
+This matters to an application that automatically clears cases above a threshold. Consider a fictional policy that refers cases scoring below 0.9 to a person. A case moves from 0.88 on the old model to 0.92 on the new one. The response remains valid JSON, but the operational decision changes. Neither number tells the team whether the underlying case was correctly classified.
+
+A migration should therefore compare the fraction of correct decisions at the chosen threshold, including the number of cases referred for manual review. A smaller referral queue is valuable only if it does not introduce unacceptable errors. The score on Artificial Analysis is a useful starting point for model selection; the decision threshold on a particular business's records remains a local choice.
 
 *Cover illustration by Jurvix.*
 

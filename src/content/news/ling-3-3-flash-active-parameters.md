@@ -1,6 +1,7 @@
 ---
 title: "Ling 3.3 Flash uses 25B parameters at a time. Why so big?"
 date: 2026-12-26T22:00:00+05:30
+updated: 2026-12-28T12:29:46+05:30
 summary: "InclusionAI’s Ling 3.3 Flash handles text, images and video. Its 25 billion active parameters explain only part of the hardware needed to run it."
 category: models
 image: /images/ling-3-3-flash-active-parameters-cover.png
@@ -39,6 +40,14 @@ For a useful check, put a correction at the end of a long report and ask which d
 [Artificial Analysis](https://artificialanalysis.ai/models/ling-3-3-flash) lists an Intelligence Index score of 41 for Ling. That broad score and your document check answer different questions. The latter tells you whether you can trust a specific step in your workflow.
 
 Twenty reports of 50,000 tokens each use exactly a million tokens. Add instructions or a previous exchange and the request grows beyond that figure.
+
+## A memory estimate before downloading
+
+If weights were stored using one byte per learned value, 560 billion parameters would occupy roughly 560 GB in decimal units. At half a byte per value the idealised figure would be 280 GB. These are arithmetic estimates, not measurements of the published files; real quantised formats include metadata and may use different precision for some parts.
+
+The official model listing identifies FP8 weights. That makes the distinction between active and total parameters material: doing the same estimate with only 25 billion active values would understate storage by more than a factor of twenty.
+
+A server also needs space for the conversation and other runtime work. A provider that advertises a million-token context must still allocate resources for the actual inputs and concurrent requests. The model's MIT licence answers the permission question, not whether the hardware can accommodate the download or serve long conversations efficiently.
 
 ## Sources
 
