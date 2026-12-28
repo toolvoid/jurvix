@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:03+05:30
 summary: "A new preprint shows how a small transformer written by Claude solves complex maze tests by repeating one algorithmic step rather than learning it."
 category: research
 draft: false
-image: /images/looped-wsp-claude-transformer-weights-cover.png
-imageAlt: "A maze connects to a neural processing chip and a verification mark."
+image: /images/looped-wsp-claude-transformer-weights-cover-v2.webp
+imageAlt: "A luminous golden route winds through a dark-walled maze toward an illustrated neural chip."
 ---
 
 Imagine asking a chatbot to find its way out of a maze. It gets lost. Then you ask it to build a calculator that can solve the maze instead, and the calculator succeeds.
@@ -52,7 +52,7 @@ The approach relies on a procedure being known in advance, and its implementatio
 
 The most interesting outcome is not the maze score by itself. It gives researchers a concrete network whose internal computation is specified in advance, allowing them to compare it with networks that had to discover a solution through training.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Another reason precision matters in AI computation is explored in [NumericBridge's work on numerical differences](/news/numericbridge-gpu-npu-numerical-discrepancies/).
 

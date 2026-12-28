@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:01+05:30
 summary: "Qwen Code 0.33.1 adds single-file builds for Linux and Apple Silicon, plus clearer agent approvals, encrypted backups and model routing controls."
 category: tools
 draft: false
-image: /images/qwen-code-0-33-1-standalone-cli-cover.png
-imageAlt: "A laptop, cloud service and permission shield illustrate a standalone coding assistant."
+image: /images/qwen-code-0-33-1-standalone-cli-cover-v2.webp
+imageAlt: "A luminous green terminal capsule glows on a developer desk."
 ---
 
 Qwen Code released [version 0.33.1](https://github.com/QwenLM/qwen-code/releases/tag/v0.33.1) on December 28 with a change that could make its newer command-line application easier to run on repeatable development environments. The project has added a build process for a standalone executable, alongside improvements to browser-based sessions, model settings and approval controls.
@@ -48,7 +48,7 @@ If you want to measure the benefit of the standalone build, separate installatio
 
 The project lists no known breaking changes in 0.33.1, but that is not a substitute for testing an existing workflow. Model providers, project permissions and custom integrations still need to work with the updated client.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 For context, see [the previous Qwen Code release and its serve and skill changes](/news/qwen-code-0-32-serve-skill-paths/).
 

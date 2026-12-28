@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:02+05:30
 summary: "Netlify now lets developers redirect an active AI coding task or queue three follow-ups, with separate controls for reviewing and publishing changes."
 category: tools
 draft: false
-image: /images/netlify-agent-runners-steer-queue-prompts-cover.png
-imageAlt: "A terminal, task queue and verification mark illustrate AI-assisted website work."
+image: /images/netlify-agent-runners-steer-queue-prompts-cover-v2.webp
+imageAlt: "An illustrated coding assistant redirects a task along one route while queued tasks proceed along another."
 ---
 
 Netlify has added steering and queued follow-ups to Agent Runners, its AI coding tools for building and maintaining websites. Developers can now correct an agent while it is working or schedule additional tasks without waiting for the current one to finish.
@@ -83,7 +83,7 @@ Netlify publishes [prompt examples for Agent Runners](https://docs.netlify.com/b
 
 The real improvement here is not simply being able to send more messages. It is being able to separate immediate corrections from future assignments while retaining a clear opportunity to review the results.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Related reading on controlling coding agents: [Qwen Code's new agent controls](/news/qwen-code-0-33-1-standalone-cli/).
 

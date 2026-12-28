@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:00+05:30
 summary: "Ant releases a compact 0.8B OCR model and PDF parser. Its benchmark results are strong, but layouts, hardware and source checks still matter."
 category: models
 draft: false
-image: /images/dt-ocr-1-0-document-parsing-cover.png
-imageAlt: "A document icon connects to a processing chip and verification mark on a dark blue background."
+image: /images/dt-ocr-1-0-document-parsing-cover-v2.webp
+imageAlt: "A glowing scanner extracts tables, equations and other information from a paper document."
 ---
 
 Ant Digital Technologies published the [DT-OCR-1.0 model weights](https://huggingface.co/inclusionAI/DT-OCR-1.0) and companion code on December 28. The recogniser is described by its developers as a 0.8-billion-parameter model adapted from Qwen3.5. It reads printed text, handles mathematical notation and reconstructs tables. That makes it relevant to anyone trying to turn scanned invoices, research papers or reports into usable digital records.
@@ -52,7 +52,7 @@ The weights and project are listed under Apache 2.0, while dependencies have sep
 
 DT-OCR is a useful new candidate for a document-processing workflow. It becomes a reliable part of that workflow only when the extracted data survives the same checks you would apply to data entered by a person.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Related: the distinction between visible output and usable structured files also appears in [CADFlow's test of editable engineering deliverables](/news/cadflow-professional-cad-ai-benchmark/).
 

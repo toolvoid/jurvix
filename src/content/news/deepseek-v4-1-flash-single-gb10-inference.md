@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:02+05:30
 summary: "An independent developer runs DeepSeek’s 510 GB model on a 128 GB GB10 system, combining compressed experts, SSD streaming and draft decoding."
 category: research
 draft: false
-image: /images/deepseek-v4-1-flash-single-gb10-inference-cover.png
-imageAlt: "A document, storage stack and verification mark on an illustrated inference workflow."
+image: /images/deepseek-v4-1-flash-single-gb10-inference-cover-v2.webp
+imageAlt: "Blue streams of compressed model data flow from storage into a compact AI processor."
 ---
 
 An independent developer has published a way to run DeepSeek V4.1 Flash on a single computer with 128 GB of shared memory. The original model occupies approximately 510 GB, yet the modified inference engine produces an average of 37.3 tokens per second across 12 different prompts.
@@ -77,7 +77,7 @@ If you own a conventional laptop with 8 GB or 16 GB of RAM, a smaller model rema
 
 This experiment is significant for a different reason: it demonstrates that the usable size of a local model depends on its architecture, storage performance and inference software, not just the amount of memory printed on the computer's specification sheet.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Compare this report with [a separate DeepSeek Flash experiment using two Mac Studios](/news/leo-deepseek-flash-two-mac-studios/).
 

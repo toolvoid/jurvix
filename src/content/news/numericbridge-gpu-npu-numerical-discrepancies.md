@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:04+05:30
 summary: "NumericBridge helps engineers compare AI runs across hardware and software, finding errors that can change predictions even with identical model files."
 category: research
 draft: false
-image: /images/numericbridge-gpu-npu-numerical-discrepancies-cover.png
-imageAlt: "An input document, a grid of numerical values and verification symbol illustrate cross-hardware checks."
+image: /images/numericbridge-gpu-npu-numerical-discrepancies-cover-v2.webp
+imageAlt: "Two processor dies exchange data across a glowing numerical bridge with one error highlighted in red."
 ---
 
 Imagine running the same AI model twice using the same prompt and model files. On one machine it chooses one word; on another, it chooses something else. The problem might not be the training data or the question. It might be the way a library loads a model or carries out its calculations. A December 24 [research preprint](https://arxiv.org/abs/2612.41334) introduces NumericBridge, an open-source framework for investigating these differences and testing repairs across AI hardware and software.
@@ -50,7 +50,7 @@ Results should be judged with acceptance requirements chosen before the experime
 
 NumericBridge is a useful effort to make such investigations repeatable. Its technical report is a preprint, not proof that every GPU and NPU combination will behave identically. The community database at [NumericBridge](https://numericbridge.com/) allows engineers to look for comparable cases and fixes, but their own configuration still needs verification.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 For another example of measuring runtime behavior, see [zLLM's local inference benchmarks](/news/zllm-local-inference-kernel-benchmarks/).
 

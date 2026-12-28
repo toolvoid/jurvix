@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:00+05:30
 summary: "Duo 1.2 adds compact FP8 and four-step generation weights for interactive audio and video, with important hardware and deployment caveats."
 category: models
 draft: false
-image: /images/duo-1-2-four-step-fp8-world-model-cover.png
-imageAlt: "A film frame, central audio waveform and queued media symbols illustrate audiovisual generation."
+image: /images/duo-1-2-four-step-fp8-world-model-cover-v2.webp
+imageAlt: "A virtual character interacts with camera, audio waves and video frames in a continuous stream."
 ---
 
 Imagine interrupting an AI video character halfway through a sentence. Instead of finishing its prepared answer, the character listens, changes its response and continues moving naturally. That is the kind of interaction the Duo team is working toward. InclusionAI's December 28 [Duo 1.2 FP8 release](https://huggingface.co/inclusionAI/Duo-1.2-distill-quant) makes a faster-generation weight format available alongside the updated foundation model and an unquantized distilled version.
@@ -60,7 +60,7 @@ A live video application potentially processes private speech and images. The of
 
 The meaningful advance in Duo 1.2 is not merely smaller files. It is the attempt to make a digital character responsive while it generates coherent speech and movement, and to reduce the cost of that work. Real conversation quality, hardware requirements and operational reliability remain the tests worth watching next.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Related reading: [WorldFlow's approach to video generation](/news/worldflow-video-motion-before-detail/).
 

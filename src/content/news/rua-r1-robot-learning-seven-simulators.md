@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:04+05:30
 summary: "RUA-R1 learns from simulated practice rather than human demonstrations, with 80% success across four tests and a clear limit on unseen tasks."
 category: research
 draft: false
-image: /images/rua-r1-robot-learning-seven-simulators-cover.png
-imageAlt: "A virtual 3D environment, learning progress chart and verification mark."
+image: /images/rua-r1-robot-learning-seven-simulators-cover-v2.webp
+imageAlt: "Robotic arms practise manipulating coloured blocks in several simulated lab settings."
 ---
 
 A robot that can pick up a block in a virtual room has not necessarily learned how to pick up a block. It might simply have memorised where the block appears on its camera. On December 24, researchers introduced [RUA-R1](https://arxiv.org/abs/2612.41437), an attempt to teach robots skills that survive changes in their surroundings by practising across seven different simulators rather than only one.
@@ -56,7 +56,7 @@ The research remains centred on rigid-arm manipulators. Multi-fingered hands, wh
 
 For a student building a robot-learning project, the useful lesson is not simply to increase the number of practice episodes. Reserve some camera positions, objects and environments for testing. Measure success separately on familiar and unfamiliar situations. A high score on the first set can hide a serious weakness on the second. And if you eventually move to a physical arm, use a safe workspace and a staged validation process rather than assuming a simulated score is a reliability guarantee.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 Related research: [OpenETA's simulated robot-learning research](/news/openeta-rl-simulated-robot-learning/).
 

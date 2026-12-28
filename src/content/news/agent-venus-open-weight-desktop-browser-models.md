@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:01+05:30
 summary: "Ant Group's Agent-Venus models pair tool use with permission-aware training. Their published weights are much larger than the active parameter counts suggest."
 category: models
 draft: false
-image: /images/agent-venus-open-weight-desktop-browser-models-cover.png
-imageAlt: "A task document, permission shield and verification mark illustrate an assistant's approval workflow."
+image: /images/agent-venus-open-weight-desktop-browser-models-cover-v2.webp
+imageAlt: "A translucent virtual assistant interacts with a computer screen showing a permission lock."
 ---
 
 Ant Group's inclusionAI team has published two Agent-Venus AI models for tasks that go beyond answering a question in a chat window. These models are designed to interact with software, browse websites, work with files and call other tools. A December 25 update to the [Agent-Venus project](https://github.com/inclusionAI/Agent-Venus) also introduced a computer-use skill with checks for desktop tools and an example of a mouse click on macOS.
@@ -48,7 +48,7 @@ If you have suitable hardware or authorized access to a hosted instance, start w
 
 The smaller [Agent-Venus model card](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) lists Apache 2.0, while the [larger model card](https://huggingface.co/inclusionAI/Agent-Venus-125BA6B) lists the Qwen Community 1.0 licence. Review each checkpoint's terms for your intended use. Open weights give developers more control over deployment, but responsible execution still depends on robust permission checks, isolation and verification.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 For a different approach to browser tasks, read [Obscura's approach to headless browser agents](/news/obscura-headless-browser-ai-agents/).
 

@@ -4,8 +4,8 @@ date: 2026-12-28T22:05:03+05:30
 summary: "A new benchmark asks AI agents to deliver editable engineering projects, exposing the gap between convincing 3D designs and functioning components."
 category: research
 draft: false
-image: /images/cadflow-professional-cad-ai-benchmark-cover.png
-imageAlt: "An engineering brief, inspection target and performance chart illustrate CAD workflow evaluation."
+image: /images/cadflow-professional-cad-ai-benchmark-cover-v2.webp
+imageAlt: "An exploded mechanical bearing assembly floats above an engineering blueprint."
 ---
 
 A chatbot can generate a picture of an impressive machine. That does not mean it can produce an engineering project that another person can edit, assemble or manufacture.
@@ -60,7 +60,7 @@ For a team, a useful pilot could be checking an existing, non-critical design fi
 
 CADFlow offers a more useful target than attractive answers alone: the file you receive should remain understandable, editable and consistent with the request.
 
-*Cover illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix.*
 
 For a broader look at agents working with desktop software, read [Agent-Venus's desktop and browser capabilities](/news/agent-venus-open-weight-desktop-browser-models/).
 
