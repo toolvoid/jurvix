@@ -32,6 +32,7 @@ export function formatDate(date: Date) {
 export function readingMinutes(article: Article) {
   const prose = (article.body ?? article.data.summary)
     .replace(/!\[[^\]]*\]\([^)]*\)/g, '')
+    .replace(/<[^>]+>/g, '')
     .replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
   const words = prose.match(/[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu)?.length ?? 0;
   return Math.max(1, Math.ceil(words / 225));

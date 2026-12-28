@@ -3,6 +3,7 @@ title: "Qwen Code 0.33.1 adds a standalone CLI and agent controls"
 date: 2026-12-28T22:05:01+05:30
 summary: "Qwen Code 0.33.1 adds single-file builds for Linux and Apple Silicon, plus clearer agent approvals, encrypted backups and model routing controls."
 category: tools
+tags: ["AI agents", "Developer tools"]
 draft: false
 image: /images/qwen-code-0-33-1-standalone-cli-cover-v2.webp
 imageAlt: "A luminous green terminal capsule glows on a developer desk."

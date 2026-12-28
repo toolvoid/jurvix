@@ -3,6 +3,7 @@ title: "Duo 1.2 adds four-step FP8 weights for AI video calls"
 date: 2026-12-28T22:05:00+05:30
 summary: "Duo 1.2 adds compact FP8 and four-step generation weights for interactive audio and video, with important hardware and deployment caveats."
 category: models
+tags: ["Multimodal AI", "Open-weight AI", "Model optimization", "Model architecture", "AI infrastructure"]
 draft: false
 image: /images/duo-1-2-four-step-fp8-world-model-cover-v2.webp
 imageAlt: "A virtual character interacts with camera, audio waves and video frames in a continuous stream."

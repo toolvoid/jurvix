@@ -3,6 +3,7 @@ title: "CADFlow tests AI agents on real design workflows"
 date: 2026-12-28T22:05:03+05:30
 summary: "A new benchmark asks AI agents to deliver editable engineering projects, exposing the gap between convincing 3D designs and functioning components."
 category: research
+tags: ["AI agents", "AI evaluation"]
 draft: false
 image: /images/cadflow-professional-cad-ai-benchmark-cover-v2.webp
 imageAlt: "An exploded mechanical bearing assembly floats above an engineering blueprint."

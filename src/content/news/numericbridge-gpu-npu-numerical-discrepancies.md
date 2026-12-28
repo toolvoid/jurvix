@@ -3,6 +3,7 @@ title: "NumericBridge tracks AI errors between GPUs and NPUs"
 date: 2026-12-28T22:05:04+05:30
 summary: "NumericBridge helps engineers compare AI runs across hardware and software, finding errors that can change predictions even with identical model files."
 category: research
+tags: ["AI infrastructure", "AI evaluation", "Local AI", "Developer tools"]
 draft: false
 image: /images/numericbridge-gpu-npu-numerical-discrepancies-cover-v2.webp
 imageAlt: "Two processor dies exchange data across a glowing numerical bridge with one error highlighted in red."

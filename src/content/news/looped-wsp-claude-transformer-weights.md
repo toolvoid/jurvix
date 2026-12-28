@@ -3,6 +3,7 @@ title: "Claude writes transformer weights to solve hard mazes"
 date: 2026-12-28T22:05:03+05:30
 summary: "A new preprint shows how a small transformer written by Claude solves complex maze tests by repeating one algorithmic step rather than learning it."
 category: research
+tags: ["AI evaluation", "Model architecture"]
 draft: false
 image: /images/looped-wsp-claude-transformer-weights-cover-v2.webp
 imageAlt: "A luminous golden route winds through a dark-walled maze toward an illustrated neural chip."

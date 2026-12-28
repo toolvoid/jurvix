@@ -1,8 +1,9 @@
 ---
 title: "Agent-Venus brings open-weight AI to desktop and browser"
 date: 2026-12-28T22:05:01+05:30
-summary: "Ant Group's Agent-Venus models pair tool use with permission-aware training. Their published weights are much larger than the active parameter counts suggest."
+summary: "Ant Group's Agent-Venus models combine computer-use tools and permission-aware training. Their published checkpoints are far larger than active counts."
 category: models
+tags: ["AI agents", "Multimodal AI", "Open-weight AI", "AI evaluation", "Model architecture", "Local AI"]
 draft: false
 image: /images/agent-venus-open-weight-desktop-browser-models-cover-v2.webp
 imageAlt: "A translucent virtual assistant interacts with a computer screen showing a permission lock."

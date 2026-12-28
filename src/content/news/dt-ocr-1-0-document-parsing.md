@@ -3,6 +3,7 @@ title: "Ant's DT-OCR 1.0 reads tables, text and formulas"
 date: 2026-12-28T22:05:00+05:30
 summary: "Ant releases a compact 0.8B OCR model and PDF parser. Its benchmark results are strong, but layouts, hardware and source checks still matter."
 category: models
+tags: ["Multimodal AI", "Open-weight AI", "AI evaluation", "Local AI", "Model optimization"]
 draft: false
 image: /images/dt-ocr-1-0-document-parsing-cover-v2.webp
 imageAlt: "A glowing scanner extracts tables, equations and other information from a paper document."

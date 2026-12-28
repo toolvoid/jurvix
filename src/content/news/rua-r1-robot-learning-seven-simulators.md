@@ -3,6 +3,7 @@ title: "RUA-R1 learns robot skills across seven simulators"
 date: 2026-12-28T22:05:04+05:30
 summary: "RUA-R1 learns from simulated practice rather than human demonstrations, with 80% success across four tests and a clear limit on unseen tasks."
 category: research
+tags: ["AI agents", "AI evaluation", "Multimodal AI"]
 draft: false
 image: /images/rua-r1-robot-learning-seven-simulators-cover-v2.webp
 imageAlt: "Robotic arms practise manipulating coloured blocks in several simulated lab settings."

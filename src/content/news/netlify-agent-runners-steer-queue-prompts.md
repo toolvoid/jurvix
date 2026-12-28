@@ -3,6 +3,7 @@ title: "Netlify Agent Runners adds live steering and task queues"
 date: 2026-12-28T22:05:02+05:30
 summary: "Netlify now lets developers redirect an active AI coding task or queue three follow-ups, with separate controls for reviewing and publishing changes."
 category: tools
+tags: ["AI agents", "Developer tools"]
 draft: false
 image: /images/netlify-agent-runners-steer-queue-prompts-cover-v2.webp
 imageAlt: "An illustrated coding assistant redirects a task along one route while queued tasks proceed along another."

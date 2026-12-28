@@ -3,6 +3,7 @@ title: "DeepSeek V4.1 Flash reaches 37 tokens/s on one GB10"
 date: 2026-12-28T22:05:02+05:30
 summary: "An independent developer runs DeepSeek’s 510 GB model on a 128 GB GB10 system, combining compressed experts, SSD streaming and draft decoding."
 category: research
+tags: ["Local AI", "Model optimization", "AI infrastructure", "Open-weight AI", "Model architecture", "Developer tools"]
 draft: false
 image: /images/deepseek-v4-1-flash-single-gb10-inference-cover-v2.webp
 imageAlt: "Blue streams of compressed model data flow from storage into a compact AI processor."
