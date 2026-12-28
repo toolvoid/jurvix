@@ -498,6 +498,9 @@ a.topic:hover { text-decoration: underline; }
 .prose table { display: block; overflow-x: auto; border-collapse: collapse; }
 .prose th, .prose td { padding: .4rem .65rem; border: 1px solid var(--line); }
 .prose img { height: auto; border-radius: .3rem; }
+.prose .section-figure { margin-inline: 0; }
+.prose .section-figure img { width: 100%; height: auto; border-radius: .65rem; }
+.prose .section-figure figcaption { font-size: .82em; color: var(--muted); line-height: 1.5; margin-block-start: .5rem; }
 .article-prose .article-source {
   margin-top: var(--space-4);
   padding: var(--space-2);

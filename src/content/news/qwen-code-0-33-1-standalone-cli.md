@@ -14,6 +14,11 @@ The headline is about packaging, not a new language model. Qwen Code is a coding
 
 ## What does the standalone Qwen Code executable change?
 
+<figure class="section-figure">
+  <img src="/images/qwen-code-0-33-1-standalone-cli-section-01.svg" alt="Two side-by-side launch paths show a separate JavaScript runtime versus a single Qwen Code executable for Apple Silicon and Linux." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>The native executable removes a separate runtime dependency for Qwen Code, not for the projects it works on. - Jurvix illustration.</figcaption>
+</figure>
+
 The [single-file build](https://github.com/QwenLM/qwen-code/pull/22463) targets Apple Silicon Macs and 64-bit Linux computers using either x86 or ARM processors with glibc. It bundles the application so that a separate installation of Node.js or Bun, two JavaScript runtimes, is unnecessary when executing the compiled binary.
 
 Consider a developer who opens a fresh Linux environment for each experiment. Preparing the coding agent can involve setting up a runtime and then installing the application. A standalone distribution removes that first dependency for the agent itself. It does not remove dependencies belonging to the project being worked on. A React project, for example, still needs an appropriate JavaScript environment to build.
@@ -22,11 +27,12 @@ The release also includes support for starting the `serve` and daemon functions 
 
 The build targets are not a universal installer. The announced native executable targets do not include Windows or Intel Macs. Check the supported release assets and installation instructions before removing a working installation. A self-contained program is also not the same as a fully offline AI model: the selected model endpoint must still be reachable.
 
-![A developer matches the operating system, runs the standalone CLI, connects to their chosen model service and reviews actions](/images/qwen-code-0-33-1-standalone-cli-guide.svg)
-
-*Illustration: Qwen Code installation and execution stages, by Jurvix.*
-
 ## More visibility into an agent's work
+
+<figure class="section-figure">
+  <img src="/images/qwen-code-0-33-1-standalone-cli-section-02.svg" alt="A mock session queue distinguishes approvals, questions and read-only review, with a separate user-controlled review panel." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>An illustrative managed-session queue: pending decisions are visible before work continues. - Jurvix illustration.</figcaption>
+</figure>
 
 A coding assistant may spend most of a session reading files, running tests, or waiting for a person's approval. In a browser-based interface, it is easy to lose track of which task needs attention.
 
@@ -36,11 +42,21 @@ The [local Codex integration](https://github.com/QwenLM/qwen-code/pull/22299) ad
 
 ## What happens to access and saved data?
 
+<figure class="section-figure">
+  <img src="/images/qwen-code-0-33-1-standalone-cli-section-03.svg" alt="Remote shell commands meet a default-off approval gate, while an encrypted backup passes through a separate test-restore workflow." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>Remote shell access remains an opt-in capability; verify backup and restore separately. - Jurvix illustration.</figcaption>
+</figure>
+
 A particularly important change is the way Qwen Code handles new permissions for remote Personal Worker workspaces. The [remote shell option](https://github.com/QwenLM/qwen-code/pull/22635) starts disabled; foreground commands in those workspaces require enabling the appropriate capability and obtaining the required approval. A workspace is simply the project directory and surrounding resources where an agent is allowed to operate.
 
 The release adds a command-line route for backing up and restoring Qwen data using an encrypted directory repository. This is not evidence that every Qwen session is now automatically backed up. Check that a backup exists, that its recovery requirements are understood, and that a restore works in a separate test location.
 
 ## A useful upgrade test for a small coding team
+
+<figure class="section-figure">
+  <img src="/images/qwen-code-0-33-1-standalone-cli-section-04.svg" alt="A disposable repository, test checklist and two separate clocks represent the installation and model-response tests." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>Test a small repository, review the change, and measure setup time separately from the model response. - Jurvix illustration.</figcaption>
+</figure>
 
 Before replacing a shared development setup, try the new release on a disposable project with one file and one automated test. Ask the agent to read that file and describe the test without editing anything. Then request a small authorised change and look at the resulting Git diff. Check that cancellation, confirmation prompts, model selection and error reporting behave as intended.
 

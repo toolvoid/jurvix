@@ -16,6 +16,11 @@ The interesting part is how it makes a model larger than the computer's memory u
 
 ## Why the whole model does not need to fit
 
+<figure class="section-figure">
+  <img src="/images/deepseek-v4-1-flash-single-gb10-inference-section-01.svg" alt="A token passes through a router that selects a few experts stored in fast memory or on SSD." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Selected experts can be fetched without placing the entire model in memory. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
+
 [DeepSeek V4.1 Flash 1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214) uses a mixture-of-experts architecture. Rather than sending every token through every available expert, a routing system selects a smaller group of specialised neural networks.
 
 Imagine a library with thousands of books. You do not need to carry every book to your desk to answer one question; you only need to retrieve the relevant ones.
@@ -26,11 +31,12 @@ The difficulty is that storage is slower than working memory. In the developer's
 
 > **What is a token?** A token is a small piece of text processed by a language model. It might be an entire word, part of a word, or punctuation.
 
-![Conceptual model inference flow showing an expert router selecting compressed neural networks from memory and SSD storage.](/images/deepseek-v4-1-flash-single-gb10-inference-guide.svg)
-
-*Illustration by Jurvix.*
-
 ## What made the model faster?
+
+<figure class="section-figure">
+  <img src="/images/deepseek-v4-1-flash-single-gb10-inference-section-02.svg" alt="Compression makes routed expert data smaller while draft decoding and overlapping work improve inference." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Three complementary changes lower the amount of data to transfer and the time spent waiting. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
 
 The project combines several improvements rather than depending on one breakthrough.
 
@@ -43,6 +49,11 @@ The developer also overlaps storage reads with computation. Instead of making th
 These approaches work together: compression reduces the amount of data transferred, anticipation reduces waiting, and speculative decoding increases the amount of text generated per pass.
 
 ## What the benchmark tells us
+
+<figure class="section-figure">
+  <img src="/images/deepseek-v4-1-flash-single-gb10-inference-section-03.svg" alt="Horizontal bar chart: file editing 60, coding 56, mixed prompts 37.3 and prose 26 tokens per second." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The independent benchmark shows substantially different generation speeds by workload. Jurvix chart. - Jurvix illustration.</figcaption>
+</figure>
 
 The author's [benchmark results](https://runtimenotes.com/blog/deepseek-v4-1-flash-1214-on-one-gb10-benchmarks-and-recipe/) show substantial differences between workloads.
 
@@ -61,6 +72,11 @@ Four simultaneous requests also reached a combined throughput of 66 tokens per s
 
 ## Does the compression affect answer quality?
 
+<figure class="section-figure">
+  <img src="/images/deepseek-v4-1-flash-single-gb10-inference-section-04.svg" alt="Original weights scored 70.8% versus 67.6% for 2-bit experts on hard MMLU-Pro without thinking." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A measured difference of 3.2 percentage points on one difficult evaluation. Jurvix chart. - Jurvix illustration.</figcaption>
+</figure>
+
 It can. In a comparison using thousands of tasks with thinking disabled, the author's tests included 1,000 difficult MMLU-Pro questions. The two-bit variant scored 67.6%, compared with 70.8% for the original expert weights.
 
 The same benchmark report found no measurable deterioration in its smaller coding, mathematics and tool-use tests. That does not establish identical quality across every possible workload.
@@ -68,6 +84,11 @@ The same benchmark report found no measurable deterioration in its smaller codin
 If you intend to use a compressed model for programming, evaluate it on real projects instead of relying on a single aggregate score. Include unit tests, long files and unfamiliar libraries. A faster model that introduces more debugging work might not save you time.
 
 ## Can you run it on your laptop?
+
+<figure class="section-figure">
+  <img src="/images/deepseek-v4-1-flash-single-gb10-inference-section-05.svg" alt="Conceptual GB10 workstation with 128 GB shared memory and a fast SSD with about 360 GB free." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The setup depends on specialised hardware, model files and inference software. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
 
 The [converted checkpoint](https://huggingface.co/runtimenoteslabs/DeepSeek-V4.1-Flash-1214-2bit-1x-DGX-Spark) requires a compatible GB10 machine, specific software and approximately 360 GB of available storage. It works with the author's custom engine, not as a standard model file that can simply be loaded into any local chatbot.
 

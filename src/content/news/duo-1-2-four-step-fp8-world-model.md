@@ -14,6 +14,11 @@ The important word here is interaction. Duo is designed as a system that receive
 
 ## How Duo works differently from an ordinary video generator
 
+<figure class="section-figure">
+  <img src="/images/duo-1-2-four-step-fp8-world-model-section-01.svg" alt="A person sends audiovisual input through the Intent and Realization modules to a virtual AI character. A return arrow shows continuous feedback during a two-way conversation." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Duo’s continuous interaction loop differs from a one-shot video generator. - Jurvix illustration.</figcaption>
+</figure>
+
 A normal video generator typically receives a prompt, produces the video and gives it back to you as a file. If you change your mind in the middle of the clip, the original sequence does not automatically adapt.
 
 Duo is a reciprocal world model, a system in which the AI's ongoing decisions and audiovisual behaviour depend on one another. Its [November research paper](https://arxiv.org/abs/2611.15131) separates these responsibilities into two modules. Intent decides what should happen in the conversation, while Realization turns those decisions into coordinated video and sound.
@@ -22,11 +27,12 @@ The model processes short segments of a continuously changing input. Both compon
 
 Full duplex means communication can happen in both directions at once, as it does during a telephone conversation. You can start speaking before the other person finishes. It is hard for AI because the system must distinguish an interruption from background noise, decide when to speak, and keep the generated character consistent while doing all of that.
 
-![Incoming audio and video feed the Intent module, which coordinates Realization and sends back a responsive audiovisual stream](/images/duo-1-2-four-step-fp8-world-model-guide.svg)
-
-*Interactive audiovisual model — Jurvix illustration*
-
 ## What four steps and FP8 mean
+
+<figure class="section-figure">
+  <img src="/images/duo-1-2-four-step-fp8-world-model-section-02.svg" alt="Fifty blue squares represent base sampling steps and four green squares represent distilled or FP8 sampling steps, a 92 percent reduction in step count but not measured total time." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Each square is one sampling step. A shorter sampler does not eliminate other media processing. - Jurvix illustration.</figcaption>
+</figure>
 
 Generating a video segment can involve repeated numerical updates, gradually turning an internal noisy representation into a clearer output. Distillation is a training technique that teaches a model to achieve a similar task with less work.
 
@@ -38,6 +44,11 @@ Four instead of 50 is a 92 percent reduction in sampling-step count. It is not a
 
 ## Is the FP8 download enough to run Duo?
 
+<figure class="section-figure">
+  <img src="/images/duo-1-2-four-step-fp8-world-model-section-03.svg" alt="The full Duo bundle provides Intent, speech, codecs and a backbone, while the FP8 overlay supplies Realization weights. Eight illustrated GPU modules show the documented streaming reference profile." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>The FP8 overlay depends on the shared bundle. The reference streaming configuration is a multi-GPU server. - Jurvix illustration.</figcaption>
+</figure>
+
 No. Both distilled packages are overlays: extra weights that replace the relevant generation component of the base. The original bundle provides shared pieces including the Intent model and adapter, codecs (software and models for representing media), and speech recognition.
 
 The FP8 overlay uses the ModelOpt checkpoint format with individual scaling for weight channels. The [official serving documentation](https://github.com/inclusionAI/Duo) describes a Linux deployment with CUDA and eight NVIDIA GPUs in its reference configuration. That is a multi-GPU server profile, not a consumer-laptop recommendation. It is not a proven minimum requirement for every possible integration.
@@ -46,6 +57,11 @@ A compatible serving engine is also needed to obtain the benefits of reduced pre
 
 ## How to evaluate whether a virtual character feels more natural
 
+<figure class="section-figure">
+  <img src="/images/duo-1-2-four-step-fp8-world-model-section-04.svg" alt="An illustrative test timeline has three events, a question, an interruption and pointing at an exhibit, with three proposed measurements: incorrect interruptions, response delay and facial consistency." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A repeatable conversational test reveals problems a good-looking isolated video clip can hide. - Jurvix illustration.</figcaption>
+</figure>
+
 Suppose you are building a digital guide for a museum. Test whether the character can handle three short conversations: a visitor asking a question, a visitor changing the question halfway through the answer, and a visitor pointing toward an exhibit.
 
 Use the same recordings when comparing the base and distilled variants. Count incorrect interruptions, measure how long it takes for the response to begin, and look for changes in mouth movement or facial appearance. Repeat with a noisy room recording and a longer session. This exercise measures something a generated sample clip may conceal: whether the conversation still works when a human behaves unpredictably.
@@ -53,6 +69,11 @@ Use the same recordings when comparing the base and distilled variants. Count in
 The Duo team describes improved long-duration visual consistency and shows frames from a three-hour session. That is useful evidence of the developers' demonstration, not proof that another character, server or conversation will perform equally well. Jurvix has not independently benchmarked these models.
 
 ## Before using the model in an application
+
+<figure class="section-figure">
+  <img src="/images/duo-1-2-four-step-fp8-world-model-section-05.svg" alt="Three distinct panels display the Apache 2.0 code license, the MiniMax H3 community license for model weights, and a padlock for private conversation recordings." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Publicly downloadable code and weights do not remove the need to review license terms or obtain consent for recordings. - Jurvix illustration.</figcaption>
+</figure>
 
 The public code has an Apache 2.0 license. The released model weights carry the MiniMax H3 community license, which is separate. Review the actual model license and notices before building a commercial service.
 

@@ -14,6 +14,11 @@ The system is particularly relevant for teams moving large models between graphi
 
 ## How the same model can produce different answers
 
+<figure class="section-figure">
+  <img src="/images/numericbridge-gpu-npu-numerical-discrepancies-section-01.svg" alt="Illustrative candidate scores differ by just 0.002: word 1 leads 5.001 to 5.000 in run A, but in run B word 1 falls to 4.999 and word 2 wins." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>Hypothetical example, not measured NumericBridge results. - Jurvix illustration.</figcaption>
+</figure>
+
 An AI model stores its learned numbers, called weights, in files. When a language model receives a question, it calculates a score for each possible next token, or small piece of text. A small change in two close scores can alter the selected token. Once that happens, subsequent calculations start from different text and the answers can diverge further.
 
 This is not automatically a software bug. Computers represent most decimal numbers approximately. The [PyTorch numerical accuracy notes](https://docs.pytorch.org/docs/stable/notes/numerical_accuracy.html) explain why operations on floating-point numbers can produce different results depending on the platform or calculation order.
@@ -23,6 +28,11 @@ For a simple illustration, imagine a model choosing between two possible words w
 But there is a second, more serious possibility: a library might be reading the wrong weights. That requires a fix, not just a larger tolerance in the numerical comparison.
 
 ## A real error hidden inside model loading
+
+<figure class="section-figure">
+  <img src="/images/numericbridge-gpu-npu-numerical-discrepancies-section-02.svg" alt="A hypothetical numbered four-by-four matrix highlights rows one and three in the correct shard, and rows one and two in the faulty shard, both of shape two-by-four." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>Illustrative numeric values; row selection and equal output shapes reproduce the mechanism described in the merged loader fix. - Jurvix illustration.</figcaption>
+</figure>
 
 In one example, the researchers found a problem in a Transformers checkpoint loader used with PyTorch 2.9. A checkpoint is a saved set of model parameters. Large models can distribute those parameters across several accelerator devices in sections called shards.
 
@@ -34,15 +44,21 @@ Hugging Face included the loader correction in [Transformers 5.24.1](https://git
 
 ## How NumericBridge investigates a difference
 
+<figure class="section-figure">
+  <img src="/images/numericbridge-gpu-npu-numerical-discrepancies-section-03.svg" alt="GPU and NPU runs feed into matching tensor positions, one divergent entry is examined, and a repair is tested against the unchanged workload." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>The diagnostic workflow isolates mismatches and verifies repairs under fixed test conditions. - Jurvix illustration.</figcaption>
+</figure>
+
 The method compares two runs against agreed test conditions. It can align corresponding numbers even when the two machines distribute a model differently across their devices. It then traces calculations to narrow down the cause and can evaluate selected operations against a higher-precision reference.
-
-![Two computing environments start from matching inputs, trace their numerical differences and test a repair](/images/numericbridge-gpu-npu-numerical-discrepancies-guide.svg)
-
-*Cross-hardware numerical diagnosis — Jurvix illustration.*
 
 An automated coding agent can assist with experiments, repairs, verification reports and draft pull requests. The [research paper](https://arxiv.org/html/2612.41334v1) documents 1,109 investigation cases, 677 issues and 279 validated repairs as of December 16. It also records 45 contributions proposed across 21 software projects, of which three had been merged at that cutoff. A proposed fix, a validated local repair and a change accepted into an upstream library are three different milestones.
 
 ## A useful checklist before switching AI hardware
+
+<figure class="section-figure">
+  <img src="/images/numericbridge-gpu-npu-numerical-discrepancies-section-04.svg" alt="Four checklist rows show frozen model and prompts, recorded runtime and number formats, repeated token-score comparisons, and agreed verification criteria on separate inputs." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>A practical test plan for migrating a model to a different accelerator. - Jurvix illustration.</figcaption>
+</figure>
 
 If you are moving a model onto a different accelerator, start with a fixed set of small, representative inputs. Record the exact model revision, library versions, number format and sampling settings. Test the original machine repeatedly, too: it may already show variation. For generation, hold the input text fixed and compare the next-token scores before comparing entire responses. Where practical, keep a separate set of inputs for checking any proposed fix.
 

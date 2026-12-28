@@ -14,6 +14,11 @@ The agent starts from Qwen3.8-27B, a vision-language model: an AI that processes
 
 ## Why one virtual world is not enough
 
+<figure class="section-figure">
+  <img src="/images/rua-r1-robot-learning-seven-simulators-section-01.svg" alt="Two views contrast a robot practising in an unchanged virtual room with practice across rooms where the camera and object positions vary." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>A fixed room can reward visual shortcuts; different environments challenge them. - Jurvix illustration.</figcaption>
+</figure>
+
 Picture a student learning to parallel park using a driving game. Every time they start, the car is identical, the parking space is in the same place, and the camera is fixed. They might become excellent at that game without becoming excellent at parking.
 
 Robotics has a similar problem. A simulated arm might learn that the yellow object appears at a certain position in the image, but moving the camera could break that shortcut. Changing the object's surface might also change the grip needed to lift it. Training on more tasks helps, but if all the tasks use the same physics and camera assumptions, they may still share hidden shortcuts.
@@ -24,17 +29,23 @@ The [RUA-R1 project](https://rua-r1.github.io/) aims to address that by changing
 
 ## How one agent works with different robots
 
+<figure class="section-figure">
+  <img src="/images/rua-r1-robot-learning-seven-simulators-section-02.svg" alt="Illustration of the model observing a cup, requesting a grasp-and-lift sequence via a shared 3D interface, and checking the outcome." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>The model asks for measurements and moves, then observes the result. - Jurvix illustration.</figcaption>
+</figure>
+
 **RUA-Harness** gives the model a consistent way to request camera observations and physical movements. It can obtain three-dimensional measurements from colour and depth images rather than guessing all distances from a flat picture. The interface also lets it request several related motions together.
 
 Imagine lifting a cup. The model does not need a separate conversation for every microscopic movement of the arm. It can request a short sequence, observe what happened, and revise its next decision if it missed the cup. The robot's underlying physics and mechanical limits still matter, even though the language-model interface is shared.
 
 Two other components coordinate training: DAGPO helps prioritise useful learning attempts as the agent improves, and RUA-Infra balances simulated trials that take considerably different amounts of time. The slowest environment's median trial duration was roughly twenty times the fastest. Without a balancing mechanism, fast environments could dominate the experience the agent learns from.
 
-![One agent learns from varied simulations through a shared observation and action interface](/images/rua-r1-robot-learning-seven-simulators-guide.svg)
-
-*Cross-simulator learning — Jurvix illustration.*
-
 ## What the reported results actually measure
+
+<figure class="section-figure">
+  <img src="/images/rua-r1-robot-learning-seven-simulators-section-03.svg" alt="Bars compare the four reported task success rates and distinguish their 80.0 percent mean from 34.0 percent on an unseen simulator." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>Reported results from Table 2 of the December 24 preprint, not a real-world reliability guarantee. - Jurvix illustration.</figcaption>
+</figure>
 
 Table 2 of the [December 24 preprint](https://arxiv.org/html/2612.41437v1) gives the following final simulation scores, expressed as task success percentages:
 
@@ -49,6 +60,11 @@ Table 2 of the [December 24 preprint](https://arxiv.org/html/2612.41437v1) gives
 The untuned starting model scored 19.9% across those same four evaluations with the shared interface. That is a gain of 60.1 percentage points, not an indication that any household robot can now succeed eight times out of ten. In fact, RUA-R1 scored 34.0% in RoboUniverse, a simulator kept out of training. That difference is a useful reality check.
 
 ## What changes when the robot leaves the computer?
+
+<figure class="section-figure">
+  <img src="/images/rua-r1-robot-learning-seven-simulators-section-04.svg" alt="A robot arm moves from a simulated scene into a guarded illustrative laboratory, with labels for untested whole-body, multi-finger and touch-feedback skills." width="960" height="560" loading="lazy" decoding="async">
+  <figcaption>Simulation-to-lab transfer is promising; wider physical capabilities still need separate validation. - Jurvix illustration.</figcaption>
+</figure>
 
 The team also tested physical single- and dual-arm robots without additional training on those platforms, and reports promising transfer in selected paired trials. This is encouraging, but a laboratory demonstration is different from a robot handling thousands of unpredictable jobs every day.
 

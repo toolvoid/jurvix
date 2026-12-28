@@ -14,17 +14,23 @@ If you are interested in running your own AI assistant, this is worth studying. 
 
 ## How does Agent-Venus work?
 
+<figure class="section-figure">
+  <img src="/images/agent-venus-open-weight-desktop-browser-models-section-01.svg" alt="Five visual stages show a user request, screen observation, permitted tool choice, application action, and verification." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>The model proposes a tool call, but a separate application must check permissions, perform the action and verify the result. - Jurvix illustration.</figcaption>
+</figure>
+
 An AI agent can choose an action based on what it sees, such as opening a document or reading a spreadsheet. It then receives the result and decides what to do next. Agent-Venus is multimodal, meaning it processes more than one kind of input, including text and images.
 
 The computer-use interface defines 19 desktop tools. The model predicts an action using the available tool descriptions, but the surrounding application must implement that action, decide whether it is allowed and return the result. The downloadable weights themselves are not a remote-control application.
 
 Imagine asking it to locate duplicate entries in a spreadsheet. The system could inspect the document, compare invoice identifiers and produce a list of rows that need review. Removing those rows is a different action that should only happen with the user's authorization. A well-designed agent needs to distinguish the two rather than treating all available actions as permitted.
 
-![An Agent-Venus workflow: user request, observing a screen, choosing a permitted tool, executing and verifying the result](/images/agent-venus-open-weight-desktop-browser-models-guide.svg)
-
-*Illustration: Model and tool workflow, by Jurvix.*
-
 ## Which Agent-Venus model can you run?
+
+<figure class="section-figure">
+  <img src="/images/agent-venus-open-weight-desktop-browser-models-section-02.svg" alt="Agent-Venus file sizes are shown as proportional bars, alongside authors’ total and active parameters and Hugging Face metadata counts." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>The published file inventories are about 114 GB and 360 GB despite the models activating far fewer parameters for a token. - Jurvix illustration.</figcaption>
+</figure>
 
 The [December 23 technical report](https://arxiv.org/abs/2612.39625) describes the smaller architecture as having 35 billion parameters, with approximately 3 billion active for a token. The larger model is described as 125 billion total and 6 billion active.
 
@@ -38,11 +44,21 @@ The team's vLLM configuration examples use 16-bit weights and a context window o
 
 ## What do the safety and performance results show?
 
+<figure class="section-figure">
+  <img src="/images/agent-venus-open-weight-desktop-browser-models-section-03.svg" alt="Scaled paired bars compare OSWorld-Verified and behavioral-safety average scores for each Agent-Venus model." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>Agent-Venus developers reported these benchmark results; they do not establish safety on every real-world task. - Jurvix illustration.</figcaption>
+</figure>
+
 The developers report a score of 85.9 for the larger model and 83.1 for the smaller one on OSWorld-Verified, a benchmark for tasks in a desktop computing environment. In their own comparison, both improve on their respective base models. The larger model leads outright on 17 of 20 capability benchmarks and shares the lead on one more.
 
 The team trains the models using paired tasks with differing authorization or evidence, so the agent can learn when to complete legitimate work and when to stop or ask a question. Its reported average behavioral-safety scores are 85.6 and 81.6 for the larger and smaller models, respectively. These are developer-reported results under particular test conditions, not proof that either system can safely operate any computer without supervision.
 
 ## Start with a controlled task
+
+<figure class="section-figure">
+  <img src="/images/agent-venus-open-weight-desktop-browser-models-section-04.svg" alt="An isolated sample folder sends a read-only inventory to a proposed edit, followed by a permission gate and result verification." width="960" height="520" loading="lazy" decoding="async">
+  <figcaption>Start in an isolated folder and require a review before any file modification. - Jurvix illustration.</figcaption>
+</figure>
 
 If you have suitable hardware or authorized access to a hosted instance, start with an isolated folder of sample files. Request a read-only inventory. Compare the reported file count with the actual folder, then ask it to draft a change without applying it. Review the proposed action before allowing writes. Track completion, incorrect clicks, permission requests and unintended changes, not just response quality.
 

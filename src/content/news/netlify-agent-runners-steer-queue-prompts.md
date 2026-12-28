@@ -16,6 +16,11 @@ Previously, the simplest response might have been to wait until the work finishe
 
 ## Steering versus queueing: which should you use?
 
+<figure class="section-figure">
+  <img src="/images/netlify-agent-runners-steer-queue-prompts-section-01.svg" alt="Two lanes show immediate correction of an active task versus three tasks waiting for later execution." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Enter steers the current work; Ctrl or Cmd plus Enter queues separate work. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
+
 Steering is intended for corrections and additions to work that is already underway. Queueing is for independent follow-up tasks.
 
 Imagine you have asked an agent to build a pricing page. Halfway through, you realise that the agent is using the wrong colour palette. That is a good reason to steer it.
@@ -31,11 +36,12 @@ A steering instruction normally joins the active task without discarding its pre
 
 Netlify permits up to three pending follow-ups in a run. They continue in sequence even if you leave the browser tab, provided the run can proceed.
 
-![An active AI coding task receives an immediate correction while three separate requests are queued behind it.](/images/netlify-agent-runners-steer-queue-prompts-guide.svg)
-
-*Illustration by Jurvix.*
-
 ## A practical workflow for a small website
+
+<figure class="section-figure">
+  <img src="/images/netlify-agent-runners-steer-queue-prompts-section-02.svg" alt="Three illustrated browser panels represent a gallery, mobile navigation and contact details." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>An example of splitting related website work into individually verifiable tasks. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
 
 Consider a developer maintaining an online portfolio. They want to add a project gallery, improve mobile navigation and fix outdated contact details.
 
@@ -55,6 +61,11 @@ A queue is especially helpful for tasks that are well defined. It is less suitab
 
 ## Does queueing automatically publish your website?
 
+<figure class="section-figure">
+  <img src="/images/netlify-agent-runners-steer-queue-prompts-section-03.svg" alt="Three illustrated panels show code changes, deploy preview and a verification checklist before publishing." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Preview site changes and check real behaviour before shipping them. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
+
 No. The queue controls when work is carried out, not whether incomplete changes should appear on the production website.
 
 Netlify's [Deploy Previews](https://docs.netlify.com/deploy/deploy-types/deploy-previews/) provide a separate version of the website where proposed changes can be reviewed. Teams can inspect the page and its behaviour before publishing.
@@ -67,6 +78,11 @@ Treat a completed task as the beginning of verification, rather than proof that 
 
 ## What happens if the agent gets stuck?
 
+<figure class="section-figure">
+  <img src="/images/netlify-agent-runners-steer-queue-prompts-section-04.svg" alt="An active task reaches a blocked step; queued tasks wait while the user reviews status." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>A stopped or failed run can pause the queue until the situation is resolved. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
+
 Not every step can be interrupted. A steering message may have to wait while the agent performs an operation that cannot safely be stopped. A failed or stopped run can also pause its queued follow-ups.
 
 The feature is not available during the initial run when creating a new project. Check the documentation before assuming these controls will appear in every situation.
@@ -74,6 +90,11 @@ The feature is not available during the initial run when creating a new project.
 The [Agent Runners overview](https://docs.netlify.com/build/build-with-ai/agent-runners/overview/) also explains the platform's credit-based operation and supported coding agents. Queuing work is not a guarantee of unlimited usage. Available credits, permissions and account limits still matter.
 
 ## Make your follow-up prompts easier to verify
+
+<figure class="section-figure">
+  <img src="/images/netlify-agent-runners-steer-queue-prompts-section-05.svg" alt="A vague instruction is contrasted with a specific prompt defining change, homepage scope and unchanged elements." width="960" height="500" loading="lazy" decoding="async">
+  <figcaption>Effective prompts state the intended change, the affected area and the boundaries. Jurvix illustration. - Jurvix illustration.</figcaption>
+</figure>
 
 As a general rule, describe the behaviour you want, the part of the website that should change and anything that must remain untouched.
 
