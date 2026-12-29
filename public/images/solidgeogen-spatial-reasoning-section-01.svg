@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="510" viewBox="0 0 960 510" role="img" aria-label="A 3D shape must match its mathematics"><defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#091d38"/><stop offset="1" stop-color="#123e52"/></linearGradient>
+    <linearGradient id="teal" x2="1" y2="1"><stop stop-color="#38dfc9"/><stop offset="1" stop-color="#2b8497"/></linearGradient>
+    <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#f8c268"/><stop offset="1" stop-color="#e67751"/></linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L6 3 0 6Z" fill="#50dfcf"/></marker>
+    <style>text{font-family:Arial,sans-serif;fill:#f4f7fa} .minor{fill:#bcd2dd} .label{font-weight:bold}</style>
+    </defs><rect width="960" height="510" rx="16" fill="url(#bg)"/><rect width="960" height="510" fill="url(#grid)"/>
+    <rect x="36" y="34" width="7" height="42" rx="3" fill="#f8c268"/><text x="57" y="61" font-size="29" font-weight="700">A 3D shape must match its mathematics</text>
+    <text x="58" y="93" font-size="17" class="minor">Worked space diagonal example • drawing not to scale</text>
+    <g stroke-linejoin="round" stroke-width="2.5">
+<path d="M128 231L248 176 388 231 267 285Z" fill="#225368" stroke="#72c6cf"/>
+<path d="M128 231L267 285V426L128 371Z" fill="#13344c" stroke="#65b3c1"/>
+<path d="M267 285L388 231V371L267 426Z" fill="#23465d" stroke="#65b3c1"/>
+<path d="M128 371L248 316 388 371" fill="none" stroke="#a2ccd9" stroke-dasharray="7 6"/>
+<path d="M248 176V316" fill="none" stroke="#a2ccd9" stroke-dasharray="7 6"/>
+<path d="M128 371L388 371" stroke="#ffcc72" stroke-width="5" stroke-dasharray="9 5"/>
+<path d="M128 371L388 231" stroke="#48f0d4" stroke-width="5"/>
+<path d="M388 231V371" stroke="#b9ddf0" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="128" cy="371" r="5" fill="#ffcc72"/><circle cx="388" cy="231" r="5" fill="#48f0d4"/>
+</g><text x="195" y="414" font-size="23" text-anchor="start" font-weight="400" style="fill:#f4c681">4</text><text x="328" y="420" font-size="23" text-anchor="start" font-weight="400" style="fill:#f4c681">3</text><text x="406" y="309" font-size="24" text-anchor="start" font-weight="400" style="fill:#f4f7fa">12</text><text x="246" y="365" font-size="25" text-anchor="middle" font-weight="700" style="fill:#ffcc72">5</text><text x="253" y="288" font-size="25" text-anchor="middle" font-weight="700" style="fill:#48f0d4">13</text><rect x="458" y="137" width="463" height="296" rx="13" fill="#152b42" stroke="#38536a" stroke-width="1.4"/><text x="485" y="178" font-size="23" text-anchor="start" font-weight="700" style="fill:#ffcb72">Step 1 / base diagonal</text><text x="485" y="221" font-size="32" text-anchor="start" font-weight="400" style="fill:#f4f7fa">√(3² + 4²) = 5</text><text x="485" y="275" font-size="23" text-anchor="start" font-weight="700" style="fill:#52e4d2">Step 2 / space diagonal</text><text x="485" y="318" font-size="32" text-anchor="start" font-weight="400" style="fill:#f4f7fa">√(5² + 12²) = 13</text><text x="485" y="380" font-size="21" text-anchor="start" font-weight="400" style="fill:#c5d8e2">Both use the same dimensions.</text>
+    <text x="35" y="491" font-size="14" fill="#91a9bc" letter-spacing="2">JURVIX  /  RESEARCH EXPLAINED</text></svg>
