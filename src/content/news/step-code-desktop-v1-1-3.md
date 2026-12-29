@@ -5,8 +5,8 @@ summary: "StepFun's December 28 update improves desktop search and English local
 category: "tools"
 tags: ["Developer tools", "AI agents"]
 draft: false
-image: "/images/step-code-desktop-v1-1-3-cover.webp"
-imageAlt: "A stylized desktop coding workspace with search results and separate task panels"
+image: "/images/step-code-desktop-v1-1-3-cover-v3.webp"
+imageAlt: "A developer workstation with a conceptual coding interface and colored branching task flows."
 source: "https://platform.stepfun.ai/docs/en/step-code/desktop/release-notes"
 sourceName: "StepFun release notes"
 ---
@@ -37,7 +37,7 @@ For a first experiment, a small test project is more useful than handing the app
   <figcaption>A cautious first-session checklist for an AI coding workspace. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 

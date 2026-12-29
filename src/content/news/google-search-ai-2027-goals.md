@@ -5,8 +5,8 @@ summary: "Google highlights AI Mode, Calendar and Translate for setting realisti
 category: "tools"
 tags: ["AI assistants", "Productivity"]
 draft: false
-image: "/images/google-search-ai-2027-goals-cover.webp"
-imageAlt: "A colorful 2027 weekly planner with highlighted completed goals"
+image: "/images/google-search-ai-2027-goals-cover-v3.webp"
+imageAlt: "A weekly planner surrounded by running shoes, a phone, travel mementos and coffee."
 source: "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/"
 sourceName: "Google Search announcement"
 ---
@@ -37,7 +37,7 @@ Before connecting a service, check the permissions requested and what informatio
   <figcaption>Account-linked features are optional and availability can vary. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 

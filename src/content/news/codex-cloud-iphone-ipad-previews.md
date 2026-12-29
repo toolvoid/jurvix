@@ -5,8 +5,8 @@ summary: "OpenAI says eligible Codex users can create and try iOS app previews i
 category: "tools"
 tags: ["Developer tools", "AI agents"]
 draft: false
-image: "/images/codex-cloud-iphone-ipad-previews-cover.webp"
-imageAlt: "Two mobile devices displaying colorful illustrative app interface layouts next to a cloud"
+image: "/images/codex-cloud-iphone-ipad-previews-cover-v3.webp"
+imageAlt: "A conceptual smartphone and tablet app preview in a warmly lit developer workspace, with a luminous cloud."
 source: "https://community.openai.com/t/build-and-preview-iphone-apps-from-your-iphone/1450446"
 sourceName: "OpenAI developer announcement"
 ---
@@ -37,7 +37,7 @@ That creates two separate milestones for a beginner. First, decide whether the a
   <figcaption>Preview and native distribution remain different development stages. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 

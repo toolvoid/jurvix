@@ -5,8 +5,8 @@ summary: "New OpenAI mathematics manuscripts claim broad Birch and Swinnerton-Dy
 category: "research"
 tags: ["AI research", "AI evaluation"]
 draft: false
-image: "/images/openai-bsd-math-proof-manuscripts-cover.webp"
-imageAlt: "An elegant elliptic curve diagram and layered manuscript pages on a dark background"
+image: "/images/openai-bsd-math-proof-manuscripts-cover-v3.webp"
+imageAlt: "Open mathematics manuscripts beneath a glowing abstract mathematical wireframe and network."
 source: "https://github.com/openai/math/blob/main/history.md"
 sourceName: "OpenAI Math repository history"
 ---
@@ -37,7 +37,7 @@ A useful way to follow this story is to separate the proposed result from its re
   <figcaption>Publication starts a verification process; it does not automatically establish acceptance. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 

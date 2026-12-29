@@ -5,8 +5,8 @@ summary: "Tencent reports that Hy4-Hypa improves manipulation success in two sim
 category: "research"
 tags: ["AI agents", "Robotics"]
 draft: false
-image: "/images/tencent-hypa-robot-agent-cover.webp"
-imageAlt: "A stylized robotic gripper carefully moving colored blocks on a workbench"
+image: "/images/tencent-hypa-robot-agent-cover-v3.webp"
+imageAlt: "Two illustrated robotic arms arrange colored blocks with a translucent simulation of the structure."
 source: "https://hy.tencent.com/research/hypa?langVersion=zh"
 sourceName: "Tencent Hunyuan research"
 ---
@@ -37,7 +37,7 @@ The numbers should be read together. A lower cost on a simulation benchmark is n
   <figcaption>Reported average success in the two simulated benchmarks; not real-world results. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 

@@ -5,8 +5,8 @@ summary: "MAGI-2 offers synchronized video and stereo audio from text or referen
 category: "models"
 tags: ["Video generation", "Open-weight models"]
 draft: false
-image: "/images/sand-ai-magi-2-open-weights-cover.webp"
-imageAlt: "A cinematic film strip alongside a colorful audio waveform"
+image: "/images/sand-ai-magi-2-open-weights-cover-v3.webp"
+imageAlt: "Cinematic film frames showing a city, a breaking wave and an eagle, with synchronized multicolored audio waves."
 source: "https://huggingface.co/sand-ai/MAGI-2"
 sourceName: "Sand AI model card"
 ---
@@ -39,7 +39,7 @@ There is another important restriction. The model card permits free noncommercia
   <figcaption>Published storage, GPU configuration and licence constraints. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 

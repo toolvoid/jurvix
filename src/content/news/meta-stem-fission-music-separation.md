@@ -5,8 +5,8 @@ summary: "Stem Fission splits recorded music into vocals, drums, bass and other 
 category: "models"
 tags: ["Audio AI", "Open-weight models"]
 draft: false
-image: "/images/meta-stem-fission-music-separation-cover.webp"
-imageAlt: "One multicolored sound wave divides into four different waveform tracks"
+image: "/images/meta-stem-fission-music-separation-cover-v3.webp"
+imageAlt: "A recording studio mixing desk with four differently colored sound waves and instruments."
 source: "https://github.com/facebookresearch/stem-fission"
 sourceName: "Meta research repository"
 ---
@@ -37,7 +37,7 @@ The authors report a mean score of 14.97 dB on the MUSDB18-HQ four-track benchma
   <figcaption>GPU memory listed by the project for the two main versions. - Jurvix illustration.</figcaption>
 </figure>
 
-*Cover: original editorial illustration by Jurvix.*
+*Cover: AI-generated editorial illustration by Jurvix; not a documentary image.*
 
 ## Sources
 
