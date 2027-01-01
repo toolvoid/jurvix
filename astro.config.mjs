@@ -14,6 +14,10 @@ const themeSource = await readFile(new URL('./src/scripts/theme.js', import.meta
 // HTML normalizes line endings when the browser reads an inline script.
 const themeHash = `sha256-${createHash('sha256').update(themeSource.replace(/\r\n?/g, '\n')).digest('base64')}`;
 
+// Jurvix's analytics loader is consent-gated. Keep the CSP strict and allow only the required GA endpoints.
+const analyticsSource = await readFile(new URL('./src/scripts/analytics-consent.js', import.meta.url), 'utf8');
+const analyticsHash = `sha256-${createHash('sha256').update(analyticsSource.replace(/\r\n?/g, '\n')).digest('base64')}`;
+
 export default defineConfig({
   site: site.url,
   output: 'static',
@@ -29,11 +33,11 @@ export default defineConfig({
         "object-src 'none'",
         "form-action 'self'",
         "img-src 'self' https:",
-        "connect-src 'self' https://cloudflareinsights.com",
+        "connect-src 'self' https://cloudflareinsights.com https://www.googletagmanager.com https://*.google-analytics.com https://*.google.com",
       ],
       scriptDirective: {
-        resources: ["'self'", 'https://static.cloudflareinsights.com'],
-        hashes: [themeHash],
+        resources: ["'self'", 'https://static.cloudflareinsights.com', 'https://www.googletagmanager.com'],
+        hashes: [themeHash, analyticsHash],
       },
     },
   },

@@ -12,7 +12,7 @@ import analyticsSource from '../scripts/analytics-consent.js?raw';
     <button type="button" data-analytics-choice="granted">Allow analytics</button>
   </div>
 </aside>
-<script is:inline set:html={analyticsSource}></script>
+<script is:inline set:html={analyticsSource.replace(/\r\n?/g, '\n')}></script>
 <style>
   .analytics-consent {
     position: fixed;
