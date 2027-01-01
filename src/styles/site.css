@@ -565,6 +565,18 @@ a.topic:hover { text-decoration: underline; }
 .site-footer nav { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-2); }
 .site-footer nav a { position: relative; color: var(--muted); font-size: .84rem; font-weight: 650; text-decoration: none; }
 .site-footer nav .footer-rss { color: var(--accent); }
+.site-footer nav .analytics-settings {
+  display: inline-block;
+  align-self: start;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: 650 .84rem/1.65 var(--sans);
+  text-align: left;
+}
+.site-footer nav .analytics-settings:is(:hover,:focus-visible) { color: var(--accent); text-decoration: underline; }
+
 .site-footer nav a:is(:hover, :focus-visible, [aria-current]) { color: var(--accent); }
 .site-footer nav a::after { inset-block-end: 0; height: 1px; }
 .reading-progress { display: none; }
